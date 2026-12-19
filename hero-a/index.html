@@ -829,7 +829,7 @@ addEventListener('resize',frame);frame();
  src.onload=()=>{
   const r=art.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(2,devicePixelRatio||1);
   cv.width=W*dpr;cv.height=H*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
-  const cols=Math.max(56,Math.min(170,Math.round(W/6.5))),s=W/cols,rows=Math.round(H/s);
+  const cols=Math.max(52,Math.min(150,Math.round(W/7))),s=W/cols,rows=Math.round(H/s);
   const oc=document.createElement('canvas');oc.width=cols;oc.height=rows;const ox=oc.getContext('2d');
   ox.imageSmoothingQuality='high';ox.drawImage(src,0,0,cols,rows);const px=ox.getImageData(0,0,cols,rows).data;
   const ex=W*.5,ey=H*.33,md=Math.hypot(W,H)*.75,T=[];
@@ -838,10 +838,10 @@ addEventListener('resize',frame);frame();
    const jit=.9+Math.random()*.2;
    T.push({cx,cy,x0:cx+Math.cos(a)*rr,y0:cy+Math.sin(a)*rr*.7+H*.15,r0:(Math.random()-.5)*3,rf:(Math.random()-.5)*.14,
      c:`rgb(${Math.min(255,px[k]*jit)|0},${Math.min(255,px[k+1]*jit)|0},${Math.min(255,px[k+2]*jit)|0})`,
-     d:Math.hypot(cx-ex,cy-ey)/md*850+Math.random()*220,a:px[k+3]/255})}
-  const DUR=720,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),sz=s*.86;
+     d:Math.hypot(cx-ex,cy-ey)/md*1500+Math.random()*350,a:px[k+3]/255})}
+  const DUR=1150,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),sz=s*.86;
   const eo=t=>1-Math.pow(1-t,3);
-  setTimeout(()=>hx.classList.add('in'),900);let real=false;
+  setTimeout(()=>hx.classList.add('in'),1500);let real=false;
   function f(now){const t=now-t0;x.clearRect(0,0,W,H);
    for(const q of T){let p=(t-q.d)/DUR;if(p<=0)continue;p=Math.min(1,p);const e=eo(p);
     const px_=q.x0+(q.cx-q.x0)*e,py=q.y0+(q.cy-q.y0)*e,ro=q.r0+(q.rf-q.r0)*e;

@@ -89,9 +89,9 @@ p{margin:0 0 1em;text-wrap:pretty}
 .hxA{min-height:100svh;background:radial-gradient(ellipse 70% 80% at 72% 48%,#1b2820 0%,#0e1612 55%,#080d0a 100%)}
 .hxA .art{position:absolute;top:50%;right:max(1vw,calc((100vw - 1440px)/2));width:min(54vw,940px,calc(94svh/.845));aspect-ratio:1100/930;transform:translateY(calc(-50% + var(--py,0px)))}
 .hxA .art img,.hxA .art canvas{position:absolute;inset:0;width:100%;height:100%}
-.hxA .art img{opacity:0;transition:opacity 2.2s ease;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.hxA .art img{opacity:0;transition:opacity .85s ease;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
 .hxA.real .art img{opacity:1}
-.hxA canvas{transition:opacity 2.4s ease}
+.hxA canvas{transition:opacity 1s ease .15s}
 .hxA.real canvas{opacity:0}
 .hxA .glint{position:absolute;inset:0;-webkit-mask:url(/img/hero/deesis.webp) center/100% 100%;mask:url(/img/hero/deesis.webp) center/100% 100%;background:linear-gradient(115deg,transparent 35%,rgba(255,236,180,.28) 48%,transparent 60%) 0 0/250% 100%;mix-blend-mode:screen;opacity:0}
 .hxA.real .glint{animation:glint 9s 1.5s ease-in-out infinite}
@@ -829,7 +829,7 @@ addEventListener('resize',frame);frame();
  src.onload=()=>{
   const r=art.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(2,devicePixelRatio||1);
   cv.width=W*dpr;cv.height=H*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
-  const cols=Math.max(46,Math.min(120,Math.round(W/8))),s=W/cols,rows=Math.round(H/s);
+  const cols=Math.max(56,Math.min(170,Math.round(W/6.5))),s=W/cols,rows=Math.round(H/s);
   const oc=document.createElement('canvas');oc.width=cols;oc.height=rows;const ox=oc.getContext('2d');
   ox.imageSmoothingQuality='high';ox.drawImage(src,0,0,cols,rows);const px=ox.getImageData(0,0,cols,rows).data;
   const ex=W*.5,ey=H*.33,md=Math.hypot(W,H)*.75,T=[];
@@ -838,15 +838,16 @@ addEventListener('resize',frame);frame();
    const jit=.9+Math.random()*.2;
    T.push({cx,cy,x0:cx+Math.cos(a)*rr,y0:cy+Math.sin(a)*rr*.7+H*.15,r0:(Math.random()-.5)*3,rf:(Math.random()-.5)*.14,
      c:`rgb(${Math.min(255,px[k]*jit)|0},${Math.min(255,px[k+1]*jit)|0},${Math.min(255,px[k+2]*jit)|0})`,
-     d:Math.hypot(cx-ex,cy-ey)/md*1500+Math.random()*350,a:px[k+3]/255})}
-  const DUR=1150,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),sz=s*.86;
+     d:Math.hypot(cx-ex,cy-ey)/md*850+Math.random()*220,a:px[k+3]/255})}
+  const DUR=720,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),sz=s*.86;
   const eo=t=>1-Math.pow(1-t,3);
-  setTimeout(()=>hx.classList.add('in'),1500);
+  setTimeout(()=>hx.classList.add('in'),900);let real=false;
   function f(now){const t=now-t0;x.clearRect(0,0,W,H);
    for(const q of T){let p=(t-q.d)/DUR;if(p<=0)continue;p=Math.min(1,p);const e=eo(p);
     const px_=q.x0+(q.cx-q.x0)*e,py=q.y0+(q.cy-q.y0)*e,ro=q.r0+(q.rf-q.r0)*e;
     x.globalAlpha=Math.min(1,p*2.2)*q.a;x.fillStyle=q.c;x.save();x.translate(px_,py);x.rotate(ro);x.fillRect(-sz/2,-sz/2,sz,sz);x.restore()}
-   if(t<END)requestAnimationFrame(f);else setTimeout(()=>hx.classList.add('real'),500)}
+   if(!real&&t>END-420){real=true;hx.classList.add('real')}
+   if(t<END+900)requestAnimationFrame(f)}
   requestAnimationFrame(f)};
  let tk=false;addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{art.style.setProperty('--py',Math.min(scrollY,900)*.12+'px');tk=false})},{passive:true});
 })();</script>

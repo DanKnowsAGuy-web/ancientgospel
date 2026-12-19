@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the Churches Parted</title>
+<meta name="claude:search" content="A scrolling, illustrated essay with seven guiding questions and a closing comparison grid, on why every argument about the Eucharist has been an argument about Christ. Medieval icons, council frescoes, Reformation portraits, drawn diagrams and icons with drawn light carry the reader from the early Church through the councils and the Reformation to the Eastern teaching on God's energies, a forge where iron glows, and wheat in three soils. Ivory, navy, plum and gold, set like a printed book. A scrollytelling explainer on Christology and Eucharistic theology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f1e7,#1c1f30);--paper:light-dark(#fffbf4,#23273f);--sand:light-dark(#ede2d0,#272c47);--ink:light-dark(#262a40,#efe8dc);--soft:light-dark(#585c75,#b9b5c6);--navy:light-dark(#3f4769,#bcc3e6);--plum:light-dark(#673f63,#d3a6cd);--line:light-dark(rgba(63,71,105,.2),rgba(255,255,255,.14));--night:#1c1f30;--gold:#c99a3e;--gold2:#e7c27a;--ease:cubic-bezier(.65,.05,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 21px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Alegreya SC",Georgia,serif;font-weight:500;line-height:1.04;margin:0;color:var(--navy);text-wrap:balance}
+p{margin:0 0 .85em;max-width:36em;text-wrap:pretty}
+em{font-style:italic}
+img{display:block;max-width:100%}
+.col{max-width:760px;margin:0 auto;padding:0 max(5vw,20px)}
+.wide{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.hero{position:relative;min-height:min(96vh,980px);display:grid;align-items:end;background:#120e12;color:#f3ecdf;overflow:hidden}
+.hero .art{position:absolute;inset:0;background:url(img/supper.jpg) 52% 52%/cover no-repeat;animation:drift 26s ease-out both}
+@keyframes drift{from{transform:scale(1.14) translateY(2%)}to{transform:scale(1.02)}}
+.hero .bloom{position:absolute;left:30%;top:36%;width:40%;height:30%;background:radial-gradient(closest-side,rgba(255,220,150,.42),rgba(255,220,150,0));animation:breathe 6s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.55}to{opacity:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,18,.15) 0%,rgba(18,14,18,.25) 40%,rgba(18,14,18,.92) 82%),radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(10,8,14,.6) 100%)}
+.hero .in{position:relative;z-index:2;padding-block:0 clamp(48px,8vh,96px)}
+.hero h1{font-size:clamp(48px,8vw,108px);line-height:.95;color:#fbf5ea}
+.hero p{font-style:italic;font-size:clamp(22px,2.3vw,28px);color:#e6dccb;margin:18px 0 0;max-width:30em}
+.credit{font-size:15px;color:#b9ae9c;margin-top:26px;font-style:italic}
+</style>
+<style>
+.topbar{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px max(5vw,20px);display:flex;justify-content:space-between;gap:16px;font:500 16px "Alegreya SC",Georgia,serif}
+.topbar a{color:#f3ecdf;text-decoration:none;opacity:.85}.topbar a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.next{max-width:760px;margin:0 auto;padding:clamp(48px,7vw,90px) max(5vw,20px)}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -44px rgba(28,31,48,.55);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:0 40px 70px -40px rgba(28,31,48,.6)}
+.card .k{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.card h3{margin:4px 0 8px;font-size:clamp(28px,3.2vw,38px);color:var(--navy)}
+.card p{margin:0 0 10px}
+.card .go{font:500 18px "Alegreya SC",Georgia,serif;color:var(--plum)}
+.cards{display:grid;gap:22px;margin-top:34px}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style>
+<style>
+nav.scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;padding:8px max(5vw,20px);background:var(--bg);border-block:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--navy);text-decoration:none;font:500 17px/1 "Alegreya SC",Georgia,serif;padding:14px 14px}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--plum);outline:none;text-decoration:underline;text-underline-offset:6px}
+@media(min-width:1000px){nav.scroll{position:sticky;top:0;z-index:10}}
+.part{padding-block:clamp(72px,10vw,140px) clamp(32px,5vw,64px)}
+.part .no{font:italic 600 22px "Cormorant Garamond",Georgia,serif;color:var(--plum);margin-bottom:10px}
+.part h2{font-size:clamp(38px,5.4vw,64px);margin-bottom:22px}
+.part .intro{font-size:clamp(22px,2.1vw,25px);font-style:italic;color:var(--soft)}
+.drop::first-letter{float:left;font:700 4.1em/.78 "Alegreya SC",Georgia,serif;color:var(--gold);padding:.1em .12em 0 0}
+.recap{max-width:760px;margin:0 auto;padding:clamp(36px,5vw,60px) max(5vw,20px)}
+.recap div{border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:22px 0;font-size:22px;font-style:italic;color:var(--ink)}
+.recap b{font:500 18px "Alegreya SC",Georgia,serif;font-style:normal;color:var(--gold);margin-right:10px}
+figure.icon{margin:0 auto;max-width:1100px;padding:0 max(5vw,20px)}
+figure.icon .frame{position:relative;overflow:hidden;border-radius:6px;box-shadow:0 40px 70px -40px rgba(28,31,48,.65);background:#140f12}
+figure.icon .frame>div{aspect-ratio:16/9;background-size:cover;background-repeat:no-repeat;transform:scale(1.06);transition:transform 2.4s var(--ease)}
+figure.icon.seen .frame>div{transform:scale(1)}
+figure.icon .frame::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(10,8,14,.55) 100%);pointer-events:none}
+figure.icon figcaption,.platecap{font-size:16px;font-style:italic;color:var(--soft);margin-top:12px}
+@media(max-width:700px){figure.icon .frame>div{aspect-ratio:4/3}}
+</style>
+<style>
+.tl{list-style:none;margin:48px 0 0;padding:0 0 0 34px;position:relative;display:grid;gap:30px}
+.tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:1.5px;background:var(--line)}
+.tl .fill{position:absolute;left:9px;top:10px;width:1.5px;height:0;background:var(--gold)}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 132px;column-gap:24px;align-items:start}
+.tl li>div:first-child{min-width:0}
+.tl .pic{width:132px;height:168px;margin:6px 0 0;border-radius:5px}
+.tl .cap{grid-column:2;font-size:13.5px;line-height:1.3;font-style:italic;color:var(--soft);margin-top:6px}
+@media(max-width:620px){.tl li{grid-template-columns:minmax(0,1fr) 92px;column-gap:16px}.tl .pic{width:92px;height:118px}.tl .cap{display:none}}
+.tl li::before{content:"";position:absolute;left:-31px;top:12px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl .d{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.tl h4{margin:0;font:500 25px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.tl p{margin:6px 0 0}
+</style>
+<style>
+.scene{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,4vw,64px)}
+.stage{position:sticky;top:10vh;height:80vh;display:grid;place-items:center}
+.plate{position:relative;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 36px 60px -36px rgba(28,31,48,.6);background:#efe5d3}
+.plate::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.plate svg{display:block;width:100%;height:auto}
+.stage .plate{max-height:80vh}
+.beats{padding-block:14vh 24vh}
+.beat{min-height:84vh;display:flex;flex-direction:column;justify-content:center;transition:opacity .6s}
+.beat h3{font-size:clamp(34px,3.6vw,46px)}
+.beat .when{font:italic 600 22px "Cormorant Garamond",Georgia,serif;color:var(--plum);margin:6px 0 18px}
+.beat .m{display:none}
+.tq{font-size:18px;line-height:1.45;color:var(--soft);margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+.tq+.tq{border-top:0;padding-top:0;margin-top:6px}
+.tq b{font:500 16px "Alegreya SC",Georgia,serif;color:var(--plum);margin-right:8px}
+#fire .tq{color:#cfc8ba;border-color:rgba(255,255,255,.18)}#fire .tq b,.climax .tq b{color:var(--gold2)}.climax .tq{color:#cfc8ba;border-color:rgba(255,255,255,.18)}
+.head{display:block;margin-bottom:16px}
+.pic{display:block;width:100%;height:min(30vh,300px);object-fit:cover;border-radius:6px;margin-bottom:18px;box-shadow:0 24px 40px -26px rgba(28,31,48,.6);background:#2a2430}
+.head .when{margin-bottom:4px}
+.pic{position:relative;overflow:hidden;isolation:isolate;background:var(--sand)!important}
+.pic>img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+.pic::after{content:"";position:absolute;inset:-20% -60%;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,236,200,.38) 50%,transparent 60%);transform:translateX(-70%);opacity:0}
+.js .pic.wait>img{clip-path:inset(46% 0 46% 0);transform:scale(1.22);filter:brightness(.55) saturate(.5) blur(5px);opacity:.2}
+.pic.show>img{clip-path:inset(0 0 0 0);transform:scale(1);filter:none;opacity:1;transition:clip-path 1.5s cubic-bezier(.65,0,.35,1),opacity .9s ease,filter 1.9s ease .15s,transform 5.5s cubic-bezier(.16,1,.3,1)}
+.pic.show::after{animation:sweep 1.8s cubic-bezier(.4,0,.2,1) .7s 1 both}
+@keyframes sweep{0%{transform:translateX(-70%);opacity:0}25%{opacity:1}100%{transform:translateX(70%);opacity:0}}
+@media(prefers-reduced-motion:reduce){.js .pic.wait>img{clip-path:none;transform:none;filter:none;opacity:1}.pic::after{display:none}}
+.zsp{position:relative;display:block}
+.zs{position:sticky;top:14px;margin:0 auto}
+@media(min-width:1000px){.zs{top:84px;margin:0}}
+.zi{position:absolute;inset:0;transform-origin:0 0;will-change:transform,clip-path}
+.zi img{display:block;width:100%;height:100%}
+.src{font-size:15px;font-style:italic;color:var(--soft);line-height:1.35}
+.beat .head+p{margin-top:14px}
+@media(max-width:999px){
+ .head{display:flex;gap:18px;align-items:center}
+ .pic{width:104px;height:132px;flex:none;margin:0;border-radius:5px}
+ .head h3{font-size:clamp(26px,7vw,34px);overflow-wrap:anywhere}
+}
+
+.mv{transition:transform 1.2s var(--ease),opacity .9s ease,stroke-dashoffset 1.4s var(--ease);transform-box:fill-box;transform-origin:50% 50%}
+.now .mv,.scrub .mv{transition:none!important}
+.grow{transform-origin:50% 100%!important}
+.slbl{font-family:"Alegreya SC",Georgia,serif;font-weight:500}
+@media(min-width:1000px){.beat:not(.on){opacity:.4}}
+@media(max-width:999px){
+ .scene{display:block}
+ .stage{display:none}
+ .beats{padding:0}
+ .beat{min-height:0;padding:0 0 64px;display:block}
+ .beat .m{display:block;margin:0 auto 26px;max-width:640px}
+ .beat>.txt{max-width:640px;margin:0 auto}
+}
+</style>
+<style>
+.duel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:44px}
+.duel svg{width:100%;max-width:300px;height:auto;display:block;margin-bottom:18px}
+.duel .who{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.duel h3{font-size:clamp(30px,3.4vw,40px);margin:6px 0 14px}
+.pull{margin:64px 0 0;padding:34px 0 0;border-top:1px solid var(--gold);font:500 clamp(32px,4.6vw,56px)/1.06 "Alegreya SC",Georgia,serif;color:var(--plum);max-width:18em;text-wrap:balance}
+@media(max-width:720px){.duel{grid-template-columns:1fr}}
+</style>
+<style>
+.climax{background:var(--night);color:#ece5d8;padding-block:clamp(64px,9vw,120px)}
+.climax h3{color:#f7f1e7;font-size:clamp(36px,4.4vw,54px)}
+.climax .when{font:italic 600 23px "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin:8px 0 22px}
+.climax .plate{background:#0f0e18;max-width:1100px;margin:0 auto 52px}
+.climax .drop::first-letter{color:var(--gold2)}
+.climax figcaption{font-size:16px;font-style:italic;color:#a9a294;margin-top:12px;max-width:1100px;margin-inline:auto}
+</style>
+<style>
+#fire{background:var(--night);color:#ece5d8}
+#fire h2,#fire h3{color:#f7f1e7}#fire .no,#fire .when{color:var(--gold2)}#fire .intro{color:#cfc8ba}
+#fire .plate{background:#0e0e19}
+.fl{animation:flick 1.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.fl:nth-child(2){animation-duration:1.05s;animation-delay:-.4s}.fl:nth-child(3){animation-duration:1.75s;animation-delay:-.8s}.fl:nth-child(4){animation-duration:1.2s}
+@keyframes flick{0%{transform:scale(.92,.84) skewX(-3deg)}50%{transform:scale(1.02,1.04) skewX(2deg)}100%{transform:scale(.96,1.1) skewX(-1deg)}}
+.em{animation:rise 4.5s linear infinite;transform-box:fill-box}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-260px);opacity:0}}
+.breathe2{animation:breathe 5s ease-in-out infinite alternate}
+</style>
+<style>
+.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:40px}
+.dl>div{padding:22px 0;border-top:1px solid var(--line)}
+.dl h4{margin:0;font:500 28px/1.1 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.dl .gk{font-size:21px;color:var(--gold);margin-left:10px}
+.dl i{display:block;color:var(--plum);margin:2px 0 6px}
+.dl p{margin:0}
+.aside{margin-top:48px;padding:30px 0 0;border-top:2px solid var(--gold);max-width:44em}
+.aside h4{margin:0 0 8px;font:500 24px "Alegreya SC",Georgia,serif;color:var(--navy)}
+@media(max-width:720px){.dl{grid-template-columns:1fr}}
+</style>
+<style>
+.answers{padding-block:clamp(64px,9vw,120px);background:var(--bg)}
+.answers h2{font-size:clamp(36px,5vw,58px);margin-bottom:18px}
+.sc7{overflow-x:auto;margin-top:34px}
+.sc7 table{border-collapse:collapse;width:100%;min-width:860px;font-size:17px}
+.sc7 th{font:500 15px/1.2 "Alegreya SC",Georgia,serif;color:var(--navy);text-align:center;padding:10px 8px;border-bottom:2px solid var(--gold);vertical-align:bottom}
+.sc7 th:first-child,.sc7 td:first-child{text-align:left}
+.sc7 td{padding:14px 8px;border-bottom:1px solid var(--line);text-align:center}
+.sc7 td:first-child b{display:block;font:500 20px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.sc7 td:first-child span{font-style:italic;color:var(--soft);font-size:16px}
+.sc7 tr.or td{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12))}
+.mk{display:inline-block;width:20px;height:20px;border-radius:50%;vertical-align:middle;border:2px solid var(--navy)}
+.mk.y{background:var(--navy)}.mk.p{background:linear-gradient(90deg,var(--navy) 50%,transparent 50%)}.mk.n{background:transparent}.mk.s{border:0;width:18px;height:2px;border-radius:0;background:var(--soft)}
+.or .mk.y{background:radial-gradient(circle at 35% 30%,#f8dca2,#d48c45 30%,#a83c26 66%,#5c1914);border-color:#a83c26}
+.legend{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;color:var(--soft);font-size:17px}
+.legend .mk{margin-right:8px}
+.sc7 tbody tr{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s var(--ease)}
+.sc7.in tbody tr{opacity:1;transform:none}
+.sc7.in tbody tr:nth-child(2){transition-delay:.25s}.sc7.in tbody tr:nth-child(3){transition-delay:.5s}.sc7.in tbody tr:nth-child(4){transition-delay:.75s}.sc7.in tbody tr:nth-child(5){transition-delay:1s}.sc7.in tbody tr:nth-child(6){transition-delay:1.4s}
+@media(max-width:760px){
+ .sc7 table{min-width:0}.sc7 thead{display:none}
+ .sc7 tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+ .sc7 td{display:flex;justify-content:space-between;align-items:center;gap:14px;border:0;padding:5px 0;text-align:left}
+ .sc7 td:first-child{display:block;padding-bottom:8px}
+ .sc7 td:not(:first-child)::before{content:attr(data-l);font:500 16px "Alegreya SC",Georgia,serif;color:var(--plum)}
+ .sc7 tr.or{padding-inline:12px;border-radius:10px}
+}
+@media (prefers-reduced-motion:reduce){.sc7 tbody tr{opacity:1;transform:none}}
+</style>
+<style>
+.close{position:relative;min-height:90vh;display:grid;align-items:end;color:#f3ecdf;overflow:hidden;background:#120e12}
+.close .art{position:absolute;inset:0;background:url(img/pascha.jpg) 50% 58%/cover no-repeat}
+.close::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,18,.2) 0%,rgba(18,14,18,.35) 45%,rgba(18,14,18,.94) 85%)}
+.close .in{position:relative;z-index:2;padding-block:0 clamp(56px,9vh,110px);text-align:center}
+.close blockquote{margin:0 auto;font:500 clamp(36px,6vw,72px)/1.04 "Alegreya SC",Georgia,serif;max-width:16em;color:var(--gold2);text-wrap:balance}
+.close cite{display:block;margin-top:20px;font-style:italic;color:#ddd2c0;font-size:22px}
+footer{padding:40px max(5vw,20px) 56px;color:var(--soft);font-size:16px;line-height:1.5}
+footer p{max-width:60em}
+</style>
+<style>
+section#preframe,section#partone{padding-top:clamp(56px,9vw,110px)}
+section#preframe h2,section#partone h2{margin-bottom:22px}
+footer{margin-top:clamp(40px,6vw,80px);padding:28px max(5vw,20px) 56px;border-top:1px solid var(--line);color:var(--soft);font-size:14.5px;line-height:1.55;font-style:italic}
+footer p{max-width:880px;margin:0 auto 10px}
+footer::before{content:"Notes and credits";display:block;max-width:880px;margin:0 auto 12px;font:500 13px "Alegreya SC",Georgia,serif;font-style:normal;letter-spacing:.06em;color:var(--plum)}
+</style>
+<style>
+.sc7 .tw{min-width:1000px;font-size:15px}
+.sc7 .tw th span{display:block;font:italic 14px "Cormorant Garamond",Georgia,serif;color:var(--soft);margin-top:3px}
+.sc7 .tw td{vertical-align:top;text-align:left;padding:12px 8px;line-height:1.3}
+.sc7 .tw td .mk{display:block;margin:0 0 6px}
+.sc7 .tw td.q{font:500 16px/1.2 "Alegreya SC",Georgia,serif;color:var(--navy);width:150px}
+.sc7 .tw .or{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12))}
+.sc7 .tw tbody tr{opacity:0;transform:translateY(10px)}
+.sc7.in .tw tbody tr{opacity:1;transform:none}
+.sc7.in .tw tbody tr:nth-child(n){transition-delay:calc(var(--i,0)*.12s)}
+.sc7 .tn{display:none}
+@media(max-width:999px){.sc7 .tw{display:none}.sc7 .tn{display:grid;gap:18px}
+ .vc{border:1px solid var(--line);border-radius:10px;padding:16px 16px 8px;background:var(--paper);opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s var(--ease)}
+ .sc7.in .vc{opacity:1;transform:none}
+ .vc.or{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12));border-color:var(--gold)}
+ .vc h4{font:500 21px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy);margin:0 0 8px}.vc h4 span{display:block;font:italic 16px "Cormorant Garamond",Georgia,serif;color:var(--soft)}
+ .vc .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:9px 0;border-top:1px solid var(--line);align-items:center}
+ .vc .r b{grid-column:1/-1;font:500 15px "Alegreya SC",Georgia,serif;color:var(--plum)}
+ .vc .r span{font-size:17px;line-height:1.3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;animation:none!important}.sc7 .tw tbody tr,.vc{opacity:1!important;transform:none!important}}
+</style>
+<style>
+.food{list-style:none;margin:48px 0 0;padding:0;position:relative}
+.food::before{content:"";position:absolute;left:31px;top:40px;bottom:40px;width:1.5px;background:linear-gradient(var(--line),var(--gold),var(--line))}
+.fb{display:grid;grid-template-columns:64px minmax(0,1fr);gap:26px;padding:0 0 clamp(40px,6vw,64px)}
+.fem{width:64px;height:64px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 1.5px var(--gold),0 14px 24px -14px rgba(28,31,48,.45);position:relative;z-index:1;overflow:visible}
+.fem g{fill:none;stroke:var(--plum);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:scale(.78);transform-origin:32px 32px}
+.fem path,.fem circle{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.65,.05,.2,1)}
+.fb.in .fem path,.fb.in .fem circle{stroke-dashoffset:0}
+.fbn{grid-column:1/-1;margin:0 0 22px;position:relative;z-index:1;background:var(--bg)}
+.fbi{overflow:hidden;border-radius:6px;aspect-ratio:2.6/1;box-shadow:0 28px 50px -34px rgba(28,31,48,.6)}
+.fbi img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.6s cubic-bezier(.16,1,.3,1)}
+.fb.in .fbi img{transform:scale(1)}
+.fbn figcaption{font-size:15.5px;line-height:1.35;font-style:italic;color:var(--soft);margin-top:9px}
+@media(max-width:620px){.fbi{aspect-ratio:2/1}}
+.fb h3{margin:6px 0 10px;font-size:clamp(28px,3vw,36px)}
+.fb p{margin:0 0 14px}
+@media(max-width:620px){.food::before{left:21px}.fb{grid-template-columns:44px minmax(0,1fr);gap:16px}.fem{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.fem path,.fem circle{stroke-dashoffset:0}}
+</style>
+<style>
+.mvo{list-style:none;position:relative;z-index:1;background:var(--bg);text-align:center;padding:clamp(40px,7vw,90px) 0 clamp(36px,5vw,60px);margin:0 0 clamp(24px,4vw,40px)}
+.mvo .mvn{font:500 clamp(46px,6vw,72px)/1 "Alegreya SC",Georgia,serif;color:var(--gold)}
+.mvo h3{font-size:clamp(34px,4.6vw,52px);margin:8px 0 14px;color:var(--navy)}
+.mvo p{max-width:34em;margin:0 auto;font-style:italic;font-size:clamp(20px,2vw,23px);color:var(--soft)}
+.mvo::before,.mvo::after{content:"";display:block;width:90px;height:1px;background:var(--gold);margin:0 auto 26px}
+.mvo::after{margin:26px auto 0}
+.mvr{list-style:none;position:relative;z-index:1;background:var(--bg);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:20px 0;margin:0 0 clamp(20px,3vw,32px);font-size:21px;font-style:italic}
+.mvr b{font:500 17px "Alegreya SC",Georgia,serif;font-style:normal;color:var(--gold);margin-right:10px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;animation:none!important}.fbi img{transform:none!important}}
+</style>
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))!important;gap:18px}
+.topbar a[aria-current]{color:var(--gold2);text-decoration:underline;text-underline-offset:5px}
+.bridge{font-size:clamp(20px,2vw,23px);font-style:italic;color:var(--ink);margin-top:clamp(36px,5vw,56px);padding-top:24px;border-top:1px solid var(--line)}
+ol.q7 li p+p{margin-top:6px}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:16px;font-style:italic;color:var(--soft)}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{width:16px;height:16px;border-radius:50%;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+</style>
+<style id="fncss">
+.vr{all:unset;cursor:pointer;color:inherit;border-bottom:1px dotted color-mix(in srgb,var(--plum) 70%,transparent);transition:color .2s,border-color .2s}
+.vr:hover,.vr:focus-visible,.vr.on{color:var(--plum);border-bottom-color:var(--plum)}
+.vr:focus-visible,.fn a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:2px}
+sup.fn{font-size:.62em;line-height:0;margin-left:1px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700}
+sup.fn a{color:var(--gold);text-decoration:none;padding:0 2px}
+sup.fn a:hover{color:var(--plum)}
+.pop{position:absolute;z-index:60;max-width:min(380px,calc(100vw - 32px));background:var(--paper);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;box-shadow:0 14px 40px rgba(28,31,48,.22);padding:14px 18px 16px;font-size:17px;line-height:1.55;opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s;pointer-events:none}
+.pop.show{opacity:1;transform:none;pointer-events:auto}
+.pop .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px;font:600 13px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--plum)}
+.pop .ph small{font-weight:500;text-transform:none;letter-spacing:0;color:var(--soft)}
+.pop .px{all:unset;cursor:pointer;color:var(--soft);font-size:20px;line-height:1;padding:0 2px}
+.pop sup{font-size:.7em;color:var(--gold);font-weight:700;margin-right:3px}
+.pop p{margin:0}
+.pop::before{content:"";position:absolute;top:-9px;left:var(--cx,40px);width:14px;height:14px;background:var(--paper);border-left:1px solid var(--line);border-top:3px solid var(--gold);transform:translateX(-50%) rotate(45deg);border-top-left-radius:3px}
+.pop .px{font:600 13px/1 system-ui,sans-serif!important;letter-spacing:.06em;text-transform:uppercase;color:var(--plum)!important;border:1px solid var(--line);border-radius:999px;padding:6px 10px!important}
+.pop{max-height:none}
+section#hard,section#parttwo,section#partthree,section#partfour{padding-top:clamp(56px,9vw,110px)}
+#questions details summary{cursor:pointer;display:inline-block;margin-top:8px;font:600 14px/1 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--plum);border-bottom:1.5px dotted var(--plum);padding-bottom:3px}
+#questions details[open] summary{color:var(--soft)}
+#questions details p{margin-top:10px}
+.thesis{padding:clamp(56px,8vw,110px) 0}
+.thesis .big{font:600 clamp(30px,4vw,48px)/1.18 'Cormorant Garamond',Georgia,serif;color:var(--ink);max-width:24ch;margin:0 0 24px}
+.thesis .big span{color:#a8792a;font-style:italic}
+#answer{background:var(--sand);border-block:1px solid var(--line)}
+ol.q7{list-style:none;padding:0;margin:30px 0;display:grid;gap:26px;counter-reset:q}
+ol.q7>li{counter-increment:q;display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+ol.q7>li::before{content:counter(q);font:600 22px/1 'Alegreya SC',Georgia,serif;color:#a8792a;border:2px solid var(--gold);border-radius:50%;width:42px;height:42px;display:grid;place-items:center}
+ol.q7 h4{font:600 clamp(22px,2.4vw,26px)/1.25 'Alegreya SC',Georgia,serif;color:var(--plum);margin:6px 0 6px}
+.hint{max-width:880px;margin:0 auto;padding:16px max(5vw,20px) 0;font:italic 17px/1.4 'Cormorant Garamond',Georgia,serif;color:var(--soft);text-align:center}
+.hint b{font-style:normal;color:var(--plum);border-bottom:1.5px dotted var(--plum);font-weight:600}
+.hint s{text-decoration:none;color:var(--gold);font-weight:700;font-style:normal}
+.notes{margin:clamp(40px,6vw,72px) auto 0}
+.notes h2{font-size:clamp(22px,3vw,28px);margin-bottom:12px}
+.notes ol{padding-left:1.6em;margin:0;color:var(--soft);font-size:15.5px;line-height:1.6}
+.notes li{margin:0 0 8px;padding-left:4px}
+.notes li:target{color:var(--ink)}
+.notes .bk{color:var(--gold);text-decoration:none;margin-left:6px;font-size:13px}
+@media (prefers-reduced-motion:reduce){.pop{transition:none}}
+.tq{font-size:20px!important;line-height:1.5}.tq b{font-size:17px!important}
+.notes ol{font-size:17px!important}.hint{font-size:18.5px!important}.pop{font-size:18.5px!important}
+.scene .beat>.txt{border-radius:14px;padding:20px 24px;margin-left:-24px;border-left:4px solid transparent;transition:background .45s,box-shadow .45s,border-color .45s}
+.scene .beat.on>.txt{background:var(--paper);border-left-color:var(--gold);box-shadow:0 22px 44px -30px rgba(28,31,48,.55)}
+@media (max-width:999px){.scene .beat>.txt{margin-left:0;padding:16px 16px}}
+</style><style id="tmcss">.tm{all:unset;cursor:pointer;border-bottom:1px dashed var(--gold);transition:color .2s}.tm:hover,.tm:focus-visible,.tm.on{color:var(--plum)}.tm:focus-visible{outline:2px solid var(--gold);outline-offset:2px}</style><style id="polishcss">
+/* illuminated openings */
+p.drop::first-letter{float:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:4.4em;line-height:.82;padding:.14em .16em .08em;margin:.06em .16em 0 0;color:#5c1622;
+ background-color:#d8ae55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23fff6d8' stroke-opacity='.35' stroke-width='1.2'%3E%3Cpath d='M0 30c10-14 20-14 30 0s20 14 30 0M30 0c-14 10-14 20 0 30s14 20 0 30'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#f7e3a4 0%,#c9973a 42%,#f3d58b 58%,#9c6f28 100%);
+ border:3px double #7a5420;border-radius:5px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4),0 8px 16px -8px rgba(40,20,10,.55);text-shadow:0 1px 0 rgba(255,248,220,.55)}
+.mvn{background:linear-gradient(135deg,#f7e3a4,#c9973a 45%,#f3d58b 60%,#9c6f28)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 2px 2px rgba(60,30,10,.25))}
+/* reading controls */
+.rc{position:fixed;left:16px;bottom:16px;z-index:70;font:600 15px/1 system-ui,sans-serif}
+.rc>button{all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--paper);color:var(--plum);border:1px solid var(--line);box-shadow:0 10px 26px -10px rgba(0,0,0,.5);font:700 20px/1 'Cormorant Garamond',Georgia,serif}
+.rc>button:focus-visible,.rc .rp button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.rc .rp{position:absolute;left:0;bottom:62px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);padding:12px;display:none;min-width:236px}
+.rc.open .rp{display:block}
+.rc .rp b{display:block;font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:2px 4px 8px}
+.rc .row{display:flex;gap:8px;margin-bottom:10px}
+.rc .rp button{all:unset;cursor:pointer;flex:1;text-align:center;padding:10px 0;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 17px/1 'Cormorant Garamond',Georgia,serif}
+.rc .rp button[aria-pressed="true"]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.rc .rp .lvl{font:500 13px/1 system-ui,sans-serif;color:var(--soft);text-align:center;margin:-2px 0 10px}
+:is(.col,.txt,.notes,.cards,.wide>.intro,.mxd):not(:is(.col,.txt,.notes,.cards) *){zoom:var(--ts,1)}
+html.hc{--ink:light-dark(#000,#fff);--soft:light-dark(#1b1b1b,#f1f1f1);--bg:light-dark(#fff,#000);--paper:light-dark(#fff,#0c0c0c);--sand:light-dark(#f6f6f6,#121212);--line:light-dark(rgba(0,0,0,.55),rgba(255,255,255,.55));--plum:light-dark(#4b1d48,#f0c6ec)}
+html.hc .beat:not(.on){opacity:.8!important}
+html.hc .vr,html.hc .tm{border-bottom-width:2px}
+html.hc p,html.hc li{font-weight:500}
+@media print{.rc{display:none}}
+</style><style id="tintcss">:root{--bg:light-dark(#eef0f1,#1b1f27);--sand:light-dark(#e1e5e8,#222833)}html,body{background:var(--bg)}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <radialGradient id="gD" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#f8dca2"/><stop offset=".3" stop-color="#d48c45"/><stop offset=".66" stop-color="#a83c26"/><stop offset="1" stop-color="#5c1914"/></radialGradient>
+  <radialGradient id="gG" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#e2e2e4"/><stop offset="1" stop-color="#6f6f78"/></radialGradient>
+  <radialGradient id="gH" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#bcd1e2"/><stop offset=".55" stop-color="#5f7f9a"/><stop offset="1" stop-color="#2f4559"/></radialGradient>
+  <radialGradient id="gL" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="#f6e0b2"/><stop offset=".55" stop-color="#d8b57a"/><stop offset="1" stop-color="#9c7038"/></radialGradient>
+  <radialGradient id="gS" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff6dc"/><stop offset=".5" stop-color="#ecc983"/><stop offset="1" stop-color="#c99a3e"/></radialGradient>
+  <radialGradient id="gHalo"><stop offset="0" stop-color="#e7c27a" stop-opacity=".55"/><stop offset="1" stop-color="#e7c27a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gShadow"><stop offset="0" stop-color="#1c1f30" stop-opacity=".35"/><stop offset="1" stop-color="#1c1f30" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gU" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5f7f9a" stop-opacity=".5"/><stop offset="1" stop-color="#5f7f9a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="plateL" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f1e6d3"/><stop offset="1" stop-color="#dfcfb5"/></radialGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e6c4"/><stop offset=".6" stop-color="#f3ead9"/><stop offset="1" stop-color="#e8dcc6"/></linearGradient>
+  <linearGradient id="altar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4f4a"/><stop offset="1" stop-color="#5a2f33"/></linearGradient>
+  <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#e7c27a" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7c27a" stop-opacity=".5"/><stop offset="1" stop-color="#e7c27a" stop-opacity="0"/></linearGradient>
+  <radialGradient id="room" cx=".5" cy=".66" r=".78"><stop offset="0" stop-color="#5a2a12"/><stop offset=".45" stop-color="#28192b"/><stop offset="1" stop-color="#0e0e19"/></radialGradient>
+  <linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d2c2c"/><stop offset="1" stop-color="#1b1315"/></linearGradient>
+  <pattern id="bricks" width="64" height="32" patternUnits="userSpaceOnUse"><rect width="64" height="32" fill="url(#brick)"/><path d="M0 16H64M0 0H64M32 0V16M0 16V32M64 16V32" stroke="#130d0f" stroke-width="2.5"/></pattern>
+  <radialGradient id="mouth" cx=".5" cy=".9" r=".85"><stop offset="0" stop-color="#ffefbf"/><stop offset=".25" stop-color="#ffaf45"/><stop offset=".6" stop-color="#d9481a"/><stop offset="1" stop-color="#3a0d05"/></radialGradient>
+  <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".35" stop-color="#ff9a2e"/><stop offset=".75" stop-color="#e2431a" stop-opacity=".6"/><stop offset="1" stop-color="#e2431a" stop-opacity="0"/></linearGradient>
+  <radialGradient id="coal"><stop offset="0" stop-color="#fff0b0"/><stop offset=".4" stop-color="#ff8a2a"/><stop offset="1" stop-color="#5a1406"/></radialGradient>
+  <radialGradient id="fglow"><stop offset="0" stop-color="#ffb347" stop-opacity=".6"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <radialGradient id="heat" cx=".5" cy="1" r="1.05"><stop id="h0" offset="0" stop-color="#6b6e75"/><stop id="h1" offset=".55" stop-color="#5b5e66"/><stop id="h2" offset="1" stop-color="#4a4d55"/></radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+  <marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#673f63"/></marker>
+ </defs>
+</svg>
+<style>#partone a,#parttwo a,#partthree a,#partfour a{color:var(--plum);text-underline-offset:3px}</style>
+<header class="hero"><nav class="topbar"><a href="index.html">All parts</a><a href="part-one.html">Part One</a><a href="part-two.html">Part Two</a><a href="part-three.html" aria-current="page">Part Three</a><a href="part-four.html">Part Four</a></nav>
+  <div class="art" role="img" aria-label="Painting of the Marburg Colloquy of 1529, Luther and Zwingli at the table" style="background-image:url(img/marburg.jpg);background-position:50% 40%"></div>
+  <div class="in wide">
+    <h1>Where the<br>churches parted</h1>
+    <p>Part Three. How the Western churches came to explain the bread.</p>
+    <div class="credit"><em>The Marburg Colloquy</em>, August Noack, 1867, Hessisches Landesmuseum Darmstadt</div>
+  </div>
+</header>
+<p class="hint">Tap or click any <b>verse</b>, <b style="border-bottom-style:dashed;border-color:var(--gold)">term</b> or note number<s>¹</s> to read it right where you are. <a href="part-four.html#words" style="color:var(--plum)">See all the terms</a>.</p>
+<section class="hard" id="partthree" style="padding-bottom:0">
+  <div class="col">
+    <h2>Where Part Two left off</h2>
+    <p class="drop">Part Two followed the bread to its fulfillment. Jesus gave his body and blood at the Last Supper in a <a href="#" role="button" class="tm" data-t="covenant">covenant</a> meal, and from Ignatius on, what the Church said about the bread followed what it confessed about Christ. The councils confessed one Christ, fully God and fully human, whose flesh is God the Word's own. They did not settle how that flesh is present in the bread, or how its life reaches the one who eats it. <a href="part-two.html">Read Part Two</a>.</p>
+    <div class="key"><span><i style="background:radial-gradient(circle at 35% 30%,#f8dca2,#d48c45 30%,#a83c26 66%,#5c1914)"></i>Red-gold for the divine</span><span><i style="background:radial-gradient(circle at 35% 30%,#bcd1e2,#5f7f9a 55%,#2f4559)"></i>Blue for the human, as icons dress Christ</span><span><i style="background:radial-gradient(circle at 35% 30%,#f6e0b2,#d8b57a 55%,#9c7038)"></i>Wheat for the bread</span></div>
+  </div>
+</section>
+<nav class="scroll" aria-label="Sections"><a href="part-two.html">Part Two</a><a href="#table">Western views</a><a href="#both">Marburg</a><a href="part-four.html">Part Four</a></nav>
+<section id="table" style="background:var(--sand)">
+  <div class="part col">
+    <h2>How the Western churches explain the bread</h2>
+    <p class="intro">After the Ascension, Christ's body is in heaven and bread is on the altar. How do the two meet? Each Western answer turns out to be a position on the two <a href="#" role="button" class="tm" data-t="nature">natures</a>.</p>
+  </div>
+  <div class="scene" data-f="tab" style="padding-bottom:40px">
+    <div class="stage"><div class="plate">
+      <svg viewBox="0 0 800 600" role="img" aria-label="Christ in glory above, a loaf on the altar below">
+        <rect width="800" height="600" fill="url(#sky)"/>
+        <rect x="16" y="16" width="768" height="568" rx="8" fill="none" stroke="#c99a3e" stroke-opacity=".55" stroke-width="1.5"/>
+        <circle class="mv" data-k="ubi" cx="400" cy="300" r="380" fill="url(#gU)" opacity="0"/>
+        <ellipse cx="400" cy="140" rx="200" ry="110" fill="url(#gHalo)"/>
+        <g class="mv" data-k="christ">
+          <ellipse cx="400" cy="140" rx="132" ry="80" fill="none" stroke="#673f63" stroke-width="2"/>
+          <circle class="mv" data-k="cd" cx="356" cy="140" r="54" fill="url(#gD)"/><circle class="mv" data-k="chm" cx="444" cy="140" r="54" fill="url(#gH)" opacity=".93"/>
+        </g>
+        <path class="mv" data-k="up" d="M400 380 V246" stroke="#673f63" stroke-width="3" stroke-dasharray="9 9" fill="none" marker-end="url(#ar)" opacity="0"/>
+        <text class="slbl mv" data-k="upl" x="418" y="318" font-size="26" fill="#673f63" opacity="0">points to</text>
+        <path class="mv" data-k="path" d="M130 470 C78 352 160 236 276 172" stroke="#673f63" stroke-width="2.5" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <g class="mv" data-k="you"><circle cx="130" cy="446" r="12" fill="#673f63"/><path d="M114 486 C116 466 123 459 130 459 C137 459 144 466 146 486Z" fill="#673f63"/><text class="slbl" x="130" y="514" text-anchor="middle" font-size="22" fill="#673f63">the believer</text></g>
+        <path d="M150 500 H650 L630 590 H170Z" fill="url(#altar)"/>
+        <path d="M150 500 H650" stroke="#c99a3e" stroke-width="4"/>
+        <path d="M200 520 V580M300 520 V580M400 520 V580M500 520 V580M600 520 V580" stroke="#c99a3e" stroke-opacity=".35" stroke-width="2"/>
+        <ellipse cx="400" cy="498" rx="140" ry="12" fill="#1c1f30" opacity=".25"/>
+        <g class="mv" data-k="loaf">
+          <path d="M290 498 C290 410 510 410 510 498Z" fill="url(#gL)"/>
+          <path class="mv" data-k="sub" d="M308 494 C312 428 488 428 492 494Z" fill="url(#gH)" opacity="0"/>
+          <path d="M338 432 C338 384 462 384 462 432Z" fill="url(#gL)" stroke="#9c7038" stroke-width="1.5"/>
+          <path d="M400 392V424M384 408H416" stroke="#6e4b20" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <text class="slbl mv" data-k="acc" x="272" y="424" text-anchor="end" font-size="31" fill="#4a4e66" opacity="0"><tspan x="272">looks and tastes</tspan><tspan x="272" dy="1.15em">like bread</tspan></text>
+        <text class="slbl mv" data-k="acc2" x="272" y="424" text-anchor="end" font-size="31" fill="#4a4e66" opacity="0"><tspan x="272">bread</tspan><tspan x="272" dy="1.15em">remains</tspan></text>
+        <text class="slbl mv" data-k="sbl2" x="528" y="424" text-anchor="start" font-size="31" fill="#3b536b" opacity="0"><tspan x="528">body</tspan><tspan x="528" dy="1.15em">added</tspan></text>
+        <text class="slbl mv" data-k="sbl" x="528" y="424" text-anchor="start" font-size="31" fill="#3b536b" opacity="0"><tspan x="528">is his body</tspan><tspan x="528" dy="1.15em">in substance</tspan></text>
+        <text class="mv" data-k="q" x="400" y="340" text-anchor="middle" font-family="Alegreya SC,Georgia,serif" font-size="80" fill="#673f63" opacity="0">?</text>
+      <text class="mv" data-k="t_tr" x="400" y="50" font-family="Alegreya SC,Georgia,serif" font-size="31" fill="#673f63" opacity="0" text-anchor="middle">Rome, transubstantiation</text><text class="mv" data-k="t_sco" x="400" y="50" font-family="Alegreya SC,Georgia,serif" font-size="31" fill="#673f63" opacity="0" text-anchor="middle">Scotus, consubstantiation</text><text class="mv" data-k="t_zw" x="400" y="50" font-family="Alegreya SC,Georgia,serif" font-size="31" fill="#673f63" opacity="0" text-anchor="middle">Zwingli, a memorial</text><text class="mv" data-k="t_cal" x="400" y="50" font-family="Alegreya SC,Georgia,serif" font-size="31" fill="#673f63" opacity="0" text-anchor="middle">Calvin, a spiritual feeding</text><text class="mv" data-k="t_lu" x="400" y="50" font-family="Alegreya SC,Georgia,serif" font-size="31" fill="#673f63" opacity="0" text-anchor="middle">Luther, real presence</text><text class="slbl mv" data-k="chg1" x="556" y="226" font-size="23" font-style="italic" fill="#673f63" opacity="0" text-anchor="start"><tspan x="556">the Lutheran charge,</tspan><tspan x="556" dy="1.15em">natures divided</tspan></text><text class="slbl mv" data-k="chg2" x="556" y="226" font-size="23" font-style="italic" fill="#673f63" opacity="0" text-anchor="start"><tspan x="556">the Reformed charge,</tspan><tspan x="556" dy="1.15em">natures blended</tspan></text><text class="slbl mv" data-k="spl" x="178" y="318" font-size="23" font-style="italic" fill="#673f63" opacity="0"><tspan x="178">the Spirit lifts</tspan><tspan x="178" dy="1.15em">the believer</tspan></text></svg>
+    </div></div>
+    <div class="beats">
+      <div class="beat" data-s="set"><div class="txt"><h3>Body above, bread below</h3><div class="when">The question</div><p>Christ ascended bodily into heaven. On the altar is bread. Every theology of the <a href="#" role="button" class="tm" data-t="eucharist">Eucharist</a> has to say how these two meet, and every answer leans on a view of how Christ's natures relate.</p></div></div>
+      <div class="beat" data-s="med"><div class="txt"><h3>Three medieval answers</h3><div class="when">The Latin West, 11th to 14th centuries</div><p>After the dispute at Corbie, Western theologians began asking how the bread becomes Christ's body, and three answers emerged. <a href="#" role="button" class="tm" data-t="transub">Transubstantiation</a> said the substance of the bread is replaced by the substance of his body. <a href="#" role="button" class="tm" data-t="consub">Consubstantiation</a> said the bread remains and his body is present with it. <a href="#" role="button" class="tm" data-t="real">Real presence</a> said Christ is truly there and declined to explain how. Lateran IV used the word transubstantiation in 1215, and Trent defined it for the Roman Church in 1551.</p></div></div>
+      <div class="beat" data-s="tr"><div class="txt"><div class="head"><img class="pic" src="img/p-aquinas.jpg" alt="St. Thomas Aquinas, Carlo Crivelli, 1476" loading="lazy" style="object-position:50% 18%"><div class="hd"><h3>Rome</h3><div class="when">Lateran IV in 1215, Aquinas and Trent</div><div class="src">St. Thomas Aquinas, Carlo Crivelli, 1476</div></div></div><p>Catholic teaching, defined at Trent and explained by Aquinas in Aristotle's terms, holds that the <em>substance</em> of the bread, what it really is underneath, becomes the substance of Christ's body. Its <em>accidents</em>, what we see and taste, remain. Trent calls this change transubstantiation.</p><p class="tq"><b>Does the bread stay bread?</b>No. Its substance is replaced.</p></div></div>
+      <div class="beat" data-s="sco"><div class="txt"><div class="head"><img class="pic" src="img/p-scotus.jpg" alt="John Duns Scotus, Justus van Gent, c. 1476" loading="lazy" style="object-position:50% 22%"><div class="hd"><h3>Consubstantiation</h3><div class="when">Associated with John Duns Scotus, around 1300</div><div class="src">John Duns Scotus, Justus van Gent, c. 1476</div></div></div><p>Consubstantiation holds that the bread remains and the body of Christ is present together with it, two substances at once. Scotus also taught a principle of <em>thisness</em>, what makes an individual this one and no other.</p><p class="tq"><b>Does the bread stay bread?</b>It stays, and something is added to it.</p></div></div>
+      <div class="beat" data-s="zw"><div class="txt"><div class="head"><img class="pic" src="img/p-zwingli.jpg" alt="Ulrich Zwingli, Hans Asper, c. 1531" loading="lazy" style="object-position:50% 30%"><div class="hd"><h3>Zwingli</h3><div class="when">Zurich, 1520s, the Supper as a memorial</div><div class="src">Ulrich Zwingli, Hans Asper, c. 1531</div></div></div><p>Zwingli taught that a human body is in one place, and Christ's body is at the Father's right hand. So the bread is a sign that points to him and helps us remember, while his body stays in heaven.</p><p class="tq"><b>Whose flesh?</b>His body is in heaven, and the bread only points to it.</p><p class="tq"><b>Does the sign share the reality?</b>No. The bread is a reminder.</p><p class="tq"><b>Who receives the life?</b>The benefit lies in the believer's remembering.</p></div></div>
+      <div class="beat" data-s="cal"><div class="txt"><div class="head"><img class="pic" src="img/p-calvin.jpg" alt="John Calvin, anonymous, c. 1550, Museum Catharijneconvent" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Calvin</h3><div class="when">Geneva, 1540s, a spiritual feeding</div><div class="src">John Calvin, anonymous, c. 1550, Museum Catharijneconvent</div></div></div><p>Calvin taught more than a sign. The bread is a true pledge, and by the Holy Spirit the believer is lifted up to feed on Christ's body in heaven. The feeding is real, though Christ's body does not come down into the bread.</p><p class="tq"><b>Whose flesh?</b>Christ's own body, fed on in heaven.</p><p class="tq"><b>Does the sign share the reality?</b>Partly. The bread is a true pledge.</p><p class="tq"><b>Who receives the life?</b>Only those with faith.</p></div></div>
+      <div class="beat" data-s="lu"><div class="txt"><div class="head"><img class="pic" src="img/p-luther.jpg" alt="Martin Luther, Lucas Cranach the Elder, 1528" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Luther</h3><div class="when">Wittenberg, 1520s, a sacramental union</div><div class="src">Martin Luther, Lucas Cranach the Elder, 1528</div></div></div><p>Lutheran teaching, later set out in the Formula of Concord, holds that Christ's body is truly present "in, with and under" the bread. Because of the personal union, Christ's human nature shares in the majesty of the divine, so his body can be present wherever he has promised to be. Lutherans reject the label consubstantiation. Their confession is real presence.</p><p class="tq"><b>Whose flesh?</b>Yes, Christ's own.</p><p class="tq"><b>What makes it life-giving?</b>A sharing of divine attributes, which the Reformed charged with blending the natures.</p></div></div>
+      </div>
+  </div>
+</section>
+
+<div class="recap"><div><b>So far</b>Each Western view of the Eucharist, medieval, Roman, Reformed and Lutheran, quietly takes a side on how Christ's two natures relate.</div></div>
+
+<section id="both">
+  <div class="part wide" style="padding-bottom:clamp(56px,8vw,110px)">
+    <h2>Each side called the other a heretic</h2>
+    <figure class="icon" style="padding:0;margin:36px 0 34px;max-width:none"><div class="frame"><div style="background-image:url(img/marburg.jpg);background-position:50% 50%;background-size:cover"></div></div><figcaption>The Marburg Colloquy of 1529, August Noack, 1867. Luther points to the words he chalked on the table, "This is my body."</figcaption></figure>
+    <p class="intro">At Marburg in 1529, Luther and Zwingli agreed on fourteen of fifteen articles. They split on the Supper, and each reached back a thousand years for a name to call the other.</p>
+    <div class="duel">
+      <div>
+        <svg viewBox="0 0 300 130" aria-hidden="true"><ellipse cx="70" cy="118" rx="44" ry="7" fill="url(#gShadow)"/><ellipse cx="230" cy="118" rx="44" ry="7" fill="url(#gShadow)"/><circle cx="70" cy="62" r="48" fill="url(#gD)"/><circle cx="230" cy="62" r="48" fill="url(#gH)"/><path d="M126 62H174" stroke="#585c75" stroke-width="2.5" stroke-dasharray="6 6"/></svg>
+        <div class="who">Lutherans, against the Reformed</div><h3>The charge of Nestorianism</h3><p>In Lutheran eyes, keeping Christ's body away from the bread divided him, as <a href="#" role="button" class="tm" data-t="nestorius">Nestorius</a> had. It left a Christ whose humanity could not be where his divinity is.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 300 130" aria-hidden="true"><ellipse cx="150" cy="120" rx="60" ry="8" fill="url(#gShadow)"/><circle cx="150" cy="62" r="58" fill="url(#gD)"/><circle cx="150" cy="62" r="58" fill="url(#gH)" opacity=".4"/></svg>
+        <div class="who">The Reformed, against the Lutherans</div><h3>The charge of Eutychianism</h3><p>In Reformed eyes, a body present everywhere was no longer a human body. Giving Christ's humanity a divine property blended the natures, as <a href="#" role="button" class="tm" data-t="eutyches">Eutyches</a> had.</p>
+      </div>
+    </div>
+    <p class="pull">Orthodox writers argue that each side diagnosed the other correctly.</p>
+    <p style="margin-top:18px">In their reading, both sides were stuck because both reasoned with the same tool, and that tool allows only two moves.</p>
+    <p class="tq"><b>What makes it life-giving?</b>Neither side could say without blending or dividing the natures.</p>
+  </div>
+</section>
+
+<div class="recap"><div><b>So far</b>Each side accused the other of an ancient heresy. Orthodox writers argue that both charges were accurate and that something deeper was missing from both.</div></div>
+
+<section class="hard" id="bridge3" style="padding-top:0"><div class="col"><p class="bridge">Part Four sets out what the Christian East adds, gathers the questions met so far into eight, and puts them to every tradition.</p></div></section>
+<section class="next"><a class="card" href="part-four.html"><div class="k">Continue to Part Four</div><h3>Fire in the Bread</h3><p>The question the Christian East asks, eight questions put to every tradition, God's <a href="#" role="button" class="tm" data-t="energies">energies</a>, fire and iron, why there aren't more saints, and every answer side by side.</p><div class="go">Read Part Four</div></a></section>
+<section class="notes col" id="notes"><h2>Notes</h2><ol></ol></section>
+<footer>
+  <p>Sources. Fr. Stephen De Young, The Whole Counsel of God podcast ("John, Chapter 6, Conclusion," 2018), his blog essays "The Bread of Heaven and the Blood of the Covenant" (2019) and "Angels, Demons, and the Eucharist" (2018), and The Lord of Spirits episode "Thanksgiving" (2022). Brant Pitre, <em>Jesus and the Jewish Roots of the Eucharist</em> (Image, 2011). Erick Ybarra, <em>Melchizedek and the Last Supper</em> (Classical Christian Thought, 2022). Fr. Jeremy Davis, <em>Welcoming Gifts: Sacrifice in the Bible and Christian Life</em> (Ancient Faith, 2022), and the <em>Welcoming Gifts</em> podcast with Greg Waters (Ancient Faith, 2026). Fr. Andrew Stephen Damick, "Can Anything Be Worship?" (video, 2024).</p>
+  <p>The first seven questions follow Nathan Jacobs, "The Eucharist," parts 1 and 2, The Nathan Jacobs Podcast. Schmemann references follow Alexander Schmemann, <em>The Eucharist, Sacrament of the Kingdom</em>, translated by Paul Kachur (St Vladimir's Seminary Press, 1988).</p>
+  <p>Texts. Scripture is quoted from the King James Version. Athenagoras, Clement of Alexandria, Justin Martyr and Cyprian follow the Ante-Nicene Fathers, Augustine the Pusey translation, and 2 Baruch the translation of R. H. Charles. Rabbinic sources are cited as Pitre gives them. Ignatius follows the Roberts and Donaldson translation, Gregory the Theologian the Nicene and Post-Nicene Fathers, and Athanasius <em>On the Incarnation</em>.</p>
+  <p>Images. <em>The Gathering of Manna</em>, tapestry after Alessandro Allori, and the Passover, manna, gold-glass and Antioch Chalice images are from the Metropolitan Museum of Art. The offering bearers relief and the other banners are public-domain works from the Art Institute of Chicago, tinted for this page. The Ravenna mosaic of Abel and Melchizedek is photographed by DRTAMBROSE, CC BY-SA 4.0, via Wikimedia Commons.</p>
+  <p>Icons, in the public domain via Wikimedia Commons. <em>The Triumph of Orthodoxy</em>, Constantinople, about 1400 (British Museum). <em>The Belief of Thomas</em> and <em>The Descent into Hades</em>, Kirillo-Belozersky Monastery, 1497 (State Russian Museum). St. Gregory Palamas, Northern Greece, early 15th century (Pushkin Museum). <em>The Ladder of Divine Ascent</em>, Monastery of St. Catherine, Sinai, 12th century.</p>
+  <p>Councils. Icon of the First Council of Nicaea. Homilies of Gregory the Theologian, BnF MS grec 510, 879 to 882. Frescoes of Ephesus and Chalcedon by Dionisius, Ferapontov Monastery, about 1502. Vasily Surikov, <em>The Fourth Ecumenical Council</em>, 1876. Chronicle of Constantine Manasses, 14th century.</p>
+  <p>Portraits. Hans Asper, Ulrich Zwingli, about 1531. Anonymous, John Calvin, about 1550 (Museum Catharijneconvent). Lucas Cranach the Elder, Martin Luther, 1528 (Veste Coburg). Carlo Crivelli, St. Thomas Aquinas, 1476. Justus van Gent, Duns Scotus, about 1476. August Noack, <em>The Marburg Colloquy</em>, 1867 (Hessisches Landesmuseum Darmstadt). Innocent III, engraving (Library of Congress). Dositheos II of Jerusalem, engraving, public domain.</p>
+  <p>Timeline. Saint Irenaeus icon, photograph by Ted, CC BY-SA 2.0. Second Council of Nicaea, Menologion of Basil II, about 1000, public domain. Statue of Paschasius Radbertus, Corbie, photograph by Bycro, CC BY-SA 4.0. All via Wikimedia Commons.</p>
+<p>Scripture shown on tap is from the Majority Standard Bible, which has been dedicated to the public domain.</p><p>The Melismos fresco, Church of St. Nicholas, Tzotzas, is public domain via Wikimedia Commons.</p></footer>
+<script>
+{
+const $=s=>document.querySelector(s)||document.createElement('div');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const NS="http://www.w3.org/2000/svg";
+
+const TL=[
+ ["c. 180","Irenaeus of Lyons","Against the Gnostics, who despised the body, Irenaeus argued that if bread that receives the Word becomes Christ's body, then our flesh, nourished by it, can receive eternal life. The Eucharist was his proof of the resurrection.","t-irenaeus.jpg","Saint Irenaeus of Lyons, modern icon","50% 20%"],
+ ["431","Ephesus","Cyril of Alexandria argued against Nestorius that the Eucharistic flesh gives life because it is the Word's own flesh. If it belonged to a mere man, it could not.","c-ephesus.jpg","Council of Ephesus, fresco by Dionisius, Ferapontov Monastery","50% 35%"],
+ ["451","Chalcedon","One Person in two natures, without confusion, change, division or separation. Its wording became the grammar of every later argument.","c-chalc-surikov.jpg","Council of Chalcedon, by Vasily Surikov","50% 40%"],
+ ["681","Constantinople III","The council confessed two wills and two natural energies in Christ, and the word energy entered the Church's defense of the faith.","c-681.jpg","Third Council of Constantinople","50% 35%"],
+ ["754 and 787","Hieria and Nicaea II","The iconoclasts, who destroyed icons, called the Eucharist the only true image of Christ. Nicaea II answered that the Eucharist is Christ's body itself, which no image can be.","t-nicaea2.jpg","The Second Council of Nicaea, Menologion of Basil II, about 1000","50% 40%"],
+ ["9th century","Corbie","Paschasius and Ratramnus, two monks of one French abbey, disagreed over whether the Eucharist is Christ's real flesh or a figure of it. Their dispute began the West's long argument.","t-corbie.jpg","Statue of Paschasius Radbertus, abbey church of Saint-Pierre, Corbie","50% 25%"],
+ ["1215","Lateran IV","Transubstantiation enters Western dogma, later worked out by Thomas Aquinas with Aristotle's categories and affirmed at the Council of Trent.","t-innocent.jpg","Pope Innocent III, who called the Fourth Lateran Council, engraving","50% 30%"],
+ ["1529","Marburg","Luther and Zwingli fail to agree on the Supper. The old Christological charges return.","marburg.jpg","The Marburg Colloquy, by August Noack, 1869","45% 40%"],
+ ["1672","Jerusalem","The Orthodox answer a Calvinist confession, affirm a real change, and leave its manner a mystery.","t-dositheos.jpg","Dositheos II, Patriarch of Jerusalem, who led the Synod of 1672, engraving","50% 30%"]
+];
+const tl=$('#tl');tl&&tl.insertAdjacentHTML('beforeend',TL.map(([d,t,p,im,alt,pos])=>`<li><div><div class="d">${esc(d)}</div><h4>${esc(t)}</h4><p>${esc(p)}</p></div>${im?`<span class="pic wait" title="${esc(alt)}"><img src="img/${im}" alt="${esc(alt)}" loading="lazy" style="object-position:${pos||'50% 30%'}"></span>`:''}</li>`).join(''));
+
+const W=[
+ ["Epiclesis","Ἐπίκλησις","the calling down","The prayer asking the Father to send the Holy Spirit upon us and upon the gifts. Schmemann warned that the East had partly absorbed the Western debate by treating this prayer as its own consecrating formula (p. 214). For him the whole Liturgy is \"entirely, from beginning to end, an epiklesis\" (p. 222)."],
+ ["Metabole","Μεταβολή","change","The ancient word for what happens to the gifts. The Fathers also say transelementation, meaning the elements are refashioned as Christ's body was transfigured."],
+ ["Metastoicheiosis","Μεταστοιχείωσις","transelementation","The Fathers' word for the change in the gifts. They use it also for the resurrection body, which stays human and is transfigured."],
+ ["Medicine of immortality","Φάρμακον ἀθανασίας","Ignatius, To the Ephesians 20","What the Eucharist is for. It is food that heals the whole person for eternal life."],
+ ["Anamnesis","Ἀνάμνησις","making present","Remembrance in the biblical sense. The one sacrifice of Christ is made present again, and it is never repeated."],
+ ["Energies","Ἐνέργειαι","God acting","God's uncreated life shared with creation. Truly God, yet not the divine essence."],
+ ["Theosis","Θέωσις","deification","Humanity filled with divine life without ceasing to be human. Orthodox teaching names this as the purpose of the Incarnation and of Communion."],
+ ["Koinonia","Κοινωνία","communion","Schmemann called the Eucharist the sacrament of the assembly. In it the Church becomes what it is, the body of Christ, and each person is fed within that body (pp. 11-23)."]
+];
+$('#wordlist').innerHTML=W.map(([a,g,b,c])=>`<div><h4>${esc(a)}<span class="gk">${esc(g)}</span></h4><i>${esc(b)}</i><p>${esc(c)}</p></div>`).join('');
+
+
+const Q=["Whose flesh?","Does the bread stay bread?","What makes it life-giving?","What is it for?","One shared humanity?","Who receives the life?","Does the sign share the reality?","Is it a sacrifice?"];
+const V=[
+ ["Memorial","Zwingli","nnnnsnnn",["His body, which is in heaven","Yes, it is only bread","Faith, as it remembers","Remembrance and thanks","Not addressed","Believers who remember","No, it is a reminder","No, a memorial only"]],
+ ["Spiritual feeding","Calvin","pnnpsnpn",["His own body, fed on in heaven","Yes, as a true sign","The Spirit joins us to Christ","Union with Christ","Not addressed","Only those with faith","Partly, as a true pledge","Praise and thanks only"]],
+ ["Transubstantiation","Rome","nnnppypy",["Christ's body, wholly present","No, only appearances remain","Christ himself, present","Grace and union with Christ","Christ assumed our whole nature","All receive him, fruit by disposition","Yes, the signs contain Christ","Yes, the cross made present"]],
+ ["Consubstantiation","Scotus","pnnpnspy",["Christ's body, as this body","It stays, and the body is added","God's power and will","Grace for the soul","No, in Jacobs's reading","Not addressed","Yes, a true sign","Yes, as Church teaching"]],
+ ["Real presence","Medieval, Lutheran","ypnpsypp",["Christ's own body","Yes, with the body in it","The promise of the Word","Forgiveness of sins","Not addressed","All receive the body","Yes, in, with and under","Thanksgiving only (Lutheran)"]],
+ ["Transelementation","Orthodox","yyyyyyyy",["Christ's own risen flesh","Yes, transfigured","God's energies","Healing and deification","Yes, Christ healed it","All, fruit by repentance","Yes, a true sharing","Yes, one bloodless sacrifice"]]
+];
+const NM={y:"Yes",p:"Partly",n:"No",s:"Not addressed"};
+const sc7=document.getElementById('sc7')||document.createElement('div');
+const mk=c=>'<i class="mk '+c+'" role="img" aria-label="Orthodox assessment: '+NM[c]+'"></i>';
+sc7.innerHTML='<table class="tw"><thead><tr><th>Question</th>'+V.map(([a,b],i)=>'<th'+(i===V.length-1?' class="or"':'')+'>'+esc(a)+'<span>'+esc(b)+'</span></th>').join('')+'</tr></thead><tbody>'+Q.map((q,j)=>'<tr><td class="q">'+esc(q)+'</td>'+V.map(([a,b,m,t],i)=>'<td'+(i===V.length-1?' class="or"':'')+'>'+mk(m[j])+'<span>'+esc(t[j])+'</span></td>').join('')+'</tr>').join('')+'</tbody></table>'
+ +'<div class="tn">'+V.map(([a,b,m,t],i)=>'<div class="vc'+(i===V.length-1?' or':'')+'"><h4>'+esc(a)+'<span>'+esc(b)+'</span></h4>'+Q.map((q,j)=>'<div class="r"><b>'+esc(q)+'</b><span>'+esc(t[j])+'</span>'+mk(m[j])+'</div>').join('')+'</div>').join('')+'</div>';
+const scObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)sc7.classList.add('in');else if(e.boundingClientRect.top>0)sc7.classList.remove('in')}),{threshold:.15});scObs.observe(sc7);
+addEventListener('claude:export',e=>e.detail.setRows('#sc7',V.map(([a,b,m,t])=>Object.assign({View:a+' ('+b+')'},...Q.map((q,j)=>({[q]:t[j]+' ['+NM[m[j]]+']'}))))));
+const S={
+ nat:{
+  base:{d:{x:-120},h:{x:120},ds:{x:0,k:1.9},dg:{o:1},mind:{o:.5,f:'#e3ebf2'},ring:{dr:0},ringl:{o:0},gap:{o:0},wd:{dr:0,o:0},wh:{dr:0,o:0},wl:{o:0}},
+  two:{},
+  arius:{d:{x:-120,k:.7},dg:{o:0}},
+  apoll:{mind:{o:1,f:'#e7c27a'}},
+  nest:{d:{x:-190,k:.84},h:{x:190,k:.84},ds:{k:2.6},gap:{o:1}},
+  euty:{d:{x:0,k:1.12},h:{x:78,y:78,k:.3,o:.5},ds:{k:1.1}},
+  chalc:{d:{x:-72},h:{x:72},ds:{k:1.6},ring:{dr:1},ringl:{o:1}},
+  wills:{d:{x:-72},h:{x:72},ds:{k:1.6},ring:{dr:1},ringl:{o:1},wd:{dr:1,o:1},wh:{dr:1,o:1},wl:{o:1}}
+ },
+ tab:{
+  base:{ubi:{o:0,k:.2},up:{o:0},upl:{o:0},path:{dr:0},you:{o:0},sub:{o:0},acc:{o:0},sbl:{o:0},acc2:{o:0},sbl2:{o:0},q:{o:0},cd:{x:0},chm:{x:0,o:.93},chg1:{o:0},chg2:{o:0},spl:{o:0},t_tr:{o:0},t_sco:{o:0},t_zw:{o:0},t_cal:{o:0},t_lu:{o:0}},
+  med:{},sco:{sub:{o:.55},acc2:{o:1},sbl2:{o:1},t_sco:{o:1}},
+  set:{},zw:{up:{o:1},upl:{o:1},cd:{x:-38},chm:{x:38},chg1:{o:1},t_zw:{o:1}},cal:{you:{o:1},path:{dr:1},spl:{o:1},cd:{x:-28},chm:{x:28},chg1:{o:1},t_cal:{o:1}},lu:{ubi:{o:1,k:1},cd:{x:26},chm:{x:-26,o:.72},chg2:{o:1},t_lu:{o:1}},tr:{sub:{o:1},acc:{o:1},sbl:{o:1},t_tr:{o:1}},pr:{sub:{o:1},q:{o:1}},sch:{ubi:{o:.6,k:1}}
+ },
+ tool:{
+  base:{rays:{o:0},r1:{dr:0},r2:{dr:0},r3:{dr:0},cr:{x:0,y:0,k:1,o:1},rim:{o:0},crg:{o:0},tok:{o:0,x:0,y:0},halo:{o:.4}},
+  west:{},conf:{cr:{x:-330,y:-220,k:.3,o:.3},halo:{o:.8}},crea:{tok:{o:1,x:86,y:220}}
+ },
+ fire:{
+  base:{'o-iron':{o:0,k:.92},'o-christ':{o:0,k:.92},'o-bread':{o:0,k:.92},'o-saint':{o:0,k:.92}},
+  iron:{'o-iron':{o:1,k:1}},christ:{'o-christ':{o:1,k:1}},bread:{'o-bread':{o:1,k:1}},saint:{'o-saint':{o:1,k:1}}
+ },
+ sun:{
+  base:{sun:{o:.35},beams:{o:0},p0:{sy:0},p1:{sy:0,r:0},p2:{sy:0},ripe:{o:0}},
+  q:{},sun:{sun:{o:1},beams:{o:1},p0:{sy:.2},p1:{sy:.2},p2:{sy:.2}},
+  grow:{sun:{o:1},beams:{o:1},p0:{sy:.4},p1:{sy:.8,r:20},p2:{sy:.85}},
+  harv:{sun:{o:1},beams:{o:1},p0:{sy:.4},p1:{sy:.8,r:26},p2:{sy:1},ripe:{o:1}}
+ }
+};
+const apply=(root,name,s)=>{
+  const T=S[name];if(!T||!T[s])return;const st=T[s];
+  new Set([...Object.keys(T.base),...Object.keys(st)]).forEach(k=>{
+    const el=root.querySelector(`[data-k="${k}"]`);if(!el)return;
+    const v=Object.assign({},T.base[k]||{},st[k]||{});
+    if('x' in v||'y' in v||'k' in v||'sy' in v||'r' in v){const q=v.k??1;el.style.transform=`translate(${v.x||0}px,${v.y||0}px) rotate(${v.r||0}deg) scale(${q},${q*(v.sy??1)})`}
+    if('o' in v){if(name==='tab'||name==='nat'){const c=+getComputedStyle(el).opacity;el.style.transitionDelay=v.o>c+.01?'.45s':'0s'}el.style.opacity=v.o}
+    if('dr' in v)el.style.strokeDashoffset=1-v.dr;
+    if('f' in v)el.setAttribute('fill',v.f);
+  });
+};
+const SCRUB=[];
+const blend=(root,name,s0,s1,t)=>{
+  const T=S[name];if(!T)return;const A=T[s0]||{},B=T[s1]||{};
+  new Set([...Object.keys(T.base),...Object.keys(A),...Object.keys(B)]).forEach(k=>{
+    const el=root.querySelector(`[data-k="${k}"]`);if(!el)return;
+    const v0=Object.assign({},T.base[k]||{},A[k]||{}),v1=Object.assign({},T.base[k]||{},B[k]||{});
+    const g=(p,d)=>{const a=p in v0?v0[p]:(p in v1?v1[p]:d),b=p in v1?v1[p]:a;return a+(b-a)*t};
+    const has=p=>p in v0||p in v1;
+    if(['x','y','k','sy','r'].some(has)){const q=g('k',1);el.style.transform=`translate(${g('x',0)}px,${g('y',0)}px) rotate(${g('r',0)}deg) scale(${q},${q*g('sy',1)})`}
+    if(has('o'))el.style.opacity=g('o',1);
+    if(has('dr'))el.style.strokeDashoffset=1-g('dr',1);
+    if(has('f')){const f=t<.5?(v0.f??v1.f):(v1.f??v0.f);if(f)el.setAttribute('fill',f)}
+  });
+};
+const scrubFrame=()=>{const vh=innerHeight;SCRUB.forEach(z=>{const top=z.m.getBoundingClientRect().top;if(top>vh*1.1||top<-vh)return;
+  let t=reduce?1:(vh*.5-top)/(vh*.5-vh*.04);t=t<0?0:t>1?1:t;t=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  if(Math.abs(t-z.t)>.002){z.t=t;blend(z.svg,z.name,z.a,z.b,t)}})};
+let scq=false;addEventListener('scroll',()=>{if(!scq){scq=true;requestAnimationFrame(()=>{scq=false;scrubFrame()})}},{passive:true});addEventListener('resize',scrubFrame);
+const setNow=(root,name,s)=>{root.classList.add('now');apply(root,name,s);root.getBoundingClientRect();requestAnimationFrame(()=>root.classList.remove('now'))};
+
+const addSparks=svg=>{const g=svg.querySelector('.spk');if(!g||g.childNodes.length)return;for(let i=0;i<16;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',290+Math.random()*220);c.setAttribute('cy',430+Math.random()*30);c.setAttribute('r',1.5+Math.random()*2.5);c.setAttribute('class','em');c.style.animationDuration=(3+Math.random()*3)+'s';c.style.animationDelay=(-Math.random()*5)+'s';g.appendChild(c)}};
+
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.classList.add('js');
+const wrapPic=img=>{const w=document.createElement('span');w.className='pic wait';w.title=img.alt;img.replaceWith(w);img.className='';w.appendChild(img);return w};
+const bigs=[...document.querySelectorAll('img.pic')].map(img=>{const w=wrapPic(img);img.loading='eager';if(!reduce){w.classList.remove('wait');w.classList.add('show','big')}else{w.classList.remove('wait')}return w});
+const unveil=w=>{if(!w||w.classList.contains('show'))return;const img=w.firstChild;const go=()=>requestAnimationFrame(()=>{w.classList.remove('wait');w.classList.add('show')});if(img.complete&&img.naturalWidth)go();else{img.loading='eager';img.addEventListener('load',go,{once:true})}};
+const picObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)unveil(e.target);else if(e.boundingClientRect.top>0){e.target.classList.remove('show');e.target.classList.add('wait')}}),{threshold:.6,rootMargin:'0px 0px -12% 0px'});
+const watchPics=()=>document.querySelectorAll('.pic.wait').forEach(p=>picObs.observe(p));
+watchPics();
+if(!reduce){
+  const cl=v=>v<0?0:v>1?1:v,ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,mix=(a,b,t)=>a+(b-a)*t;
+  const Z=bigs.map(w=>{const img=w.firstChild,hd=w.closest('.head');
+    const sp=document.createElement('div');sp.className='zsp';
+    sp.innerHTML='<div class="zs"><div class="zi"><img alt=""></div></div>';
+    const zs=sp.firstChild,zi=zs.firstChild,zim=zi.firstChild;zim.src=img.currentSrc||img.src;
+    const op=(img.style.objectPosition||'50% 50%').split(' ').map(v=>parseFloat(v)/100);
+    hd.parentNode.insertBefore(sp,hd);
+    return {w,img,sp,zs,zi,op,bw:0,bh:0,D:0}});
+  const size=()=>{const vw=innerWidth,vh=innerHeight,wide=vw>=1000;
+    Z.forEach(z=>{const ar=z.img.naturalWidth?z.img.naturalWidth/z.img.naturalHeight:1.4;
+      const cw=z.sp.parentNode.clientWidth;
+      let bw=wide?cw:vw-32,bh=bw/ar;const mh=vh*(wide?.76:.7);if(bh>mh){bh=mh;bw=bh*ar}
+      z.bw=bw;z.bh=bh;z.D=Math.round(vh*.42);
+      Object.assign(z.zs.style,{width:bw+'px',height:bh+'px'});z.sp.style.height=Math.round(bh+z.D)+'px'})};
+  const frame=()=>{const vh=innerHeight,T=innerWidth>=1000?84:14;
+    const M=Z.map(z=>({z,st:z.sp.getBoundingClientRect().top,E:z.zs.getBoundingClientRect(),R:z.w.getBoundingClientRect()}));
+    M.forEach(({z,st,E,R})=>{
+      if(z.bh===0)return;
+      if(st>vh){z.w.style.visibility='hidden';z.zi.style.visibility='';return}
+      const a=T-z.D*.35,b=T-z.D-z.bh;const k=ez(cl((a-st)/(a-b)));
+      if(k>=1){z.zi.style.visibility='hidden';z.w.style.visibility='';return}
+      z.zi.style.visibility='';z.w.style.visibility='hidden';
+      const s=Math.max(R.width/E.width,R.height/E.height),sk=mix(1,s,k);
+      const wk=mix(E.width,R.width/s,k),hk=mix(E.height,R.height/s,k);
+      const x0=(E.width-wk)*z.op[0],y0=(E.height-hk)*z.op[1];
+      const tx=mix(E.left,R.left,k)-E.left-x0*sk,ty=mix(E.top,R.top,k)-E.top-y0*sk;
+      z.zi.style.transform=`translate3d(${tx.toFixed(2)}px,${ty.toFixed(2)}px,0) scale(${sk.toFixed(4)})`;
+      const rad=mix(8,5,k)/sk;
+      z.zi.style.clipPath=`inset(${y0.toFixed(2)}px ${(E.width-x0-wk).toFixed(2)}px ${(E.height-y0-hk).toFixed(2)}px ${x0.toFixed(2)}px round ${rad.toFixed(2)}px)`;
+      z.zi.style.boxShadow='none';
+    })};
+  let q=false;const go=()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;frame()})}};
+  const re=()=>{size();frame()};
+  addEventListener('scroll',go,{passive:true});addEventListener('resize',re);Z.forEach(z=>z.img.addEventListener('load',re));re();
+}
+const wide=matchMedia('(min-width:1000px)').matches;
+document.querySelectorAll('.scene').forEach(sc=>{
+  const name=sc.dataset.f;const plate=sc.querySelector('.stage .plate');const beats=[...sc.querySelectorAll('.beat')];
+  if(wide){
+    const svg=plate.querySelector('svg');addSparks(svg);
+    let cur='';const set=b=>{if(cur===b.dataset.s)return;cur=b.dataset.s;beats.forEach(x=>x.classList.toggle('on',x===b));apply(svg,name,cur)};
+    setNow(svg,name,beats[0].dataset.s);beats[0].classList.add('on');cur=beats[0].dataset.s;
+    const beatObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(e.target)}),{rootMargin:'-48% 0px -51% 0px'});
+    beats.forEach(b=>beatObs.observe(b));
+  }else{
+    beats.forEach((b,i)=>{
+      const m=plate.cloneNode(true);m.classList.add('m');const hh=b.querySelector('.head');if(hh)hh.after(m);else b.insertBefore(m,b.firstChild);
+      const svg=m.querySelector('svg');addSparks(svg);
+      const from=name==='tab'?'set':(beats[i-1]||b).dataset.s;setNow(svg,name,from);
+      svg.classList.add('scrub');SCRUB.push({m,svg,name,a:from,b:b.dataset.s,t:-1});
+    });
+  }
+});
+
+scrubFrame();
+const fbObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');else if(e.boundingClientRect.top>0)e.target.classList.remove('in')}),{threshold:.35});document.querySelectorAll('.fb').forEach(f=>fbObs.observe(f));
+const figObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen');else if(e.boundingClientRect.top>0)e.target.classList.remove('seen')}),{threshold:.3});
+document.querySelectorAll('figure.icon').forEach(f=>figObs.observe(f));
+const rays=[...document.querySelectorAll('#pRays path')];
+const rayObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){rays.forEach((p,i)=>{p.style.transition=`stroke-dashoffset 1.6s ${.2+i*.25}s cubic-bezier(.65,.05,.2,1)`;p.style.strokeDashoffset=0})}else if(e.boundingClientRect.top>0){rays.forEach(p=>{p.style.transition='none';p.style.strokeDashoffset=1})}}),{threshold:.4});
+{const pr=document.querySelector('#pRays');if(pr)rayObs.observe(pr.closest('svg'))}
+
+const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t));
+const G=[107,110,117],R=[150,40,20],O=[255,106,26],Y=[255,236,180];
+const hot=t=>t<.35?mix(G,R,t/.35):t<.7?mix(R,O,(t-.35)/.35):mix(O,Y,(t-.7)/.3);
+const clamp=v=>Math.max(0,Math.min(1,v));
+const fire=$('#fire'),h0=$('#h0'),h1=$('#h1'),h2=$('#h2'),fill=$('#tlfill');
+const fla=[...document.querySelectorAll('#fire .fla')],fh=[...document.querySelectorAll('#fire .fh')],spk=[...document.querySelectorAll('#fire .spk')];
+let ticking=false;
+const tick=()=>{
+  ticking=false;const vh=innerHeight;
+  const r=fire.getBoundingClientRect();const heat=clamp((vh*.5-r.top)/(r.height*.42));
+  h0.setAttribute('stop-color',`rgb(${hot(heat)})`);h1.setAttribute('stop-color',`rgb(${hot(heat*.8)})`);h2.setAttribute('stop-color',`rgb(${hot(heat*.55)})`);
+  fla.forEach(e=>e.style.opacity=clamp(.15+heat*1.3));fh.forEach(e=>e.style.opacity=heat);spk.forEach(e=>e.style.opacity=clamp(heat*1.6-.3));
+  const t=tl.getBoundingClientRect();fill.style.height=Math.round(clamp((vh*.6-t.top)/t.height)*(t.height-20))+'px';
+};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(tick)}},{passive:true});
+addEventListener('resize',tick);tick();
+}
+</script>
+<script id="fnjs">(()=>{const GL={"covenant": ["Covenant", "", "A binding agreement between God and his people. In Scripture a covenant is sealed with sacrifice and blood."], "eucharist": ["Eucharist", "\u0395\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03af\u03b1", "Greek for thanksgiving. The Church's name for the Lord's Supper, also called Holy Communion."], "nature": ["Nature", "", "What something is. Christ has two natures, divine and human, united in one person without being blended or divided."], "nestorius": ["Nestorius", "", "Archbishop of Constantinople, who so separated Christ's divinity and humanity that they seemed to be two subjects. The Council of Ephesus condemned this view in 431."], "eutyches": ["Eutyches", "", "A monk of Constantinople, who taught that Christ's humanity was absorbed into his divinity. The Council of Chalcedon condemned this blending of the natures in 451."], "transub": ["Transubstantiation", "", "The Roman Catholic teaching that the whole substance of the bread and wine becomes Christ's body and blood, while their appearances remain."], "consub": ["Consubstantiation", "", "The view that Christ's body and blood are present together with the bread and wine, which remain. Lutherans usually reject the label, though it is often applied to them."], "real": ["Real presence", "", "The belief that Christ's body and blood are truly present in the Eucharist, and not only signified."], "energies": ["Energies", "\u1f18\u03bd\u03ad\u03c1\u03b3\u03b5\u03b9\u03b1\u03b9", "God's uncreated life shared with creation. Truly God, yet not the divine essence."]};const V={};const pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-live','polite');document.body.appendChild(pop);let cur=null;
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function verses(r){const m=r.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);if(!m)return '';const a=+m[3],b=+(m[4]||m[3]);let o=[];for(let v=a;v<=b;v++){const t=V[m[1]+' '+m[2]+':'+v];if(t)o.push((b>a?'<sup>'+v+'</sup>':'')+esc(t));}return '<p>'+o.join(' ')+'</p>';}
+function close(){pop.classList.remove('show');if(cur){cur.classList.remove('on');cur.setAttribute('aria-expanded','false');}cur=null;}
+function open(el,head,sub,body){if(cur===el){close();return;}close();cur=el;el.classList.add('on');el.setAttribute('aria-expanded','true');pop.innerHTML='<div class="ph"><span>'+head+(sub?' <small>'+sub+'</small>':'')+'</span><button type="button" class="px" aria-label="Close">Close &times;</button></div>'+body;pop.querySelector('.px').onclick=close;
+const r=el.getBoundingClientRect();const blk=(el.closest('p,li,.txt,figcaption,div')||el.parentElement).getBoundingClientRect();const W=Math.min(Math.max(blk.width,280),620,innerWidth-24);pop.style.width=W+'px';pop.style.maxWidth=W+'px';let x=blk.left;x=Math.max(12,Math.min(x,innerWidth-W-12));pop.style.left=(x+scrollX)+'px';pop.style.top=(r.bottom+scrollY+14)+'px';pop.style.setProperty('--cx',Math.max(18,Math.min(W-18,r.left+r.width/2-x))+'px');pop.classList.add('show');requestAnimationFrame(()=>{const pr=pop.getBoundingClientRect();const over=pr.bottom-(innerHeight-16);if(over>0){const room=r.top-70;scrollBy({top:Math.min(over,Math.max(0,room)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});}
+document.addEventListener('click',e=>{const tm=e.target.closest('.tm');if(tm){e.preventDefault();const d=GL[tm.dataset.t];open(tm,d[0],d[1],'<p>'+d[2]+'</p>');return;}const v=e.target.closest('.vr');const f=e.target.closest('sup.fn a');if(v){e.preventDefault();open(v,v.dataset.r,'Majority Standard Bible',verses(v.dataset.r));return;}if(f){e.preventDefault();const li=document.getElementById('n'+f.dataset.n);open(f,'Note '+f.dataset.n,'',li?'<p>'+li.querySelector('.nt').innerHTML+'</p>':'');return;}if(cur&&!pop.contains(e.target))close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+document.querySelectorAll('.vr,.tm,sup.fn a').forEach(el=>el.setAttribute('aria-expanded','false'));})();</script><script id="followjs">(()=>{const go=()=>{document.querySelectorAll('.scene[data-f=tab] svg').forEach(svg=>{const p=svg.querySelector('[data-k=path]'),y=svg.querySelector('[data-k=you]');if(!p||!y)return;
+ const off=parseFloat(getComputedStyle(p).strokeDashoffset)||0;const L=p.getTotalLength();const pt=p.getPointAtLength(Math.max(0,Math.min(1,1-off))*L);y.style.transform=`translate(${pt.x-130}px,${pt.y-470}px)`});requestAnimationFrame(go)};requestAnimationFrame(go)})();</script><script id="polishjs">(()=>{const st=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+const S=[.9,1,1.12,1.25,1.4];let i=S.indexOf(+st('bol-ts'));if(i<0)i=1;let hc=st('bol-hc')==='1';
+const root=document.documentElement;const set=()=>{root.style.setProperty('--ts',S[i]);root.classList.toggle('hc',hc);st('bol-ts',S[i]);st('bol-hc',hc?'1':'0');
+ if(lv)lv.textContent='Text size '+Math.round(S[i]*100)+'%';if(hb)hb.setAttribute('aria-pressed',hc);if(dn)dn.disabled=i===0;if(up)up.disabled=i===S.length-1;dispatchEvent(new Event('resize'))};
+const w=document.createElement('div');w.className='rc';w.innerHTML='<button type="button" aria-expanded="false" aria-label="Reading settings">Aa</button><div class="rp" role="group" aria-label="Reading settings"><b>Reading</b><div class="row"><button type="button" class="dn" aria-label="Smaller text">A&minus;</button><button type="button" class="up" aria-label="Larger text">A+</button></div><div class="lvl"></div><div class="row"><button type="button" class="hcb" aria-pressed="false">High contrast</button></div></div>';
+document.body.appendChild(w);const tg=w.firstChild,lv=w.querySelector('.lvl'),hb=w.querySelector('.hcb'),dn=w.querySelector('.dn'),up=w.querySelector('.up');
+tg.onclick=()=>{const o=w.classList.toggle('open');tg.setAttribute('aria-expanded',o)};
+dn.onclick=()=>{if(i>0){i--;set()}};up.onclick=()=>{if(i<S.length-1){i++;set()}};hb.onclick=()=>{hc=!hc;set()};
+document.addEventListener('click',e=>{if(!w.contains(e.target)){w.classList.remove('open');tg.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){w.classList.remove('open')}});set();})();</script></body>
+</html>

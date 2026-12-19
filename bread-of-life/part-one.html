@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Meal with God</title>
+<meta name="claude:search" content="A scrolling, illustrated essay with seven guiding questions and a closing comparison grid, on why every argument about the Eucharist has been an argument about Christ. Medieval icons, council frescoes, Reformation portraits, drawn diagrams and icons with drawn light carry the reader from the early Church through the councils and the Reformation to the Eastern teaching on God's energies, a forge where iron glows, and wheat in three soils. Ivory, navy, plum and gold, set like a printed book. A scrollytelling explainer on Christology and Eucharistic theology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f1e7,#1c1f30);--paper:light-dark(#fffbf4,#23273f);--sand:light-dark(#ede2d0,#272c47);--ink:light-dark(#262a40,#efe8dc);--soft:light-dark(#585c75,#b9b5c6);--navy:light-dark(#3f4769,#bcc3e6);--plum:light-dark(#673f63,#d3a6cd);--line:light-dark(rgba(63,71,105,.2),rgba(255,255,255,.14));--night:#1c1f30;--gold:#c99a3e;--gold2:#e7c27a;--ease:cubic-bezier(.65,.05,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 21px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Alegreya SC",Georgia,serif;font-weight:500;line-height:1.04;margin:0;color:var(--navy);text-wrap:balance}
+p{margin:0 0 .85em;max-width:36em;text-wrap:pretty}
+em{font-style:italic}
+img{display:block;max-width:100%}
+.col{max-width:760px;margin:0 auto;padding:0 max(5vw,20px)}
+.wide{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.hero{position:relative;min-height:min(96vh,980px);display:grid;align-items:end;background:#120e12;color:#f3ecdf;overflow:hidden}
+.hero .art{position:absolute;inset:0;background:url(img/supper.jpg) 52% 52%/cover no-repeat;animation:drift 26s ease-out both}
+@keyframes drift{from{transform:scale(1.14) translateY(2%)}to{transform:scale(1.02)}}
+.hero .bloom{position:absolute;left:30%;top:36%;width:40%;height:30%;background:radial-gradient(closest-side,rgba(255,220,150,.42),rgba(255,220,150,0));animation:breathe 6s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.55}to{opacity:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,18,.15) 0%,rgba(18,14,18,.25) 40%,rgba(18,14,18,.92) 82%),radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(10,8,14,.6) 100%)}
+.hero .in{position:relative;z-index:2;padding-block:0 clamp(48px,8vh,96px)}
+.hero h1{font-size:clamp(48px,8vw,108px);line-height:.95;color:#fbf5ea}
+.hero p{font-style:italic;font-size:clamp(22px,2.3vw,28px);color:#e6dccb;margin:18px 0 0;max-width:30em}
+.credit{font-size:15px;color:#b9ae9c;margin-top:26px;font-style:italic}
+</style>
+<style>
+.topbar{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px max(5vw,20px);display:flex;justify-content:space-between;gap:16px;font:500 16px "Alegreya SC",Georgia,serif}
+.topbar a{color:#f3ecdf;text-decoration:none;opacity:.85}.topbar a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.next{max-width:760px;margin:0 auto;padding:clamp(48px,7vw,90px) max(5vw,20px)}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -44px rgba(28,31,48,.55);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:0 40px 70px -40px rgba(28,31,48,.6)}
+.card .k{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.card h3{margin:4px 0 8px;font-size:clamp(28px,3.2vw,38px);color:var(--navy)}
+.card p{margin:0 0 10px}
+.card .go{font:500 18px "Alegreya SC",Georgia,serif;color:var(--plum)}
+.cards{display:grid;gap:22px;margin-top:34px}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style>
+<style>
+nav.scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;padding:8px max(5vw,20px);background:var(--bg);border-block:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--navy);text-decoration:none;font:500 17px/1 "Alegreya SC",Georgia,serif;padding:14px 14px}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--plum);outline:none;text-decoration:underline;text-underline-offset:6px}
+@media(min-width:1000px){nav.scroll{position:sticky;top:0;z-index:10}}
+.part{padding-block:clamp(72px,10vw,140px) clamp(32px,5vw,64px)}
+.part .no{font:italic 600 22px "Cormorant Garamond",Georgia,serif;color:var(--plum);margin-bottom:10px}
+.part h2{font-size:clamp(38px,5.4vw,64px);margin-bottom:22px}
+.part .intro{font-size:clamp(22px,2.1vw,25px);font-style:italic;color:var(--soft)}
+.drop::first-letter{float:left;font:700 4.1em/.78 "Alegreya SC",Georgia,serif;color:var(--gold);padding:.1em .12em 0 0}
+.recap{max-width:760px;margin:0 auto;padding:clamp(36px,5vw,60px) max(5vw,20px)}
+.recap div{border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:22px 0;font-size:22px;font-style:italic;color:var(--ink)}
+.recap b{font:500 18px "Alegreya SC",Georgia,serif;font-style:normal;color:var(--gold);margin-right:10px}
+figure.icon{margin:0 auto;max-width:1100px;padding:0 max(5vw,20px)}
+figure.icon .frame{position:relative;overflow:hidden;border-radius:6px;box-shadow:0 40px 70px -40px rgba(28,31,48,.65);background:#140f12}
+figure.icon .frame>div{aspect-ratio:16/9;background-size:cover;background-repeat:no-repeat;transform:scale(1.06);transition:transform 2.4s var(--ease)}
+figure.icon.seen .frame>div{transform:scale(1)}
+figure.icon .frame::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(10,8,14,.55) 100%);pointer-events:none}
+figure.icon figcaption,.platecap{font-size:16px;font-style:italic;color:var(--soft);margin-top:12px}
+@media(max-width:700px){figure.icon .frame>div{aspect-ratio:4/3}}
+</style>
+<style>
+.tl{list-style:none;margin:48px 0 0;padding:0 0 0 34px;position:relative;display:grid;gap:30px}
+.tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:1.5px;background:var(--line)}
+.tl .fill{position:absolute;left:9px;top:10px;width:1.5px;height:0;background:var(--gold)}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 132px;column-gap:24px;align-items:start}
+.tl li>div:first-child{min-width:0}
+.tl .pic{width:132px;height:168px;margin:6px 0 0;border-radius:5px}
+.tl .cap{grid-column:2;font-size:13.5px;line-height:1.3;font-style:italic;color:var(--soft);margin-top:6px}
+@media(max-width:620px){.tl li{grid-template-columns:minmax(0,1fr) 92px;column-gap:16px}.tl .pic{width:92px;height:118px}.tl .cap{display:none}}
+.tl li::before{content:"";position:absolute;left:-31px;top:12px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl .d{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.tl h4{margin:0;font:500 25px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.tl p{margin:6px 0 0}
+</style>
+<style>
+.scene{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,4vw,64px)}
+.stage{position:sticky;top:10vh;height:80vh;display:grid;place-items:center}
+.plate{position:relative;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 36px 60px -36px rgba(28,31,48,.6);background:#efe5d3}
+.plate::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.plate svg{display:block;width:100%;height:auto}
+.stage .plate{max-height:80vh}
+.beats{padding-block:14vh 24vh}
+.beat{min-height:84vh;display:flex;flex-direction:column;justify-content:center;transition:opacity .6s}
+.beat h3{font-size:clamp(34px,3.6vw,46px)}
+.beat .when{font:italic 600 22px "Cormorant Garamond",Georgia,serif;color:var(--plum);margin:6px 0 18px}
+.beat .m{display:none}
+.tq{font-size:18px;line-height:1.45;color:var(--soft);margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+.tq+.tq{border-top:0;padding-top:0;margin-top:6px}
+.tq b{font:500 16px "Alegreya SC",Georgia,serif;color:var(--plum);margin-right:8px}
+#fire .tq{color:#cfc8ba;border-color:rgba(255,255,255,.18)}#fire .tq b,.climax .tq b{color:var(--gold2)}.climax .tq{color:#cfc8ba;border-color:rgba(255,255,255,.18)}
+.head{display:block;margin-bottom:16px}
+.pic{display:block;width:100%;height:min(30vh,300px);object-fit:cover;border-radius:6px;margin-bottom:18px;box-shadow:0 24px 40px -26px rgba(28,31,48,.6);background:#2a2430}
+.head .when{margin-bottom:4px}
+.pic{position:relative;overflow:hidden;isolation:isolate;background:var(--sand)!important}
+.pic>img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+.pic::after{content:"";position:absolute;inset:-20% -60%;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,236,200,.38) 50%,transparent 60%);transform:translateX(-70%);opacity:0}
+.js .pic.wait>img{clip-path:inset(46% 0 46% 0);transform:scale(1.22);filter:brightness(.55) saturate(.5) blur(5px);opacity:.2}
+.pic.show>img{clip-path:inset(0 0 0 0);transform:scale(1);filter:none;opacity:1;transition:clip-path 1.5s cubic-bezier(.65,0,.35,1),opacity .9s ease,filter 1.9s ease .15s,transform 5.5s cubic-bezier(.16,1,.3,1)}
+.pic.show::after{animation:sweep 1.8s cubic-bezier(.4,0,.2,1) .7s 1 both}
+@keyframes sweep{0%{transform:translateX(-70%);opacity:0}25%{opacity:1}100%{transform:translateX(70%);opacity:0}}
+@media(prefers-reduced-motion:reduce){.js .pic.wait>img{clip-path:none;transform:none;filter:none;opacity:1}.pic::after{display:none}}
+.zsp{position:relative;display:block}
+.zs{position:sticky;top:14px;margin:0 auto}
+@media(min-width:1000px){.zs{top:84px;margin:0}}
+.zi{position:absolute;inset:0;transform-origin:0 0;will-change:transform,clip-path}
+.zi img{display:block;width:100%;height:100%}
+.src{font-size:15px;font-style:italic;color:var(--soft);line-height:1.35}
+.beat .head+p{margin-top:14px}
+@media(max-width:999px){
+ .head{display:flex;gap:18px;align-items:center}
+ .pic{width:104px;height:132px;flex:none;margin:0;border-radius:5px}
+ .head h3{font-size:clamp(26px,7vw,34px);overflow-wrap:anywhere}
+}
+
+.mv{transition:transform 1.2s var(--ease),opacity .9s ease,stroke-dashoffset 1.4s var(--ease);transform-box:fill-box;transform-origin:50% 50%}
+.now .mv,.scrub .mv{transition:none!important}
+.grow{transform-origin:50% 100%!important}
+.slbl{font-family:"Alegreya SC",Georgia,serif;font-weight:500}
+@media(min-width:1000px){.beat:not(.on){opacity:.4}}
+@media(max-width:999px){
+ .scene{display:block}
+ .stage{display:none}
+ .beats{padding:0}
+ .beat{min-height:0;padding:0 0 64px;display:block}
+ .beat .m{display:block;margin:0 auto 26px;max-width:640px}
+ .beat>.txt{max-width:640px;margin:0 auto}
+}
+</style>
+<style>
+.duel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:44px}
+.duel svg{width:100%;max-width:300px;height:auto;display:block;margin-bottom:18px}
+.duel .who{font:italic 600 20px "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.duel h3{font-size:clamp(30px,3.4vw,40px);margin:6px 0 14px}
+.pull{margin:64px 0 0;padding:34px 0 0;border-top:1px solid var(--gold);font:500 clamp(32px,4.6vw,56px)/1.06 "Alegreya SC",Georgia,serif;color:var(--plum);max-width:18em;text-wrap:balance}
+@media(max-width:720px){.duel{grid-template-columns:1fr}}
+</style>
+<style>
+.climax{background:var(--night);color:#ece5d8;padding-block:clamp(64px,9vw,120px)}
+.climax h3{color:#f7f1e7;font-size:clamp(36px,4.4vw,54px)}
+.climax .when{font:italic 600 23px "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin:8px 0 22px}
+.climax .plate{background:#0f0e18;max-width:1100px;margin:0 auto 52px}
+.climax .drop::first-letter{color:var(--gold2)}
+.climax figcaption{font-size:16px;font-style:italic;color:#a9a294;margin-top:12px;max-width:1100px;margin-inline:auto}
+</style>
+<style>
+#fire{background:var(--night);color:#ece5d8}
+#fire h2,#fire h3{color:#f7f1e7}#fire .no,#fire .when{color:var(--gold2)}#fire .intro{color:#cfc8ba}
+#fire .plate{background:#0e0e19}
+.fl{animation:flick 1.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.fl:nth-child(2){animation-duration:1.05s;animation-delay:-.4s}.fl:nth-child(3){animation-duration:1.75s;animation-delay:-.8s}.fl:nth-child(4){animation-duration:1.2s}
+@keyframes flick{0%{transform:scale(.92,.84) skewX(-3deg)}50%{transform:scale(1.02,1.04) skewX(2deg)}100%{transform:scale(.96,1.1) skewX(-1deg)}}
+.em{animation:rise 4.5s linear infinite;transform-box:fill-box}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-260px);opacity:0}}
+.breathe2{animation:breathe 5s ease-in-out infinite alternate}
+</style>
+<style>
+.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);margin-top:40px}
+.dl>div{padding:22px 0;border-top:1px solid var(--line)}
+.dl h4{margin:0;font:500 28px/1.1 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.dl .gk{font-size:21px;color:var(--gold);margin-left:10px}
+.dl i{display:block;color:var(--plum);margin:2px 0 6px}
+.dl p{margin:0}
+.aside{margin-top:48px;padding:30px 0 0;border-top:2px solid var(--gold);max-width:44em}
+.aside h4{margin:0 0 8px;font:500 24px "Alegreya SC",Georgia,serif;color:var(--navy)}
+@media(max-width:720px){.dl{grid-template-columns:1fr}}
+</style>
+<style>
+.answers{padding-block:clamp(64px,9vw,120px);background:var(--bg)}
+.answers h2{font-size:clamp(36px,5vw,58px);margin-bottom:18px}
+.sc7{overflow-x:auto;margin-top:34px}
+.sc7 table{border-collapse:collapse;width:100%;min-width:860px;font-size:17px}
+.sc7 th{font:500 15px/1.2 "Alegreya SC",Georgia,serif;color:var(--navy);text-align:center;padding:10px 8px;border-bottom:2px solid var(--gold);vertical-align:bottom}
+.sc7 th:first-child,.sc7 td:first-child{text-align:left}
+.sc7 td{padding:14px 8px;border-bottom:1px solid var(--line);text-align:center}
+.sc7 td:first-child b{display:block;font:500 20px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy)}
+.sc7 td:first-child span{font-style:italic;color:var(--soft);font-size:16px}
+.sc7 tr.or td{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12))}
+.mk{display:inline-block;width:20px;height:20px;border-radius:50%;vertical-align:middle;border:2px solid var(--navy)}
+.mk.y{background:var(--navy)}.mk.p{background:linear-gradient(90deg,var(--navy) 50%,transparent 50%)}.mk.n{background:transparent}.mk.s{border:0;width:18px;height:2px;border-radius:0;background:var(--soft)}
+.or .mk.y{background:radial-gradient(circle at 35% 30%,#f8dca2,#d48c45 30%,#a83c26 66%,#5c1914);border-color:#a83c26}
+.legend{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;color:var(--soft);font-size:17px}
+.legend .mk{margin-right:8px}
+.sc7 tbody tr{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s var(--ease)}
+.sc7.in tbody tr{opacity:1;transform:none}
+.sc7.in tbody tr:nth-child(2){transition-delay:.25s}.sc7.in tbody tr:nth-child(3){transition-delay:.5s}.sc7.in tbody tr:nth-child(4){transition-delay:.75s}.sc7.in tbody tr:nth-child(5){transition-delay:1s}.sc7.in tbody tr:nth-child(6){transition-delay:1.4s}
+@media(max-width:760px){
+ .sc7 table{min-width:0}.sc7 thead{display:none}
+ .sc7 tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+ .sc7 td{display:flex;justify-content:space-between;align-items:center;gap:14px;border:0;padding:5px 0;text-align:left}
+ .sc7 td:first-child{display:block;padding-bottom:8px}
+ .sc7 td:not(:first-child)::before{content:attr(data-l);font:500 16px "Alegreya SC",Georgia,serif;color:var(--plum)}
+ .sc7 tr.or{padding-inline:12px;border-radius:10px}
+}
+@media (prefers-reduced-motion:reduce){.sc7 tbody tr{opacity:1;transform:none}}
+</style>
+<style>
+.close{position:relative;min-height:90vh;display:grid;align-items:end;color:#f3ecdf;overflow:hidden;background:#120e12}
+.close .art{position:absolute;inset:0;background:url(img/pascha.jpg) 50% 58%/cover no-repeat}
+.close::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,18,.2) 0%,rgba(18,14,18,.35) 45%,rgba(18,14,18,.94) 85%)}
+.close .in{position:relative;z-index:2;padding-block:0 clamp(56px,9vh,110px);text-align:center}
+.close blockquote{margin:0 auto;font:500 clamp(36px,6vw,72px)/1.04 "Alegreya SC",Georgia,serif;max-width:16em;color:var(--gold2);text-wrap:balance}
+.close cite{display:block;margin-top:20px;font-style:italic;color:#ddd2c0;font-size:22px}
+footer{padding:40px max(5vw,20px) 56px;color:var(--soft);font-size:16px;line-height:1.5}
+footer p{max-width:60em}
+</style>
+<style>
+section#preframe,section#partone{padding-top:clamp(56px,9vw,110px)}
+section#preframe h2,section#partone h2{margin-bottom:22px}
+footer{margin-top:clamp(40px,6vw,80px);padding:28px max(5vw,20px) 56px;border-top:1px solid var(--line);color:var(--soft);font-size:14.5px;line-height:1.55;font-style:italic}
+footer p{max-width:880px;margin:0 auto 10px}
+footer::before{content:"Notes and credits";display:block;max-width:880px;margin:0 auto 12px;font:500 13px "Alegreya SC",Georgia,serif;font-style:normal;letter-spacing:.06em;color:var(--plum)}
+</style>
+<style>
+.sc7 .tw{min-width:1000px;font-size:15px}
+.sc7 .tw th span{display:block;font:italic 14px "Cormorant Garamond",Georgia,serif;color:var(--soft);margin-top:3px}
+.sc7 .tw td{vertical-align:top;text-align:left;padding:12px 8px;line-height:1.3}
+.sc7 .tw td .mk{display:block;margin:0 0 6px}
+.sc7 .tw td.q{font:500 16px/1.2 "Alegreya SC",Georgia,serif;color:var(--navy);width:150px}
+.sc7 .tw .or{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12))}
+.sc7 .tw tbody tr{opacity:0;transform:translateY(10px)}
+.sc7.in .tw tbody tr{opacity:1;transform:none}
+.sc7.in .tw tbody tr:nth-child(n){transition-delay:calc(var(--i,0)*.12s)}
+.sc7 .tn{display:none}
+@media(max-width:999px){.sc7 .tw{display:none}.sc7 .tn{display:grid;gap:18px}
+ .vc{border:1px solid var(--line);border-radius:10px;padding:16px 16px 8px;background:var(--paper);opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s var(--ease)}
+ .sc7.in .vc{opacity:1;transform:none}
+ .vc.or{background:light-dark(rgba(201,154,62,.14),rgba(231,194,122,.12));border-color:var(--gold)}
+ .vc h4{font:500 21px/1.15 "Alegreya SC",Georgia,serif;color:var(--navy);margin:0 0 8px}.vc h4 span{display:block;font:italic 16px "Cormorant Garamond",Georgia,serif;color:var(--soft)}
+ .vc .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:9px 0;border-top:1px solid var(--line);align-items:center}
+ .vc .r b{grid-column:1/-1;font:500 15px "Alegreya SC",Georgia,serif;color:var(--plum)}
+ .vc .r span{font-size:17px;line-height:1.3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;animation:none!important}.sc7 .tw tbody tr,.vc{opacity:1!important;transform:none!important}}
+</style>
+<style>
+.food{list-style:none;margin:48px 0 0;padding:0;position:relative}
+.food::before{content:"";position:absolute;left:31px;top:40px;bottom:40px;width:1.5px;background:linear-gradient(var(--line),var(--gold),var(--line))}
+.fb{display:grid;grid-template-columns:64px minmax(0,1fr);gap:26px;padding:0 0 clamp(40px,6vw,64px)}
+.fem{width:64px;height:64px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 1.5px var(--gold),0 14px 24px -14px rgba(28,31,48,.45);position:relative;z-index:1;overflow:visible}
+.fem g{fill:none;stroke:var(--plum);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:scale(.78);transform-origin:32px 32px}
+.fem path,.fem circle{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.65,.05,.2,1)}
+.fb.in .fem path,.fb.in .fem circle{stroke-dashoffset:0}
+.fbn{grid-column:1/-1;margin:0 0 22px;position:relative;z-index:1;background:var(--bg)}
+.fbi{overflow:hidden;border-radius:6px;aspect-ratio:2.6/1;box-shadow:0 28px 50px -34px rgba(28,31,48,.6)}
+.fbi img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.6s cubic-bezier(.16,1,.3,1)}
+.fb.in .fbi img{transform:scale(1)}
+.fbn figcaption{font-size:15.5px;line-height:1.35;font-style:italic;color:var(--soft);margin-top:9px}
+@media(max-width:620px){.fbi{aspect-ratio:2/1}}
+.fb h3{margin:6px 0 10px;font-size:clamp(28px,3vw,36px)}
+.fb p{margin:0 0 14px}
+@media(max-width:620px){.food::before{left:21px}.fb{grid-template-columns:44px minmax(0,1fr);gap:16px}.fem{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.fem path,.fem circle{stroke-dashoffset:0}}
+</style>
+<style>
+.mvo{list-style:none;position:relative;z-index:1;background:var(--bg);text-align:center;padding:clamp(40px,7vw,90px) 0 clamp(36px,5vw,60px);margin:0 0 clamp(24px,4vw,40px)}
+.mvo .mvn{font:500 clamp(46px,6vw,72px)/1 "Alegreya SC",Georgia,serif;color:var(--gold)}
+.mvo h3{font-size:clamp(34px,4.6vw,52px);margin:8px 0 14px;color:var(--navy)}
+.mvo p{max-width:34em;margin:0 auto;font-style:italic;font-size:clamp(20px,2vw,23px);color:var(--soft)}
+.mvo::before,.mvo::after{content:"";display:block;width:90px;height:1px;background:var(--gold);margin:0 auto 26px}
+.mvo::after{margin:26px auto 0}
+.mvr{list-style:none;position:relative;z-index:1;background:var(--bg);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:20px 0;margin:0 0 clamp(20px,3vw,32px);font-size:21px;font-style:italic}
+.mvr b{font:500 17px "Alegreya SC",Georgia,serif;font-style:normal;color:var(--gold);margin-right:10px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;animation:none!important}.fbi img{transform:none!important}}
+</style>
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))!important;gap:18px}
+.topbar a[aria-current]{color:var(--gold2);text-decoration:underline;text-underline-offset:5px}
+.bridge{font-size:clamp(20px,2vw,23px);font-style:italic;color:var(--ink);margin-top:clamp(36px,5vw,56px);padding-top:24px;border-top:1px solid var(--line)}
+ol.q7 li p+p{margin-top:6px}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:16px;font-style:italic;color:var(--soft)}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{width:16px;height:16px;border-radius:50%;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+</style>
+<style id="vizcss">
+.vizpin{position:relative}
+.tq+h3,.tq+h2,.tq+.recap{margin-top:clamp(44px,6vw,72px)!important}
+.part .tq:last-child{margin-bottom:12px}
+.viz{margin:clamp(28px,4vw,44px) 0;background:radial-gradient(ellipse at 50% 35%,#fffaf0 0%,#f6ecda 60%,#ead9bd 100%);border:1px solid rgba(120,92,52,.28);border-radius:14px;padding:clamp(12px,2.2vw,24px);box-shadow:0 30px 60px -38px rgba(20,16,24,.7),inset 0 0 0 6px rgba(255,255,255,.35);color:#262a40;z-index:1}
+.viz svg{display:block;width:100%;height:auto}
+.viz figcaption{font:italic 16px/1.4 'Cormorant Garamond',Georgia,serif;color:#5b5368;margin-top:14px;text-align:center}
+.vleg{display:grid;gap:10px 14px;margin-top:10px}
+.vleg>div{text-align:center;opacity:.28;transition:opacity .25s}
+.vleg b{display:block;font:600 17px/1.25 'Alegreya SC',Georgia,serif;letter-spacing:.05em;color:#3f2f4a}
+.vleg i{display:block;font:italic 17px/1.3 'Cormorant Garamond',Georgia,serif;color:#6b5a6e}
+.vleg.pz{grid-template-columns:repeat(3,1fr)}
+.vleg.cv{grid-template-columns:repeat(3,1fr)}
+@media (min-width:760px){.vleg.cv{display:none}}
+@media (max-width:520px){.vleg{gap:8px 8px}.vleg b{font-size:14px;letter-spacing:.01em}.vleg i{font-size:14.5px}}
+@media (max-width:759px){.viz .cv-t{display:none}}
+.vq{text-align:center;font:italic 600 clamp(22px,3vw,30px)/1.3 'Cormorant Garamond',Georgia,serif;color:#7d2a2f;margin-top:8px;opacity:0}
+.tg{display:grid;place-items:center;text-align:center;padding:8px 0 4px;position:relative}
+.tg .ref{font:600 13px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#673f63;height:16px;position:relative;width:100%}
+.tg .ref span,.tg .gk span,.tg .gl span{position:absolute;left:0;right:0}
+.tg .ref .b,.tg .gk .b,.tg .gl .b{opacity:0}.tg .word .b i{opacity:0}
+.tg .word{position:relative;height:clamp(84px,14vw,130px);width:100%;font:700 clamp(68px,12vw,116px)/1 'Cormorant Garamond',Georgia,serif;color:#262a40;margin:10px 0 4px}
+.tg .word span{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center}
+.tg .word i{font-style:normal;display:inline-block;will-change:transform,opacity}
+.tg .word .b i{color:#9b3d22}
+.tg .gk{position:relative;height:34px;width:100%;font:italic 600 28px/1 'Cormorant Garamond',Georgia,serif;color:#a87a22}
+.tg .gl{position:relative;height:24px;width:100%;font:italic 19px/1.2 'Cormorant Garamond',Georgia,serif;color:#5b5368;margin-top:6px}
+@keyframes vflick{0%,100%{transform:scale(1,1)}30%{transform:scale(.94,1.06)}60%{transform:scale(1.05,.95)}}
+.vfl{transform-box:fill-box;transform-origin:50% 100%;animation:vflick 1.6s ease-in-out infinite}
+.vfl.b2{animation-duration:1.1s;animation-delay:-.4s}
+@media (prefers-reduced-motion:reduce){.vfl{animation:none}}
+</style><style id="fncss">
+.vr{all:unset;cursor:pointer;color:inherit;border-bottom:1px dotted color-mix(in srgb,var(--plum) 70%,transparent);transition:color .2s,border-color .2s}
+.vr:hover,.vr:focus-visible,.vr.on{color:var(--plum);border-bottom-color:var(--plum)}
+.vr:focus-visible,.fn a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:2px}
+sup.fn{font-size:.62em;line-height:0;margin-left:1px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700}
+sup.fn a{color:var(--gold);text-decoration:none;padding:0 2px}
+sup.fn a:hover{color:var(--plum)}
+.pop{position:absolute;z-index:60;max-width:min(380px,calc(100vw - 32px));background:var(--paper);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;box-shadow:0 14px 40px rgba(28,31,48,.22);padding:14px 18px 16px;font-size:17px;line-height:1.55;opacity:0;transform:translateY(6px);transition:opacity .18s,transform .18s;pointer-events:none}
+.pop.show{opacity:1;transform:none;pointer-events:auto}
+.pop .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px;font:600 13px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--plum)}
+.pop .ph small{font-weight:500;text-transform:none;letter-spacing:0;color:var(--soft)}
+.pop .px{all:unset;cursor:pointer;color:var(--soft);font-size:20px;line-height:1;padding:0 2px}
+.pop sup{font-size:.7em;color:var(--gold);font-weight:700;margin-right:3px}
+.pop p{margin:0}
+.pop::before{content:"";position:absolute;top:-9px;left:var(--cx,40px);width:14px;height:14px;background:var(--paper);border-left:1px solid var(--line);border-top:3px solid var(--gold);transform:translateX(-50%) rotate(45deg);border-top-left-radius:3px}
+.pop .px{font:600 13px/1 system-ui,sans-serif!important;letter-spacing:.06em;text-transform:uppercase;color:var(--plum)!important;border:1px solid var(--line);border-radius:999px;padding:6px 10px!important}
+.pop{max-height:none}
+section#hard,section#parttwo,section#partthree,section#partfour{padding-top:clamp(56px,9vw,110px)}
+#questions details summary{cursor:pointer;display:inline-block;margin-top:8px;font:600 14px/1 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--plum);border-bottom:1.5px dotted var(--plum);padding-bottom:3px}
+#questions details[open] summary{color:var(--soft)}
+#questions details p{margin-top:10px}
+.thesis{padding:clamp(56px,8vw,110px) 0}
+.thesis .big{font:600 clamp(30px,4vw,48px)/1.18 'Cormorant Garamond',Georgia,serif;color:var(--ink);max-width:24ch;margin:0 0 24px}
+.thesis .big span{color:#a8792a;font-style:italic}
+#answer{background:var(--sand);border-block:1px solid var(--line)}
+ol.q7{list-style:none;padding:0;margin:30px 0;display:grid;gap:26px;counter-reset:q}
+ol.q7>li{counter-increment:q;display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+ol.q7>li::before{content:counter(q);font:600 22px/1 'Alegreya SC',Georgia,serif;color:#a8792a;border:2px solid var(--gold);border-radius:50%;width:42px;height:42px;display:grid;place-items:center}
+ol.q7 h4{font:600 clamp(22px,2.4vw,26px)/1.25 'Alegreya SC',Georgia,serif;color:var(--plum);margin:6px 0 6px}
+.hint{max-width:880px;margin:0 auto;padding:16px max(5vw,20px) 0;font:italic 17px/1.4 'Cormorant Garamond',Georgia,serif;color:var(--soft);text-align:center}
+.hint b{font-style:normal;color:var(--plum);border-bottom:1.5px dotted var(--plum);font-weight:600}
+.hint s{text-decoration:none;color:var(--gold);font-weight:700;font-style:normal}
+.notes{margin:clamp(40px,6vw,72px) auto 0}
+.notes h2{font-size:clamp(22px,3vw,28px);margin-bottom:12px}
+.notes ol{padding-left:1.6em;margin:0;color:var(--soft);font-size:15.5px;line-height:1.6}
+.notes li{margin:0 0 8px;padding-left:4px}
+.notes li:target{color:var(--ink)}
+.notes .bk{color:var(--gold);text-decoration:none;margin-left:6px;font-size:13px}
+@media (prefers-reduced-motion:reduce){.pop{transition:none}}
+.tq{font-size:20px!important;line-height:1.5}.tq b{font-size:17px!important}
+.notes ol{font-size:17px!important}.hint{font-size:18.5px!important}.pop{font-size:18.5px!important}
+.scene .beat>.txt{border-radius:14px;padding:20px 24px;margin-left:-24px;border-left:4px solid transparent;transition:background .45s,box-shadow .45s,border-color .45s}
+.scene .beat.on>.txt{background:var(--paper);border-left-color:var(--gold);box-shadow:0 22px 44px -30px rgba(28,31,48,.55)}
+@media (max-width:999px){.scene .beat>.txt{margin-left:0;padding:16px 16px}}
+</style><style id="tmcss">.tm{all:unset;cursor:pointer;border-bottom:1px dashed var(--gold);transition:color .2s}.tm:hover,.tm:focus-visible,.tm.on{color:var(--plum)}.tm:focus-visible{outline:2px solid var(--gold);outline-offset:2px}</style><style id="polishcss">
+/* illuminated openings */
+p.drop::first-letter{float:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:4.4em;line-height:.82;padding:.14em .16em .08em;margin:.06em .16em 0 0;color:#5c1622;
+ background-color:#d8ae55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23fff6d8' stroke-opacity='.35' stroke-width='1.2'%3E%3Cpath d='M0 30c10-14 20-14 30 0s20 14 30 0M30 0c-14 10-14 20 0 30s14 20 0 30'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#f7e3a4 0%,#c9973a 42%,#f3d58b 58%,#9c6f28 100%);
+ border:3px double #7a5420;border-radius:5px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4),0 8px 16px -8px rgba(40,20,10,.55);text-shadow:0 1px 0 rgba(255,248,220,.55)}
+.mvn{background:linear-gradient(135deg,#f7e3a4,#c9973a 45%,#f3d58b 60%,#9c6f28)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 2px 2px rgba(60,30,10,.25))}
+/* reading controls */
+.rc{position:fixed;left:16px;bottom:16px;z-index:70;font:600 15px/1 system-ui,sans-serif}
+.rc>button{all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--paper);color:var(--plum);border:1px solid var(--line);box-shadow:0 10px 26px -10px rgba(0,0,0,.5);font:700 20px/1 'Cormorant Garamond',Georgia,serif}
+.rc>button:focus-visible,.rc .rp button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.rc .rp{position:absolute;left:0;bottom:62px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);padding:12px;display:none;min-width:236px}
+.rc.open .rp{display:block}
+.rc .rp b{display:block;font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:2px 4px 8px}
+.rc .row{display:flex;gap:8px;margin-bottom:10px}
+.rc .rp button{all:unset;cursor:pointer;flex:1;text-align:center;padding:10px 0;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 17px/1 'Cormorant Garamond',Georgia,serif}
+.rc .rp button[aria-pressed="true"]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.rc .rp .lvl{font:500 13px/1 system-ui,sans-serif;color:var(--soft);text-align:center;margin:-2px 0 10px}
+:is(.col,.txt,.notes,.cards,.wide>.intro,.mxd):not(:is(.col,.txt,.notes,.cards) *){zoom:var(--ts,1)}
+html.hc{--ink:light-dark(#000,#fff);--soft:light-dark(#1b1b1b,#f1f1f1);--bg:light-dark(#fff,#000);--paper:light-dark(#fff,#0c0c0c);--sand:light-dark(#f6f6f6,#121212);--line:light-dark(rgba(0,0,0,.55),rgba(255,255,255,.55));--plum:light-dark(#4b1d48,#f0c6ec)}
+html.hc .beat:not(.on){opacity:.8!important}
+html.hc .vr,html.hc .tm{border-bottom-width:2px}
+html.hc p,html.hc li{font-weight:500}
+@media print{.rc{display:none}}
+</style><style id="tintcss">:root{--bg:light-dark(#f4ead6,#221f1a);--sand:light-dark(#ecdfc6,#2a2620)}html,body{background:var(--bg)}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <radialGradient id="gD" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#f8dca2"/><stop offset=".3" stop-color="#d48c45"/><stop offset=".66" stop-color="#a83c26"/><stop offset="1" stop-color="#5c1914"/></radialGradient>
+  <radialGradient id="gG" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#e2e2e4"/><stop offset="1" stop-color="#6f6f78"/></radialGradient>
+  <radialGradient id="gH" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#bcd1e2"/><stop offset=".55" stop-color="#5f7f9a"/><stop offset="1" stop-color="#2f4559"/></radialGradient>
+  <radialGradient id="gL" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="#f6e0b2"/><stop offset=".55" stop-color="#d8b57a"/><stop offset="1" stop-color="#9c7038"/></radialGradient>
+  <radialGradient id="gS" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff6dc"/><stop offset=".5" stop-color="#ecc983"/><stop offset="1" stop-color="#c99a3e"/></radialGradient>
+  <radialGradient id="gHalo"><stop offset="0" stop-color="#e7c27a" stop-opacity=".55"/><stop offset="1" stop-color="#e7c27a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gShadow"><stop offset="0" stop-color="#1c1f30" stop-opacity=".35"/><stop offset="1" stop-color="#1c1f30" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gU" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5f7f9a" stop-opacity=".5"/><stop offset="1" stop-color="#5f7f9a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="plateL" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f1e6d3"/><stop offset="1" stop-color="#dfcfb5"/></radialGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e6c4"/><stop offset=".6" stop-color="#f3ead9"/><stop offset="1" stop-color="#e8dcc6"/></linearGradient>
+  <linearGradient id="altar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4f4a"/><stop offset="1" stop-color="#5a2f33"/></linearGradient>
+  <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#e7c27a" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7c27a" stop-opacity=".5"/><stop offset="1" stop-color="#e7c27a" stop-opacity="0"/></linearGradient>
+  <radialGradient id="room" cx=".5" cy=".66" r=".78"><stop offset="0" stop-color="#5a2a12"/><stop offset=".45" stop-color="#28192b"/><stop offset="1" stop-color="#0e0e19"/></radialGradient>
+  <linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d2c2c"/><stop offset="1" stop-color="#1b1315"/></linearGradient>
+  <pattern id="bricks" width="64" height="32" patternUnits="userSpaceOnUse"><rect width="64" height="32" fill="url(#brick)"/><path d="M0 16H64M0 0H64M32 0V16M0 16V32M64 16V32" stroke="#130d0f" stroke-width="2.5"/></pattern>
+  <radialGradient id="mouth" cx=".5" cy=".9" r=".85"><stop offset="0" stop-color="#ffefbf"/><stop offset=".25" stop-color="#ffaf45"/><stop offset=".6" stop-color="#d9481a"/><stop offset="1" stop-color="#3a0d05"/></radialGradient>
+  <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".35" stop-color="#ff9a2e"/><stop offset=".75" stop-color="#e2431a" stop-opacity=".6"/><stop offset="1" stop-color="#e2431a" stop-opacity="0"/></linearGradient>
+  <radialGradient id="coal"><stop offset="0" stop-color="#fff0b0"/><stop offset=".4" stop-color="#ff8a2a"/><stop offset="1" stop-color="#5a1406"/></radialGradient>
+  <radialGradient id="fglow"><stop offset="0" stop-color="#ffb347" stop-opacity=".6"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <radialGradient id="heat" cx=".5" cy="1" r="1.05"><stop id="h0" offset="0" stop-color="#6b6e75"/><stop id="h1" offset=".55" stop-color="#5b5e66"/><stop id="h2" offset="1" stop-color="#4a4d55"/></radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+  <marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#673f63"/></marker>
+ </defs>
+</svg>
+<style>#partone a,#parttwo a,#partthree a,#partfour a{color:var(--plum);text-underline-offset:3px}</style>
+<header class="hero"><nav class="topbar"><a href="index.html">All parts</a><a href="part-one.html" aria-current="page">Part One</a><a href="part-two.html">Part Two</a><a href="part-three.html">Part Three</a><a href="part-four.html">Part Four</a></nav>
+  <div class="art" role="img" aria-label="Tapestry of the Israelites gathering manna, after Alessandro Allori" style="background-image:url(img/hero-manna.jpg);background-position:50% 40%"></div>
+  <div class="in wide">
+    <h1>A meal<br>with God</h1>
+    <p>Part One. The story in Scripture behind Communion.</p>
+    <div class="credit"><em>The Gathering of Manna</em>, tapestry after Alessandro Allori, 1595 to 1596, The Metropolitan Museum of Art</div>
+  </div>
+</header>
+<p class="hint">Tap or click any <b>verse</b>, <b style="border-bottom-style:dashed;border-color:var(--gold)">term</b> or note number<s>¹</s> to read it right where you are. <a href="part-four.html#words" style="color:var(--plum)">See all the terms</a>.</p>
+<section class="hard" id="hard">
+  <div class="col">
+    <h2>The hard saying</h2>
+    <p class="drop">In a synagogue in Capernaum, Jesus told a crowd that they must eat his flesh. They asked the question most modern readers ask, "How can this man give us his flesh to eat?" (<a href="#" role="button" class="vr" data-r="John 6:52">John 6:52</a>). Jesus did not soften his words. He pressed further and said that whoever does not eat his flesh and drink his blood has no life (<a href="#" role="button" class="vr" data-r="John 6:53">6:53</a>). In the next verses John switches to a blunter Greek verb, <em>trōgō</em>, which some scholars render as "chew" or "gnaw" (<a href="#" role="button" class="vr" data-r="John 6:54-58">6:54-58</a>). Even his own disciples said, "This is an hard saying; who can hear it?" (<a href="#" role="button" class="vr" data-r="John 6:60">6:60</a>). Many of them left (<a href="#" role="button" class="vr" data-r="John 6:66">6:66</a>).</p>
+<figure class="viz" data-viz="trogo" data-d=".6" aria-label="In John 6:53 the Greek word for eat is phagēte. From 6:54 John uses trōgōn, to chew or gnaw.">
+  <div class="tg" aria-hidden="true">
+    <div class="ref"><span class="a">John 6:53</span><span class="b">John 6:54</span></div>
+    <div class="word"><span class="a"><i>e</i><i>a</i><i>t</i></span><span class="b"><i>g</i><i>n</i><i>a</i><i>w</i></span></div>
+    <div class="gk"><span class="a">φάγητε, phagēte</span><span class="b">τρώγων, trōgōn</span></div>
+    <div class="gl"><span class="a">to eat</span><span class="b">to chew, to gnaw</span></div>
+  </div>
+  <figcaption>Between verses 53 and 54 the Greek verb for eating changes.</figcaption>
+</figure>
+    <p>Their revulsion had deep roots. Since the days of Noah, God had forbidden anyone to eat blood, because "the life of the flesh is in the blood" (<a href="#" role="button" class="vr" data-r="Genesis 9:4">Genesis 9:4</a>, <a href="#" role="button" class="vr" data-r="Leviticus 17:11">Leviticus 17:11</a>). The apostles kept that rule for Jews and Gentiles alike (<a href="#" role="button" class="vr" data-r="Acts 15:20">Acts 15:20</a>). Israel returned the blood to God at the altar. Christ spoke with that law in view. To drink his blood is to take in his life, a life he gives away freely.</p>
+    <p>A century later, Roman neighbors accused Christians of cannibal feasts. Athenagoras, writing around 177, listed the charge of "Thyestean feasts" and answered it.<sup class="fn"><a href="#n1" id="r1" data-n="1">1</a></sup> What Christians received was the living, risen Christ, who gives himself, stays whole, and changes the one who receives him. Centuries later, Augustine recalled a moment in prayer when Christ seemed to say to him, "thou shalt be converted into Me".<sup class="fn"><a href="#n2" id="r2" data-n="2">2</a></sup></p>
+    <p>In the same chapter of John, Jesus says that "the flesh profiteth nothing," and that his words "are spirit, and they are life" (<a href="#" role="button" class="vr" data-r="John 6:63">John 6:63</a>). The early Church used the word <em>real</em> for something larger than chemistry. It meant God's own life filling created things, and so the question becomes whose life fills the bread.</p>
+  </div>
+</section>
+<section id="food">
+  <div class="part col">
+    <h2>Scripture's story of the food of life</h2>
+    <p class="intro">Before the Church argued about the bread, Scripture had already told a long story about food and death.</p>
+    <p>This story sets aside the debates over how the bread changes and asks what the first hearers of John 6 would have understood.<sup class="fn"><a href="#n3" id="r3" data-n="3">3</a></sup> It uses only the witness of Scripture and the Fathers, which Orthodox, Catholic and Protestant readers can examine together.</p>
+    <ol class="food">
+<li class="mvo"><div class="mvn">I</div><h3>The hunger for undying life</h3><p>The first movement gathers the ancient longing for a food that defeats death, and the tree of life that Scripture places in Eden.</p></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-death.jpg" alt="A winged spirit from an Assyrian palace relief, holding a cone and bucket" loading="lazy" style="object-position:50% 40%"></div><figcaption>Relief of a winged spirit, Assyrian, reign of Ashurnasirpal II, 883 to 859 BC. The Epic of Gilgamesh and the story of Adapa.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M32 8v48M20 20c4 4 8 6 12 6M44 20c-4 4-8 6-12 6M18 36c5 3 9 4 14 4M46 36c-5 3-9 4-14 4"/><path pathLength="1" d="M32 56c-6 0-10-2-12-4"/></g></svg><div><h3>Death and the lost undying life</h3><p>Long before Israel, people in many cultures told stories about a food that could keep them from dying. The oldest literature people wrote is shadowed by death. In the Epic of Gilgamesh, the hero finds a plant that restores youth, and a serpent steals it while he bathes. In the Mesopotamian story of Adapa, a man is offered the bread and water of life and refuses them on bad advice.</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-gods.jpg" alt="The Greek gods feasting at a banquet on Olympus" loading="lazy" style="object-position:50% 45%"></div><figcaption>Jacques de Gheyn II, <em>Banquet of the Gods</em>, 1589. Homer, Ovid and Justin Martyr.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M18 14h28c0 14-6 22-14 22s-14-8-14-22z"/><path pathLength="1" d="M32 36v14M22 54h20"/><path pathLength="1" d="M26 20c2 4 4 6 6 6"/></g></svg><div><h3>Food that makes immortal</h3><p>Many ancient peoples held that undying life comes through eating a food that belongs to the gods. The Greek gods kept their immortality by eating ambrosia and drinking nectar. Persephone ate a few pomegranate seeds in the underworld, and that food bound her to the land of the dead.</p><p>Early Christian writers had an explanation for stories like these. Justin Martyr, writing around 150, taught that God had planted a "seed" of the Word in every people, so that pagan writers saw parts of the truth dimly.<sup class="fn"><a href="#n4" id="r4" data-n="4">4</a></sup> Scripture tells where that food really comes from and who gives it.</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-tree.jpg" alt="Adam and Eve beneath the tree, with a parrot on a branch and a tablet hanging from it" loading="lazy" style="object-position:50% 20%"></div><figcaption>Albrecht Dürer, <em>Adam and Eve</em>, 1504. Genesis 2 and 3.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M32 58V30M32 40l-9-8M32 34l8-7"/><path pathLength="1" d="M32 30c-14 0-18-8-14-15 3-6 9-8 14-6 5-2 11 0 14 6 4 7 0 15-14 15z"/><circle pathLength="1" cx="24" cy="20" r="2.2"/><circle pathLength="1" cx="38" cy="16" r="2.2"/><circle pathLength="1" cx="40" cy="25" r="2.2"/></g></svg><div><h3>The tree of life</h3><p>Scripture places that food in Eden. God planted "the tree of life also in the midst of the garden" (<a href="#" role="button" class="vr" data-r="Genesis 2:9">Genesis 2:9</a>). After the fall, God sent Adam out of the garden, "lest he put forth his hand, and take also of the tree of life, and eat, and live for ever" (<a href="#" role="button" class="vr" data-r="Genesis 3:22">Genesis 3:22</a>). Adam would now eat bread "in the sweat of thy face" from ground that yields thorns, and he would return to the dust he was taken from (<a href="#" role="button" class="vr" data-r="Genesis 3:18-19">Genesis 3:18-19</a>).</p></div></li>
+<li class="mvr"><b>So far</b>Every culture longed for a food that defeats death, and Scripture names it as the tree of life that Eden lost.</li>
+<li class="mvo"><div class="mvn">II</div><h3>Food and blood before God</h3><p>The second explains what a <a href="#" role="button" class="tm" data-t="sacrifice">sacrifice</a> was and follows the sacrifices Israel offered and ate, from Melchizedek's bread and wine to the Passover lamb and the <a href="#" role="button" class="tm" data-t="covenant">covenant</a> meal at Sinai.</p></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-offer.jpg" alt="Egyptian offering bearers in low relief, carrying geese and jars as gifts" loading="lazy" style="object-position:50% 50%"></div><figcaption>Wall fragment from a tomb depicting offering bearers, Egyptian, about 2400 to 2250 BC. Leviticus 1 to 7, Deuteronomy 12, Malachi 1.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M10 40h44"/><path pathLength="1" d="M16 40c0 8 7 14 16 14s16-6 16-14"/><path pathLength="1" d="M22 34c0-4 4-7 10-7s10 3 10 7"/><path pathLength="1" d="M28 20c-2-3 1-5 0-9M36 22c-2-3 1-5 0-9"/></g></svg><div><h3>What a sacrifice was</h3><p>Many modern readers hear the word <em>sacrifice</em> and think of a painful loss, or of a payment that calms an angry god. The ancient world heard something else, because every people then worshipped by offering sacrifice. For them, to worship a god and to bring a sacrifice were the same act. One Orthodox scholar calls these offerings "welcoming gifts."<sup class="fn"><a href="#n5" id="r5" data-n="5">5</a></sup> A sacrifice was a gift that welcomed God the way a household welcomes an honored guest to its table. The Hebrew word for an offering, <em><a href="#" role="button" class="tm" data-t="qorban">qorban</a></em>, comes from a verb that means to come near.</p><p>Most offerings were food, prepared the way a cook prepares a feast. The meat was cut in pieces and salted, and flour, oil and wine came with it (<a href="#" role="button" class="vr" data-r="Leviticus 1:6">Leviticus 1:6</a>, <a href="#" role="button" class="vr" data-r="Leviticus 2:13">2:13</a>; <a href="#" role="button" class="vr" data-r="Numbers 15:4-5">Numbers 15:4-5</a>). Scripture even calls the altar "the table of the LORD" (<a href="#" role="button" class="vr" data-r="Malachi 1:7">Malachi 1:7</a>). Only the whole burnt offering went entirely to God, and most other offerings ended in a meal for the priests, the worshippers or both. In the <a href="#" role="button" class="tm" data-t="peace">peace offering</a>, the choice fat was burned for God, the priest received his portion, and the family ate the rest with their guests. Moses told Israel, "there ye shall eat before the LORD your God, and ye shall rejoice" (<a href="#" role="button" class="vr" data-r="Deuteronomy 12:7">Deuteronomy 12:7</a>). God received the whole gift and then fed his people from it as their host. The word <em>liturgy</em> points the same way. In Greek cities a <em>leitourgia</em> was a public work, such as a bath or a forum, that a benefactor gave for the people. In the <a href="#" role="button" class="tm" data-t="liturgy">Divine Liturgy</a> that benefactor is God.<sup class="fn"><a href="#n6" id="r6" data-n="6">6</a></sup></p>
+<figure class="viz" data-viz="peace" data-d=".95" aria-label="A peace offering on the altar divides three ways. The fat is burned on the altar fire for God, the priest receives his portion, and the family eats the rest at their table before God.">
+<svg viewBox="0 0 800 470" aria-hidden="true">
+ <defs>
+  <filter id="pzTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .2  0 0 0 .09 0"/></filter><filter id="pzSh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="pzFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b89a76"/><stop offset="1" stop-color="#8b6d50"/></linearGradient>
+  <linearGradient id="pzSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d6047"/><stop offset="1" stop-color="#5f4734"/></linearGradient>
+  <linearGradient id="pzTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9c3a2"/><stop offset="1" stop-color="#bea283"/></linearGradient>
+  <radialGradient id="pzFlame" cx=".5" cy=".85" r=".8"><stop offset="0" stop-color="#fff4c9"/><stop offset=".35" stop-color="#f7c04f"/><stop offset=".7" stop-color="#e2762a"/><stop offset="1" stop-color="#b8441f"/></radialGradient>
+  <radialGradient id="pzGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="pzSmoke" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9c938a" stop-opacity=".75"/><stop offset="1" stop-color="#c9c1b6" stop-opacity="0"/></linearGradient>
+  <linearGradient id="pzLinen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#d6ccb9"/></linearGradient>
+  <linearGradient id="pzMeat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d2694d"/><stop offset="1" stop-color="#9c3b2b"/></linearGradient>
+  <linearGradient id="pzFat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#e3c98a"/></linearGradient>
+  <linearGradient id="pzWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a37"/><stop offset="1" stop-color="#5a3a22"/></linearGradient>
+  <radialGradient id="pzGround" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5b4630" stop-opacity=".35"/><stop offset="1" stop-color="#5b4630" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="800" height="470" filter="url(#pzTex)"/>
+ <path d="M0 402 Q400 386 800 402 V470 H0z" fill="#dccab0" opacity=".55"/>
+ <g class="pz-smoke" opacity=".25"><path d="M436 196 C400 160 470 140 430 104 C396 74 452 50 424 14" fill="none" stroke="url(#pzSmoke)" stroke-width="26" stroke-linecap="round"/><path d="M452 200 C480 170 440 146 466 120" fill="none" stroke="url(#pzSmoke)" stroke-width="14" stroke-linecap="round" opacity=".7"/></g>
+ <ellipse cx="410" cy="404" rx="150" ry="16" fill="url(#pzGround)"/>
+ <g filter="url(#pzSh)">
+  <path d="M300 262 L500 262 L500 396 L300 396z" fill="url(#pzFront)"/>
+  <path d="M500 262 L536 244 L536 376 L500 396z" fill="url(#pzSide)"/>
+  <path d="M300 262 L336 244 L536 244 L500 262z" fill="url(#pzTop)"/>
+  <g stroke="#6f5640" stroke-opacity=".35" stroke-width="1.5" fill="none"><path d="M300 306H500M300 350H500M370 262V306M440 306V350M360 350V396M450 350V396M400 262V306"/></g>
+  <path d="M300 262 l-6 -20 q8 4 16 2z M500 262 l6 -20 q-8 4 -16 2z M336 244 l-4 -16 q7 3 13 1z M536 244 l4 -16 q-7 3 -13 1z" fill="#a98a69"/>
+ </g>
+ <g transform="translate(452 252)">
+  <ellipse cx="0" cy="2" rx="58" ry="10" fill="#3a2718" opacity=".35"/>
+  <rect x="-46" y="-10" width="90" height="12" rx="6" fill="url(#pzWood)" transform="rotate(-8)"/>
+  <rect x="-42" y="-8" width="86" height="12" rx="6" fill="url(#pzWood)" transform="rotate(10)"/>
+  <circle class="pz-glow" cx="0" cy="-30" r="70" fill="url(#pzGlow)" opacity=".5"/>
+  <g class="pz-fire" style="transform-box:fill-box;transform-origin:50% 100%">
+   <path class="vfl" d="M-30 -2 C-44 -30 -20 -52 -14 -74 C-4 -54 8 -60 6 -84 C26 -60 40 -36 30 -2z" fill="url(#pzFlame)"/>
+   <path class="vfl b2" d="M-14 -2 C-20 -20 -6 -34 -2 -48 C6 -36 14 -38 12 -52 C24 -34 26 -18 18 -2z" fill="#fff0b8" opacity=".9"/>
+  </g>
+ </g>
+ <g class="pz-p0"><g transform="translate(350 252)"><path d="M-24 0 C-22 -14 22 -16 26 -2 C22 8 -20 8 -24 0z" fill="url(#pzFat)" stroke="#b9975a" stroke-width="1.5"/></g></g>
+ <g class="pz-p1"><g transform="translate(372 250)"><path d="M-22 4 C-26 -12 -6 -20 10 -14 C24 -8 22 8 8 10 C-4 12 -18 12 -22 4z" fill="url(#pzMeat)" stroke="#7a2c20" stroke-width="1.5"/><path d="M-10 -8 C-2 -12 8 -10 14 -4" stroke="#f3dca4" stroke-width="3" fill="none" stroke-linecap="round"/></g></g>
+ <g class="pz-p2"><g transform="translate(398 254)"><path d="M-30 4 C-34 -14 -10 -24 14 -20 C34 -16 40 0 26 8 C10 14 -22 14 -30 4z" fill="url(#pzMeat)" stroke="#7a2c20" stroke-width="1.5"/><path d="M-16 -10 C0 -16 16 -12 24 -4" stroke="#f3dca4" stroke-width="3" fill="none" stroke-linecap="round"/></g></g>
+ <g class="pz-priest" opacity=".35" filter="url(#pzSh)">
+  <path d="M84 398 C86 330 98 270 120 262 C142 270 154 330 156 398z" fill="url(#pzLinen)" stroke="#a99a80" stroke-width="1.5"/>
+  <path d="M100 318 C114 324 128 324 142 318 L144 332 C128 338 114 338 98 332z" fill="#3e4f8a"/><path d="M104 330 L100 368 M110 332 L108 372" stroke="#8e2f3a" stroke-width="3"/>
+  <path d="M132 292 C150 300 168 306 186 304 L188 314 C168 318 148 312 130 304z" fill="url(#pzLinen)" stroke="#a99a80" stroke-width="1.2"/>
+  <ellipse cx="190" cy="308" rx="22" ry="6" fill="#c9a24a" stroke="#8a6a2a" stroke-width="1.5"/>
+  <circle cx="120" cy="244" r="17" fill="#c99a76"/><path d="M102 240 C102 222 138 222 138 240 C130 234 110 234 102 240z" fill="#fffdf7" stroke="#b6a98f" stroke-width="1.2"/>
+ </g>
+ <g class="pz-family" opacity=".35" filter="url(#pzSh)">
+  <g><circle cx="616" cy="300" r="14" fill="#b58763"/><path d="M596 372 C598 334 606 316 616 316 C626 316 634 334 636 372z" fill="#6f86a8"/></g>
+  <g><circle cx="662" cy="292" r="15" fill="#a87a55"/><path d="M640 372 C642 330 650 310 662 310 C674 310 682 330 684 372z" fill="#c4943c"/><path d="M646 306 C654 296 670 296 678 306 L676 330 C668 322 656 322 648 330z" fill="#8e2f3a" opacity=".85"/></g>
+  <g><circle cx="706" cy="306" r="11" fill="#c08f6c"/><path d="M692 372 C693 342 698 320 706 320 C714 320 719 342 720 372z" fill="#b5654f"/></g>
+  <g><circle cx="748" cy="298" r="13" fill="#9c7050"/><path d="M730 372 C732 336 738 314 748 314 C758 314 764 336 766 372z" fill="#6f8a6c"/></g>
+  <path d="M588 370 H776 L770 384 H594z" fill="url(#pzWood)"/><path d="M600 384 V398 M764 384 V398" stroke="#5a3a22" stroke-width="5"/>
+  <ellipse cx="626" cy="364" rx="16" ry="6" fill="#e2bf7a" stroke="#a6823e"/><path d="M736 352 h16 l-3 14 h-10z" fill="#8e2f3a" stroke="#5c1c22"/>
+  <ellipse cx="682" cy="368" rx="30" ry="6" fill="#c9a24a" stroke="#8a6a2a" stroke-width="1.5"/>
+ </g>
+</svg>
+<div class="vleg pz"><div class="pz-l1"><b>The priest's portion</b><i>Leviticus 7:31-34</i></div><div class="pz-l0"><b>Burned for God</b><i>the choice fat</i></div><div class="pz-l2"><b>The family's meal</b><i>eaten with joy before God</i></div></div>
+<figcaption>The peace offering, divided three ways (Leviticus 3 and 7).</figcaption>
+</figure><p>Israel's neighbors worshipped in much the same order. They carried the food to the altar in procession with prayers and songs, divided it on a preparation table, lifted it up toward the god, burned a portion and ate the rest. The Divine Liturgy still keeps that shape. What set Israel and later the Church apart was who received the offering, since Scripture says the nations sacrificed to demons (<a href="#" role="button" class="vr" data-r="Deuteronomy 32:17">Deuteronomy 32:17</a>; <a href="#" role="button" class="vr" data-r="1 Corinthians 10:20">1 Corinthians 10:20</a>).</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-blood.jpg" alt="Noah and his family offering a burnt sacrifice on an altar after the flood" loading="lazy" style="object-position:50% 50%"></div><figcaption>Jan Wierix, <em>Noah's Sacrifice</em>, 1606. Genesis 9, Leviticus 17, Acts 15, <em>Odyssey</em> 11.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M32 8c8 12 14 20 14 28a14 14 0 0 1-28 0c0-8 6-16 14-28z"/><path pathLength="1" d="M26 38c0 4 2 7 6 8"/></g></svg><div><h3>Blood is life</h3><p>Across the ancient world blood was identified with life. Israel returned the blood to God at the altar and never drank it. Pagans sometimes drank blood, but more often poured it out for the dead. In the <em>Odyssey</em>, the shades of the underworld drink blood from a pit so they can speak for a moment. Christ offers his own blood to the living, which neither Israel nor the pagans would do, so that they share in his life. His words point less to pagan rites than to the covenant sacrifices of Israel.</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-melch.jpg" alt="Abel lifts a lamb and Melchizedek lifts bread on either side of one altar set with a chalice and loaves" loading="lazy" style="object-position:50% 45%"></div><figcaption>Abel and Melchizedek at one altar, mosaic, Basilica of San Vitale, Ravenna, 6th century. Genesis 14, Psalm 110, Hebrews 5 to 8.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M8 44c0-9 8-15 18-15s18 6 18 15c0 3-2 4-4 4H12c-2 0-4-1-4-4z"/><path pathLength="1" d="M44 18h10l-2 30H46z"/><path pathLength="1" d="M46 24h8"/><path pathLength="1" d="M18 36c1 2 1 5 0 7M26 35c1 2 1 6 0 8"/></g></svg><div><h3>Melchizedek, priest of bread and wine</h3><p>After a battle, Abram was met by a king and priest named Melchizedek. "And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God" (<a href="#" role="button" class="vr" data-r="Genesis 14:18">Genesis 14:18</a>). He blessed Abram, and Abram gave him a tenth of everything. Centuries later a psalm promised a king who would be "a priest for ever after the order of Melchizedek" (<a href="#" role="button" class="vr" data-r="Psalm 110:4">Psalm 110:4</a>). The Letter to the Hebrews applies that promise to Christ (Hebrews 5 to 7). Hebrews says every priest must "have somewhat also to offer" (<a href="#" role="button" class="vr" data-r="Hebrews 8:3">Hebrews 8:3</a>), and bread and wine are the only offering Genesis records for Melchizedek.<sup class="fn"><a href="#n7" id="r7" data-n="7">7</a></sup> A Jewish commentary on Genesis even linked his bread to the bread of the Presence and his wine to the drink offerings.<sup class="fn"><a href="#n8" id="r8" data-n="8">8</a></sup></p><p>The early Fathers read the bread and wine as part of the <a href="#" role="button" class="tm" data-t="type">type</a>. Clement of Alexandria wrote that Melchizedek gave "consecrated food for a type of the <a href="#" role="button" class="tm" data-t="eucharist">Eucharist</a>".<sup class="fn"><a href="#n9" id="r9" data-n="9">9</a></sup> Cyprian of Carthage wrote that Christ offered "that very same thing which Melchizedek had offered, that is, bread and wine," his body and blood.<sup class="fn"><a href="#n10" id="r10" data-n="10">10</a></sup> Ambrose<sup class="fn"><a href="#n11" id="r11" data-n="11">11</a></sup> and Jerome<sup class="fn"><a href="#n12" id="r12" data-n="12">12</a></sup> read the passage the same way in the West. In the East, John Chrysostom, Theodoret and John of Damascus did too. John of Damascus wrote, "That table pre-imaged this mystical table".<sup class="fn"><a href="#n13" id="r13" data-n="13">13</a></sup></p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-passover.jpg" alt="Israelites eating the Passover standing, staffs in hand, as a doorpost is marked with blood" loading="lazy" style="object-position:50% 45%"></div><figcaption>Johann Sadeler I, <em>Preparation for the Passover</em>, 1585. Exodus 12, John 1 and 19, 1 Corinthians 5, Justin Martyr.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M18 56V14h28v42"/><path pathLength="1" d="M14 14h36"/><path pathLength="1" d="M24 20c0 3 2 4 2 4s2-1 2-4M38 20c0 3 2 4 2 4s2-1 2-4M31 9c0 3 2 4 2 4s2-1 2-4"/><path pathLength="1" d="M26 40c0-4 3-7 6-7s6 3 6 7v6H26z"/></g></svg><div><h3>The Passover lamb</h3><p>On the night of the exodus, each household in Israel killed a lamb without blemish and marked its doorposts with the blood (<a href="#" role="button" class="vr" data-r="Exodus 12:5-7">Exodus 12:5-7</a>). The Passover sacrifice was completed only when the lamb was eaten.<sup class="fn"><a href="#n14" id="r14" data-n="14">14</a></sup> Each family ate it as God commanded, "They shall eat the flesh in that night" (<a href="#" role="button" class="vr" data-r="Exodus 12:8">Exodus 12:8</a>), and left none of it until morning (<a href="#" role="button" class="vr" data-r="Exodus 12:10">12:10</a>). God promised to pass over every house marked with the blood (<a href="#" role="button" class="vr" data-r="Exodus 12:13">12:13</a>). Around AD 155, Justin Martyr observed that the lamb was roasted on two crossed spits, in the form of a cross.<sup class="fn"><a href="#n15" id="r15" data-n="15">15</a></sup></p><p>John the Baptist pointed to Jesus and said, "Behold the Lamb of God" (<a href="#" role="button" class="vr" data-r="John 1:29">John 1:29</a>). John's Gospel notes that none of Christ's bones were broken on the cross, as the law required for the Passover lamb (<a href="#" role="button" class="vr" data-r="John 19:36">John 19:36</a>, <a href="#" role="button" class="vr" data-r="Exodus 12:46">Exodus 12:46</a>). Paul draws the same line. "Christ our passover is sacrificed for us: therefore let us keep the feast" (<a href="#" role="button" class="vr" data-r="1 Corinthians 5:7-8">1 Corinthians 5:7-8</a>). The Passover was a sacrifice that the people ate.</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-sinai.jpg" alt="Moses holding the tablets of the law" loading="lazy" style="object-position:50% 35%"></div><figcaption>Ludolph Büsinck, <em>Moses with the Tables of the Law</em>. Exodus 24, Leviticus 7.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M14 34h36v20H14z"/><path pathLength="1" d="M14 34l4-6h28l4 6"/><path pathLength="1" d="M26 22c-2-4 2-6 0-10M32 24c-2-5 3-8 0-14M38 22c-2-4 2-6 0-10"/><path pathLength="1" d="M8 54h48"/></g></svg><div><h3>Sinai, the covenant meal</h3><p>At Sinai, Israel offered burnt offerings and peace offerings (<a href="#" role="button" class="vr" data-r="Exodus 24:5">Exodus 24:5</a>). A peace offering was a shared meal. Part went up to God on the altar, and the worshippers ate the rest in his presence. Moses sprinkled the people and said, "Behold the blood of the covenant" (<a href="#" role="button" class="vr" data-r="Exodus 24:8">Exodus 24:8</a>). Then the elders "saw God, and did eat and drink" (<a href="#" role="button" class="vr" data-r="Exodus 24:11">Exodus 24:11</a>). One form of peace offering was the offering of thanksgiving (<a href="#" role="button" class="vr" data-r="Leviticus 7:12">Leviticus 7:12</a>), and the Church's word for its meal, Eucharist, means thanksgiving. Later rabbis taught that in the age to come every sacrifice would cease except the thanksgiving offering.<sup class="fn"><a href="#n16" id="r16" data-n="16">16</a></sup></p></div></li>
+<li class="mvr"><b>So far</b>Israel's sacrifices were meals shared with God, sealed with blood and eaten by the worshippers.</li>
+<li class="mvo"><div class="mvn">III</div><h3>Bread from heaven</h3><p>The third turns to the bread God gave in the wilderness and in the Tabernacle, to the hope that the manna would return, and to Jesus' claim to be that bread.</p></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-manna.jpg" alt="Israelites gathering manna from the ground in the wilderness" loading="lazy" style="object-position:50% 50%"></div><figcaption>Sebald Beham, <em>The Rain of Manna</em>, 1551. Exodus 16, Psalm 78, Deuteronomy 8, Joshua 5.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M20 22h24v26c0 4-5 8-12 8s-12-4-12-8z"/><path pathLength="1" d="M18 22c2-4 26-4 28 0"/><circle pathLength="1" cx="16" cy="8" r="1.6"/><circle pathLength="1" cx="30" cy="5" r="1.6"/><circle pathLength="1" cx="44" cy="9" r="1.6"/><circle pathLength="1" cx="24" cy="13" r="1.6"/><circle pathLength="1" cx="38" cy="14" r="1.6"/></g></svg><div><h3>Manna, bread from heaven</h3><p>In the wilderness God said, "I will rain bread from heaven for you" (<a href="#" role="button" class="vr" data-r="Exodus 16:4">Exodus 16:4</a>). The people gathered it each morning, and twice as much on the day before the Sabbath. A psalm calls it "angels' food" (<a href="#" role="button" class="vr" data-r="Psalm 78:25">Psalm 78:25</a>), and it tasted "like wafers made with honey" (<a href="#" role="button" class="vr" data-r="Exodus 16:31">Exodus 16:31</a>). It also preserved the people who ate it. For forty years "thy raiment waxed not old upon thee" (<a href="#" role="button" class="vr" data-r="Deuteronomy 8:4">Deuteronomy 8:4</a>). A jar of it was kept before the Lord in the ark (<a href="#" role="button" class="vr" data-r="Exodus 16:33-34">Exodus 16:33-34</a>, <a href="#" role="button" class="vr" data-r="Hebrews 9:4">Hebrews 9:4</a>), and the manna stopped the day after Israel kept its first Passover in the promised land (<a href="#" role="button" class="vr" data-r="Joshua 5:10-12">Joshua 5:10-12</a>).</p><p>Even so, the whole generation that ate the manna died in the wilderness (<a href="#" role="button" class="vr" data-r="Numbers 14:29-35">Numbers 14:29-35</a>).</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-newmanna.jpg" alt="Stained glass of Israelites gathering manna in baskets" loading="lazy" style="object-position:50% 50%"></div><figcaption>Friedrich Brunner, <em>Gathering Manna</em>, stained glass, 1497 to 1499. 2 Baruch 29, John 6.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M10 14c8-6 36-6 44 0"/><circle pathLength="1" cx="18" cy="26" r="1.8"/><circle pathLength="1" cx="28" cy="22" r="1.8"/><circle pathLength="1" cx="38" cy="27" r="1.8"/><circle pathLength="1" cx="46" cy="21" r="1.8"/><circle pathLength="1" cx="22" cy="38" r="1.8"/><circle pathLength="1" cx="34" cy="36" r="1.8"/><circle pathLength="1" cx="44" cy="40" r="1.8"/><path pathLength="1" d="M12 54h40"/></g></svg><div><h3>The manna would return</h3><p>By the time of Jesus, many Jews expected the Messiah to bring the manna back. A Jewish apocalypse written around AD 100, known as 2 Baruch, says that in the Messiah's days "the treasury of manna shall again descend from on high".<sup class="fn"><a href="#n17" id="r17" data-n="17">17</a></sup> Rabbis of the third or fourth century taught that as the former redeemer, Moses, brought down manna, so the latter redeemer would bring down manna too.<sup class="fn"><a href="#n18" id="r18" data-n="18">18</a></sup> These rabbinic writings are later, and their authors rejected Christian claims, so their agreement with the pattern in John 6 is telling.</p><p>That hope explains the crowd in John 6. The day after Jesus fed five thousand, they asked him for a sign and reminded him, "Our fathers did eat manna in the desert" (<a href="#" role="button" class="vr" data-r="John 6:31">John 6:31</a>). They were asking whether he was the redeemer who would bring the manna back.</p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-presence.jpg" alt="Gold-glass fragments showing the Torah shrine, a menorah and Temple vessels" loading="lazy" style="object-position:50% 50%"></div><figcaption>Gold-glass bowl fragments with the Torah shrine, menorah and Temple vessels, Roman, 300 to 350. Exodus 25, Leviticus 24.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M10 34h44M14 34v18M50 34v18M10 34l4-4h36l4 4"/><path pathLength="1" d="M18 30c0-4 3-6 7-6s7 2 7 6M32 30c0-4 3-6 7-6s7 2 7 6"/><path pathLength="1" d="M22 22c0-3 3-5 6-5s6 2 6 5"/></g></svg><div><h3>The bread of the Presence</h3><p>Inside the Tabernacle stood a golden table. God commanded, "thou shalt set upon the table shewbread before me alway" (<a href="#" role="button" class="vr" data-r="Exodus 25:30">Exodus 25:30</a>). The Hebrew name means "bread of the face," the bread of God's presence. Twelve loaves were set out each Sabbath as "an everlasting covenant," and the priests ate them in the holy place (<a href="#" role="button" class="vr" data-r="Leviticus 24:5-9">Leviticus 24:5-9</a>). Frankincense was laid on the bread "for a memorial" before the LORD (<a href="#" role="button" class="vr" data-r="Leviticus 24:7">24:7</a>), and the Greek Old Testament calls it an <em><a href="#" role="button" class="tm" data-t="anamnesis">anamnesis</a></em>, a memorial offered to God. Christ used the same word at the Last Supper, "this do in remembrance of me" (<a href="#" role="button" class="vr" data-r="Luke 22:19">Luke 22:19</a>). His disciples knew how a memorial was offered, so they heard the words as "do this as my memorial" and not only as "do not forget me." The table also held bowls and flagons for pouring out drink offerings (<a href="#" role="button" class="vr" data-r="Exodus 25:29">Exodus 25:29</a>).</p><p>Jesus himself recalled David and his men eating this bread when they were hungry (<a href="#" role="button" class="vr" data-r="Matthew 12:3-4">Matthew 12:3-4</a>). A later Jewish tradition says that at the pilgrim feasts the priests lifted the table to show the people the bread and said, "Behold, God's love for you".<sup class="fn"><a href="#n19" id="r19" data-n="19">19</a></sup></p></div></li>
+<li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-bread.jpg" alt="Christ blessing the loaves and fishes before the crowd" loading="lazy" style="object-position:50% 40%"></div><figcaption>Lucas Kilian, <em>The Miracle of the Loaves and Fishes</em>, 1602. John 6.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M10 40c0-12 10-20 22-20s22 8 22 20c0 4-3 6-6 6H16c-3 0-6-2-6-6z"/><path pathLength="1" d="M22 28c2 3 2 7 0 10M32 26c2 4 2 8 0 12M42 28c2 3 2 7 0 10"/></g></svg><div><h3>The true bread</h3><p>In the synagogue at Capernaum, Jesus took up that history. "Moses gave you not that bread from heaven; but my Father giveth you the true bread" (<a href="#" role="button" class="vr" data-r="John 6:32">John 6:32</a>). He named the difference plainly. "Your fathers did eat manna in the wilderness, and are dead" (<a href="#" role="button" class="vr" data-r="John 6:49">John 6:49</a>). The bread he gives is "my flesh, which I will give for the life of the world" (<a href="#" role="button" class="vr" data-r="John 6:51">John 6:51</a>). Whoever eats it, he says, "shall live for ever," the very words Genesis uses of the tree of life (<a href="#" role="button" class="vr" data-r="John 6:51">John 6:51</a>, <a href="#" role="button" class="vr" data-r="Genesis 3:22">Genesis 3:22</a>).</p></div></li>
+<li class="mvr"><b>So far</b>God fed his people with bread from heaven and kept bread before his face, and Israel waited for the manna to return. Jesus said that he was that bread, and that his flesh must be eaten.</li>
+</ol>
+    <p class="bridge">That claim divided the crowd at Capernaum, and many walked away. The night before he died, Jesus gave the bread he had promised, at a Passover meal. Part Two follows him to that table.</p>
+
+  </div>
+</section>
+<section class="next"><a class="card" href="part-two.html"><div class="k">Continue to Part Two</div><h3>The Flesh That Gives Life</h3><p>The Last Supper and the Eucharist as sacrifice, the earliest Christian witness, and the councils that confessed whose flesh the Church receives.</p><div class="go">Read Part Two</div></a></section>
+<section class="notes col" id="notes"><h2>Notes</h2><ol><li id="n1"><span class="nt">Athenagoras, <em>A Plea for the Christians</em> 3.</span><a class="bk" href="#r1" aria-label="Back to text">&#8617;</a></li><li id="n2"><span class="nt">Augustine, <em>Confessions</em> 7.10.</span><a class="bk" href="#r2" aria-label="Back to text">&#8617;</a></li><li id="n3"><span class="nt">This part, like the reading of the blood law above, follows Fr. Stephen De Young, in his <em>Whole Counsel of God</em> teaching and his essay "The Bread of Heaven and the Blood of the Covenant." The material on Melchizedek, the Passover, the returning manna and the bread of the Presence draws on Brant Pitre, <em>Jesus and the Jewish Roots of the Eucharist</em>, and Erick Ybarra, <em>Melchizedek and the Last Supper</em>, and the Fathers they cite.</span><a class="bk" href="#r3" aria-label="Back to text">&#8617;</a></li><li id="n4"><span class="nt">Justin Martyr, <em>Second Apology</em> 13.</span><a class="bk" href="#r4" aria-label="Back to text">&#8617;</a></li><li id="n5"><span class="nt">Fr. Jeremy Davis, <em>Welcoming Gifts: Sacrifice in the Bible and Christian Life</em> (Ancient Faith, 2022), and the <em>Welcoming Gifts</em> podcast with Greg Waters. Davis also reads God as the host of the peace offering.</span><a class="bk" href="#r5" aria-label="Back to text">&#8617;</a></li><li id="n6"><span class="nt">This reading of <em>leitourgia</em>, the memorial reading below, and the common order of ancient sacrifice follow Fr. Andrew Stephen Damick, "Can Anything Be Worship?" (video, 2024).</span><a class="bk" href="#r6" aria-label="Back to text">&#8617;</a></li><li id="n7"><span class="nt">Erick Ybarra makes this argument in <em>Melchizedek and the Last Supper</em> (2022).</span><a class="bk" href="#r7" aria-label="Back to text">&#8617;</a></li><li id="n8"><span class="nt"><em>Genesis Rabbah</em> 43:6.</span><a class="bk" href="#r8" aria-label="Back to text">&#8617;</a></li><li id="n9"><span class="nt">Clement of Alexandria, <em>Stromata</em> 4.25.</span><a class="bk" href="#r9" aria-label="Back to text">&#8617;</a></li><li id="n10"><span class="nt">Cyprian of Carthage, Letter 63.4 (Epistle 62 in the <em>Ante-Nicene Fathers</em>).</span><a class="bk" href="#r10" aria-label="Back to text">&#8617;</a></li><li id="n11"><span class="nt">Ambrose, <em>On the Mysteries</em> 8.</span><a class="bk" href="#r11" aria-label="Back to text">&#8617;</a></li><li id="n12"><span class="nt">Jerome, Letter 46.</span><a class="bk" href="#r12" aria-label="Back to text">&#8617;</a></li><li id="n13"><span class="nt">John of Damascus, <em>An Exact Exposition of the Orthodox Faith</em> 4.13.</span><a class="bk" href="#r13" aria-label="Back to text">&#8617;</a></li><li id="n14"><span class="nt">Brant Pitre stresses this point in <em>Jesus and the Jewish Roots of the Eucharist</em> (2011).</span><a class="bk" href="#r14" aria-label="Back to text">&#8617;</a></li><li id="n15"><span class="nt">Justin Martyr, <em>Dialogue with Trypho</em> 40.</span><a class="bk" href="#r15" aria-label="Back to text">&#8617;</a></li><li id="n16"><span class="nt"><em>Leviticus Rabbah</em> 9:7.</span><a class="bk" href="#r16" aria-label="Back to text">&#8617;</a></li><li id="n17"><span class="nt"><em>2 Baruch</em> 29:8.</span><a class="bk" href="#r17" aria-label="Back to text">&#8617;</a></li><li id="n18"><span class="nt"><em>Ecclesiastes Rabbah</em> 1:9.</span><a class="bk" href="#r18" aria-label="Back to text">&#8617;</a></li><li id="n19"><span class="nt">Babylonian Talmud, <em>Menahot</em> 29a.</span><a class="bk" href="#r19" aria-label="Back to text">&#8617;</a></li></ol></section>
+<footer>
+  <p>Sources. Fr. Stephen De Young, The Whole Counsel of God podcast ("John, Chapter 6, Conclusion," 2018), his blog essays "The Bread of Heaven and the Blood of the Covenant" (2019) and "Angels, Demons, and the Eucharist" (2018), and The Lord of Spirits episode "Thanksgiving" (2022). Brant Pitre, <em>Jesus and the Jewish Roots of the Eucharist</em> (Image, 2011). Erick Ybarra, <em>Melchizedek and the Last Supper</em> (Classical Christian Thought, 2022). Fr. Jeremy Davis, <em>Welcoming Gifts: Sacrifice in the Bible and Christian Life</em> (Ancient Faith, 2022), and the <em>Welcoming Gifts</em> podcast with Greg Waters (Ancient Faith, 2026). Fr. Andrew Stephen Damick, "Can Anything Be Worship?" (video, 2024).</p>
+  <p>The first seven questions follow Nathan Jacobs, "The Eucharist," parts 1 and 2, The Nathan Jacobs Podcast. Schmemann references follow Alexander Schmemann, <em>The Eucharist, Sacrament of the Kingdom</em>, translated by Paul Kachur (St Vladimir's Seminary Press, 1988).</p>
+  <p>Texts. Scripture is quoted from the King James Version. Athenagoras, Clement of Alexandria, Justin Martyr and Cyprian follow the Ante-Nicene Fathers, Augustine the Pusey translation, and 2 Baruch the translation of R. H. Charles. Rabbinic sources are cited as Pitre gives them. Ignatius follows the Roberts and Donaldson translation, Gregory the Theologian the Nicene and Post-Nicene Fathers, and Athanasius <em>On the Incarnation</em>.</p>
+  <p>Images. <em>The Gathering of Manna</em>, tapestry after Alessandro Allori, and the Passover, manna, gold-glass and Antioch Chalice images are from the Metropolitan Museum of Art. The offering bearers relief and the other banners are public-domain works from the Art Institute of Chicago, tinted for this page. The Ravenna mosaic of Abel and Melchizedek is photographed by DRTAMBROSE, CC BY-SA 4.0, via Wikimedia Commons.</p>
+  <p>Icons, in the public domain via Wikimedia Commons. <em>The Triumph of Orthodoxy</em>, Constantinople, about 1400 (British Museum). <em>The Belief of Thomas</em> and <em>The Descent into Hades</em>, Kirillo-Belozersky Monastery, 1497 (State Russian Museum). St. Gregory Palamas, Northern Greece, early 15th century (Pushkin Museum). <em>The Ladder of Divine Ascent</em>, Monastery of St. Catherine, Sinai, 12th century.</p>
+  <p>Councils. Icon of the First Council of Nicaea. Homilies of Gregory the Theologian, BnF MS grec 510, 879 to 882. Frescoes of Ephesus and Chalcedon by Dionisius, Ferapontov Monastery, about 1502. Vasily Surikov, <em>The Fourth Ecumenical Council</em>, 1876. Chronicle of Constantine Manasses, 14th century.</p>
+  <p>Portraits. Hans Asper, Ulrich Zwingli, about 1531. Anonymous, John Calvin, about 1550 (Museum Catharijneconvent). Lucas Cranach the Elder, Martin Luther, 1528 (Veste Coburg). Carlo Crivelli, St. Thomas Aquinas, 1476. Justus van Gent, Duns Scotus, about 1476. August Noack, <em>The Marburg Colloquy</em>, 1867 (Hessisches Landesmuseum Darmstadt). Innocent III, engraving (Library of Congress). Dositheos II of Jerusalem, engraving, public domain.</p>
+  <p>Timeline. Saint Irenaeus icon, photograph by Ted, CC BY-SA 2.0. Second Council of Nicaea, Menologion of Basil II, about 1000, public domain. Statue of Paschasius Radbertus, Corbie, photograph by Bycro, CC BY-SA 4.0. All via Wikimedia Commons.</p>
+<p>Scripture shown on tap is from the Majority Standard Bible, which has been dedicated to the public domain.</p><p>The Melismos fresco, Church of St. Nicholas, Tzotzas, is public domain via Wikimedia Commons.</p></footer>
+<script>
+{
+const $=s=>document.querySelector(s)||document.createElement('div');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const NS="http://www.w3.org/2000/svg";
+
+const TL=[
+ ["c. 180","Irenaeus of Lyons","Against the Gnostics, who despised the body, Irenaeus argued that if bread that receives the Word becomes Christ's body, then our flesh, nourished by it, can receive eternal life. The Eucharist was his proof of the resurrection.","t-irenaeus.jpg","Saint Irenaeus of Lyons, modern icon","50% 20%"],
+ ["431","Ephesus","Cyril of Alexandria argued against Nestorius that the Eucharistic flesh gives life because it is the Word's own flesh. If it belonged to a mere man, it could not.","c-ephesus.jpg","Council of Ephesus, fresco by Dionisius, Ferapontov Monastery","50% 35%"],
+ ["451","Chalcedon","One Person in two natures, without confusion, change, division or separation. Its wording became the grammar of every later argument.","c-chalc-surikov.jpg","Council of Chalcedon, by Vasily Surikov","50% 40%"],
+ ["681","Constantinople III","The council confessed two wills and two natural energies in Christ, and the word energy entered the Church's defense of the faith.","c-681.jpg","Third Council of Constantinople","50% 35%"],
+ ["754 and 787","Hieria and Nicaea II","The iconoclasts, who destroyed icons, called the Eucharist the only true image of Christ. Nicaea II answered that the Eucharist is Christ's body itself, which no image can be.","t-nicaea2.jpg","The Second Council of Nicaea, Menologion of Basil II, about 1000","50% 40%"],
+ ["9th century","Corbie","Paschasius and Ratramnus, two monks of one French abbey, disagreed over whether the Eucharist is Christ's real flesh or a figure of it. Their dispute began the West's long argument.","t-corbie.jpg","Statue of Paschasius Radbertus, abbey church of Saint-Pierre, Corbie","50% 25%"],
+ ["1215","Lateran IV","Transubstantiation enters Western dogma, later worked out by Thomas Aquinas with Aristotle's categories and affirmed at the Council of Trent.","t-innocent.jpg","Pope Innocent III, who called the Fourth Lateran Council, engraving","50% 30%"],
+ ["1529","Marburg","Luther and Zwingli fail to agree on the Supper. The old Christological charges return.","marburg.jpg","The Marburg Colloquy, by August Noack, 1869","45% 40%"],
+ ["1672","Jerusalem","The Orthodox answer a Calvinist confession, affirm a real change, and leave its manner a mystery.","t-dositheos.jpg","Dositheos II, Patriarch of Jerusalem, who led the Synod of 1672, engraving","50% 30%"]
+];
+const tl=$('#tl');tl&&tl.insertAdjacentHTML('beforeend',TL.map(([d,t,p,im,alt,pos])=>`<li><div><div class="d">${esc(d)}</div><h4>${esc(t)}</h4><p>${esc(p)}</p></div>${im?`<span class="pic wait" title="${esc(alt)}"><img src="img/${im}" alt="${esc(alt)}" loading="lazy" style="object-position:${pos||'50% 30%'}"></span>`:''}</li>`).join(''));
+
+const W=[
+ ["Epiclesis","Ἐπίκλησις","the calling down","The prayer asking the Father to send the Holy Spirit upon us and upon the gifts. Schmemann warned that the East had partly absorbed the Western debate by treating this prayer as its own consecrating formula (p. 214). For him the whole Liturgy is \"entirely, from beginning to end, an epiklesis\" (p. 222)."],
+ ["Metabole","Μεταβολή","change","The ancient word for what happens to the gifts. The Fathers also say transelementation, meaning the elements are refashioned as Christ's body was transfigured."],
+ ["Metastoicheiosis","Μεταστοιχείωσις","transelementation","The Fathers' word for the change in the gifts. They use it also for the resurrection body, which stays human and is transfigured."],
+ ["Medicine of immortality","Φάρμακον ἀθανασίας","Ignatius, To the Ephesians 20","What the Eucharist is for. It is food that heals the whole person for eternal life."],
+ ["Anamnesis","Ἀνάμνησις","making present","Remembrance in the biblical sense. The one sacrifice of Christ is made present again, and it is never repeated."],
+ ["Energies","Ἐνέργειαι","God acting","God's uncreated life shared with creation. Truly God, yet not the divine essence."],
+ ["Theosis","Θέωσις","deification","Humanity filled with divine life without ceasing to be human. Orthodox teaching names this as the purpose of the Incarnation and of Communion."],
+ ["Koinonia","Κοινωνία","communion","Schmemann called the Eucharist the sacrament of the assembly. In it the Church becomes what it is, the body of Christ, and each person is fed within that body (pp. 11-23)."]
+];
+$('#wordlist').innerHTML=W.map(([a,g,b,c])=>`<div><h4>${esc(a)}<span class="gk">${esc(g)}</span></h4><i>${esc(b)}</i><p>${esc(c)}</p></div>`).join('');
+
+
+const Q=["Whose flesh?","Does the bread stay bread?","What makes it life-giving?","What is it for?","One shared humanity?","Who receives the life?","Does the sign share the reality?","Is it a sacrifice?"];
+const V=[
+ ["Memorial","Zwingli","nnnnsnnn",["His body, which is in heaven","Yes, it is only bread","Faith, as it remembers","Remembrance and thanks","Not addressed","Believers who remember","No, it is a reminder","No, a memorial only"]],
+ ["Spiritual feeding","Calvin","pnnpsnpn",["His own body, fed on in heaven","Yes, as a true sign","The Spirit joins us to Christ","Union with Christ","Not addressed","Only those with faith","Partly, as a true pledge","Praise and thanks only"]],
+ ["Transubstantiation","Rome","nnnppypy",["Christ's body, wholly present","No, only appearances remain","Christ himself, present","Grace and union with Christ","Christ assumed our whole nature","All receive him, fruit by disposition","Yes, the signs contain Christ","Yes, the cross made present"]],
+ ["Consubstantiation","Scotus","pnnpnspy",["Christ's body, as this body","It stays, and the body is added","God's power and will","Grace for the soul","No, in Jacobs's reading","Not addressed","Yes, a true sign","Yes, as Church teaching"]],
+ ["Real presence","Medieval, Lutheran","ypnpsypp",["Christ's own body","Yes, with the body in it","The promise of the Word","Forgiveness of sins","Not addressed","All receive the body","Yes, in, with and under","Thanksgiving only (Lutheran)"]],
+ ["Transelementation","Orthodox","yyyyyyyy",["Christ's own risen flesh","Yes, transfigured","God's energies","Healing and deification","Yes, Christ healed it","All, fruit by repentance","Yes, a true sharing","Yes, one bloodless sacrifice"]]
+];
+const NM={y:"Yes",p:"Partly",n:"No",s:"Not addressed"};
+const sc7=document.getElementById('sc7')||document.createElement('div');
+const mk=c=>'<i class="mk '+c+'" role="img" aria-label="Orthodox assessment: '+NM[c]+'"></i>';
+sc7.innerHTML='<table class="tw"><thead><tr><th>Question</th>'+V.map(([a,b],i)=>'<th'+(i===V.length-1?' class="or"':'')+'>'+esc(a)+'<span>'+esc(b)+'</span></th>').join('')+'</tr></thead><tbody>'+Q.map((q,j)=>'<tr><td class="q">'+esc(q)+'</td>'+V.map(([a,b,m,t],i)=>'<td'+(i===V.length-1?' class="or"':'')+'>'+mk(m[j])+'<span>'+esc(t[j])+'</span></td>').join('')+'</tr>').join('')+'</tbody></table>'
+ +'<div class="tn">'+V.map(([a,b,m,t],i)=>'<div class="vc'+(i===V.length-1?' or':'')+'"><h4>'+esc(a)+'<span>'+esc(b)+'</span></h4>'+Q.map((q,j)=>'<div class="r"><b>'+esc(q)+'</b><span>'+esc(t[j])+'</span>'+mk(m[j])+'</div>').join('')+'</div>').join('')+'</div>';
+const scObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)sc7.classList.add('in');else if(e.boundingClientRect.top>0)sc7.classList.remove('in')}),{threshold:.15});scObs.observe(sc7);
+addEventListener('claude:export',e=>e.detail.setRows('#sc7',V.map(([a,b,m,t])=>Object.assign({View:a+' ('+b+')'},...Q.map((q,j)=>({[q]:t[j]+' ['+NM[m[j]]+']'}))))));
+const S={
+ nat:{
+  base:{d:{x:-120},h:{x:120},ds:{x:0,k:1.9},dg:{o:1},mind:{o:.5,f:'#e3ebf2'},ring:{dr:0},ringl:{o:0},gap:{o:0},wd:{dr:0,o:0},wh:{dr:0,o:0},wl:{o:0}},
+  two:{},
+  arius:{d:{x:-120,k:.7},dg:{o:0}},
+  apoll:{mind:{o:1,f:'#e7c27a'}},
+  nest:{d:{x:-190,k:.84},h:{x:190,k:.84},ds:{k:2.6},gap:{o:1}},
+  euty:{d:{x:0,k:1.12},h:{x:78,y:78,k:.3,o:.5},ds:{k:1.1}},
+  chalc:{d:{x:-72},h:{x:72},ds:{k:1.6},ring:{dr:1},ringl:{o:1}},
+  wills:{d:{x:-72},h:{x:72},ds:{k:1.6},ring:{dr:1},ringl:{o:1},wd:{dr:1,o:1},wh:{dr:1,o:1},wl:{o:1}}
+ },
+ tab:{
+  base:{ubi:{o:0,k:.2},up:{o:0},upl:{o:0},path:{dr:0},you:{x:0,y:0,o:0},sub:{o:0},acc:{o:0},sbl:{o:0},acc2:{o:0},sbl2:{o:0},q:{o:0}},
+  med:{},sco:{sub:{o:.55},acc2:{o:1},sbl2:{o:1}},
+  set:{},zw:{up:{o:1},upl:{o:1}},cal:{you:{o:1,x:126,y:-258},path:{dr:1}},lu:{ubi:{o:1,k:1}},tr:{sub:{o:1},acc:{o:1},sbl:{o:1}},pr:{sub:{o:1},q:{o:1}},sch:{ubi:{o:.6,k:1}}
+ },
+ tool:{
+  base:{rays:{o:0},r1:{dr:0},r2:{dr:0},r3:{dr:0},cr:{x:0,y:0,k:1,o:1},rim:{o:0},crg:{o:0},tok:{o:0,x:0,y:0},halo:{o:.4}},
+  west:{},conf:{cr:{x:-330,y:-220,k:.3,o:.3},halo:{o:.8}},crea:{tok:{o:1,x:86,y:220}}
+ },
+ fire:{
+  base:{'o-iron':{o:0,k:.92},'o-christ':{o:0,k:.92},'o-bread':{o:0,k:.92},'o-saint':{o:0,k:.92}},
+  iron:{'o-iron':{o:1,k:1}},christ:{'o-christ':{o:1,k:1}},bread:{'o-bread':{o:1,k:1}},saint:{'o-saint':{o:1,k:1}}
+ },
+ sun:{
+  base:{sun:{o:.35},beams:{o:0},p0:{sy:0},p1:{sy:0,r:0},p2:{sy:0},ripe:{o:0}},
+  q:{},sun:{sun:{o:1},beams:{o:1},p0:{sy:.2},p1:{sy:.2},p2:{sy:.2}},
+  grow:{sun:{o:1},beams:{o:1},p0:{sy:.4},p1:{sy:.8,r:20},p2:{sy:.85}},
+  harv:{sun:{o:1},beams:{o:1},p0:{sy:.4},p1:{sy:.8,r:26},p2:{sy:1},ripe:{o:1}}
+ }
+};
+const apply=(root,name,s)=>{
+  const T=S[name];if(!T||!T[s])return;const st=T[s];
+  new Set([...Object.keys(T.base),...Object.keys(st)]).forEach(k=>{
+    const el=root.querySelector(`[data-k="${k}"]`);if(!el)return;
+    const v=Object.assign({},T.base[k]||{},st[k]||{});
+    if('x' in v||'y' in v||'k' in v||'sy' in v||'r' in v){const q=v.k??1;el.style.transform=`translate(${v.x||0}px,${v.y||0}px) rotate(${v.r||0}deg) scale(${q},${q*(v.sy??1)})`}
+    if('o' in v)el.style.opacity=v.o;
+    if('dr' in v)el.style.strokeDashoffset=1-v.dr;
+    if('f' in v)el.setAttribute('fill',v.f);
+  });
+};
+const SCRUB=[];
+const blend=(root,name,s0,s1,t)=>{
+  const T=S[name];if(!T)return;const A=T[s0]||{},B=T[s1]||{};
+  new Set([...Object.keys(T.base),...Object.keys(A),...Object.keys(B)]).forEach(k=>{
+    const el=root.querySelector(`[data-k="${k}"]`);if(!el)return;
+    const v0=Object.assign({},T.base[k]||{},A[k]||{}),v1=Object.assign({},T.base[k]||{},B[k]||{});
+    const g=(p,d)=>{const a=p in v0?v0[p]:(p in v1?v1[p]:d),b=p in v1?v1[p]:a;return a+(b-a)*t};
+    const has=p=>p in v0||p in v1;
+    if(['x','y','k','sy','r'].some(has)){const q=g('k',1);el.style.transform=`translate(${g('x',0)}px,${g('y',0)}px) rotate(${g('r',0)}deg) scale(${q},${q*g('sy',1)})`}
+    if(has('o'))el.style.opacity=g('o',1);
+    if(has('dr'))el.style.strokeDashoffset=1-g('dr',1);
+    if(has('f')){const f=t<.5?(v0.f??v1.f):(v1.f??v0.f);if(f)el.setAttribute('fill',f)}
+  });
+};
+const scrubFrame=()=>{const vh=innerHeight;SCRUB.forEach(z=>{const top=z.m.getBoundingClientRect().top;if(top>vh*1.1||top<-vh)return;
+  let t=reduce?1:(vh*.5-top)/(vh*.5-vh*.04);t=t<0?0:t>1?1:t;t=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  if(Math.abs(t-z.t)>.002){z.t=t;blend(z.svg,z.name,z.a,z.b,t)}})};
+let scq=false;addEventListener('scroll',()=>{if(!scq){scq=true;requestAnimationFrame(()=>{scq=false;scrubFrame()})}},{passive:true});addEventListener('resize',scrubFrame);
+const setNow=(root,name,s)=>{root.classList.add('now');apply(root,name,s);root.getBoundingClientRect();requestAnimationFrame(()=>root.classList.remove('now'))};
+
+const addSparks=svg=>{const g=svg.querySelector('.spk');if(!g||g.childNodes.length)return;for(let i=0;i<16;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',290+Math.random()*220);c.setAttribute('cy',430+Math.random()*30);c.setAttribute('r',1.5+Math.random()*2.5);c.setAttribute('class','em');c.style.animationDuration=(3+Math.random()*3)+'s';c.style.animationDelay=(-Math.random()*5)+'s';g.appendChild(c)}};
+
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.classList.add('js');
+const wrapPic=img=>{const w=document.createElement('span');w.className='pic wait';w.title=img.alt;img.replaceWith(w);img.className='';w.appendChild(img);return w};
+const bigs=[...document.querySelectorAll('img.pic')].map(img=>{const w=wrapPic(img);img.loading='eager';if(!reduce){w.classList.remove('wait');w.classList.add('show','big')}else{w.classList.remove('wait')}return w});
+const unveil=w=>{if(!w||w.classList.contains('show'))return;const img=w.firstChild;const go=()=>requestAnimationFrame(()=>{w.classList.remove('wait');w.classList.add('show')});if(img.complete&&img.naturalWidth)go();else{img.loading='eager';img.addEventListener('load',go,{once:true})}};
+const picObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)unveil(e.target);else if(e.boundingClientRect.top>0){e.target.classList.remove('show');e.target.classList.add('wait')}}),{threshold:.6,rootMargin:'0px 0px -12% 0px'});
+const watchPics=()=>document.querySelectorAll('.pic.wait').forEach(p=>picObs.observe(p));
+watchPics();
+if(!reduce){
+  const cl=v=>v<0?0:v>1?1:v,ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,mix=(a,b,t)=>a+(b-a)*t;
+  const Z=bigs.map(w=>{const img=w.firstChild,hd=w.closest('.head');
+    const sp=document.createElement('div');sp.className='zsp';
+    sp.innerHTML='<div class="zs"><div class="zi"><img alt=""></div></div>';
+    const zs=sp.firstChild,zi=zs.firstChild,zim=zi.firstChild;zim.src=img.currentSrc||img.src;
+    const op=(img.style.objectPosition||'50% 50%').split(' ').map(v=>parseFloat(v)/100);
+    hd.parentNode.insertBefore(sp,hd);
+    return {w,img,sp,zs,zi,op,bw:0,bh:0,D:0}});
+  const size=()=>{const vw=innerWidth,vh=innerHeight,wide=vw>=1000;
+    Z.forEach(z=>{const ar=z.img.naturalWidth?z.img.naturalWidth/z.img.naturalHeight:1.4;
+      const cw=z.sp.parentNode.clientWidth;
+      let bw=wide?cw:vw-32,bh=bw/ar;const mh=vh*(wide?.76:.7);if(bh>mh){bh=mh;bw=bh*ar}
+      z.bw=bw;z.bh=bh;z.D=Math.round(vh*.42);
+      Object.assign(z.zs.style,{width:bw+'px',height:bh+'px'});z.sp.style.height=Math.round(bh+z.D)+'px'})};
+  const frame=()=>{const vh=innerHeight,T=innerWidth>=1000?84:14;
+    const M=Z.map(z=>({z,st:z.sp.getBoundingClientRect().top,E:z.zs.getBoundingClientRect(),R:z.w.getBoundingClientRect()}));
+    M.forEach(({z,st,E,R})=>{
+      if(z.bh===0)return;
+      if(st>vh){z.w.style.visibility='hidden';z.zi.style.visibility='';return}
+      const a=T-z.D*.35,b=T-z.D-z.bh;const k=ez(cl((a-st)/(a-b)));
+      if(k>=1){z.zi.style.visibility='hidden';z.w.style.visibility='';return}
+      z.zi.style.visibility='';z.w.style.visibility='hidden';
+      const s=Math.max(R.width/E.width,R.height/E.height),sk=mix(1,s,k);
+      const wk=mix(E.width,R.width/s,k),hk=mix(E.height,R.height/s,k);
+      const x0=(E.width-wk)*z.op[0],y0=(E.height-hk)*z.op[1];
+      const tx=mix(E.left,R.left,k)-E.left-x0*sk,ty=mix(E.top,R.top,k)-E.top-y0*sk;
+      z.zi.style.transform=`translate3d(${tx.toFixed(2)}px,${ty.toFixed(2)}px,0) scale(${sk.toFixed(4)})`;
+      const rad=mix(8,5,k)/sk;
+      z.zi.style.clipPath=`inset(${y0.toFixed(2)}px ${(E.width-x0-wk).toFixed(2)}px ${(E.height-y0-hk).toFixed(2)}px ${x0.toFixed(2)}px round ${rad.toFixed(2)}px)`;
+      z.zi.style.boxShadow='none';
+    })};
+  let q=false;const go=()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;frame()})}};
+  const re=()=>{size();frame()};
+  addEventListener('scroll',go,{passive:true});addEventListener('resize',re);Z.forEach(z=>z.img.addEventListener('load',re));re();
+}
+const wide=matchMedia('(min-width:1000px)').matches;
+document.querySelectorAll('.scene').forEach(sc=>{
+  const name=sc.dataset.f;const plate=sc.querySelector('.stage .plate');const beats=[...sc.querySelectorAll('.beat')];
+  if(wide){
+    const svg=plate.querySelector('svg');addSparks(svg);
+    let cur='';const set=b=>{if(cur===b.dataset.s)return;cur=b.dataset.s;beats.forEach(x=>x.classList.toggle('on',x===b));apply(svg,name,cur)};
+    setNow(svg,name,beats[0].dataset.s);beats[0].classList.add('on');cur=beats[0].dataset.s;
+    const beatObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(e.target)}),{rootMargin:'-48% 0px -51% 0px'});
+    beats.forEach(b=>beatObs.observe(b));
+  }else{
+    beats.forEach((b,i)=>{
+      const m=plate.cloneNode(true);m.classList.add('m');const hh=b.querySelector('.head');if(hh)hh.after(m);else b.insertBefore(m,b.firstChild);
+      const svg=m.querySelector('svg');addSparks(svg);
+      setNow(svg,name,(beats[i-1]||b).dataset.s);
+      svg.classList.add('scrub');SCRUB.push({m,svg,name,a:(beats[i-1]||b).dataset.s,b:b.dataset.s,t:-1});
+    });
+  }
+});
+
+scrubFrame();
+const fbObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');else if(e.boundingClientRect.top>0)e.target.classList.remove('in')}),{threshold:.35});document.querySelectorAll('.fb').forEach(f=>fbObs.observe(f));
+const figObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen');else if(e.boundingClientRect.top>0)e.target.classList.remove('seen')}),{threshold:.3});
+document.querySelectorAll('figure.icon').forEach(f=>figObs.observe(f));
+const rays=[...document.querySelectorAll('#pRays path')];
+const rayObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){rays.forEach((p,i)=>{p.style.transition=`stroke-dashoffset 1.6s ${.2+i*.25}s cubic-bezier(.65,.05,.2,1)`;p.style.strokeDashoffset=0})}else if(e.boundingClientRect.top>0){rays.forEach(p=>{p.style.transition='none';p.style.strokeDashoffset=1})}}),{threshold:.4});
+{const pr=document.querySelector('#pRays');if(pr)rayObs.observe(pr.closest('svg'))}
+
+const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t));
+const G=[107,110,117],R=[150,40,20],O=[255,106,26],Y=[255,236,180];
+const hot=t=>t<.35?mix(G,R,t/.35):t<.7?mix(R,O,(t-.35)/.35):mix(O,Y,(t-.7)/.3);
+const clamp=v=>Math.max(0,Math.min(1,v));
+const fire=$('#fire'),h0=$('#h0'),h1=$('#h1'),h2=$('#h2'),fill=$('#tlfill');
+const fla=[...document.querySelectorAll('#fire .fla')],fh=[...document.querySelectorAll('#fire .fh')],spk=[...document.querySelectorAll('#fire .spk')];
+let ticking=false;
+const tick=()=>{
+  ticking=false;const vh=innerHeight;
+  const r=fire.getBoundingClientRect();const heat=clamp((vh*.5-r.top)/(r.height*.42));
+  h0.setAttribute('stop-color',`rgb(${hot(heat)})`);h1.setAttribute('stop-color',`rgb(${hot(heat*.8)})`);h2.setAttribute('stop-color',`rgb(${hot(heat*.55)})`);
+  fla.forEach(e=>e.style.opacity=clamp(.15+heat*1.3));fh.forEach(e=>e.style.opacity=heat);spk.forEach(e=>e.style.opacity=clamp(heat*1.6-.3));
+  const t=tl.getBoundingClientRect();fill.style.height=Math.round(clamp((vh*.6-t.top)/t.height)*(t.height-20))+'px';
+};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(tick)}},{passive:true});
+addEventListener('resize',tick);tick();
+}
+</script>
+<script id="fnjs">(()=>{const GL={"sacrifice": ["Sacrifice", "", "An offering given to God. In Scripture most sacrifices were food, and many ended in a meal eaten before God."], "peace": ["Peace offering", "", "A sacrifice shared three ways. The choice fat was burned for God, the priest received a portion, and the worshippers ate the rest."], "qorban": ["Qorban", "\u05e7\u05b8\u05e8\u05b0\u05d1\u05b8\u05bc\u05df", "Hebrew for an offering, from a verb that means to come near."], "type": ["Type", "", "A person, event or thing in Scripture that foreshadows a later fulfillment, as the Passover lamb foreshadows Christ."], "covenant": ["Covenant", "", "A binding agreement between God and his people. In Scripture a covenant is sealed with sacrifice and blood."], "eucharist": ["Eucharist", "\u0395\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03af\u03b1", "Greek for thanksgiving. The Church's name for the Lord's Supper, also called Holy Communion."], "liturgy": ["Divine Liturgy", "", "The Orthodox service of the Eucharist. The form used on most Sundays bears the name of St. John Chrysostom."], "anamnesis": ["Anamnesis", "\u1f08\u03bd\u03ac\u03bc\u03bd\u03b7\u03c3\u03b9\u03c2", "Remembrance in the biblical sense. The one sacrifice of Christ is made present again, and it is never repeated."]};const V={"John 6:52": "At this, the Jews began to argue among themselves, \u201cHow can this man give us His flesh to eat?\u201d", "John 6:53": "So Jesus said to them, \u201cTruly, truly, I tell you, unless you eat the flesh and drink the blood of the Son of Man, you have no life in you.", "John 6:54": "Whoever eats My flesh and drinks My blood has eternal life, and I will raise him up at the last day.", "John 6:55": "For My flesh is truly food, and My blood is truly drink.", "John 6:56": "Whoever eats My flesh and drinks My blood remains in Me, and I in him.", "John 6:57": "Just as the living Father sent Me and I live because of the Father, so also the one who feeds on Me will live because of Me.", "John 6:58": "This is the bread that came down from heaven. Unlike your fathers, who ate the manna and died, the one who eats this bread will live forever.\u201d", "John 6:60": "On hearing it, many of His disciples said, \u201cThis is a difficult teaching. Who can accept it?\u201d", "John 6:66": "From that time on many of His disciples turned back and no longer walked with Him.", "Genesis 9:4": "But you must not eat meat with its lifeblood still in it.", "Leviticus 17:11": "For the life of the flesh is in the blood, and I have given it to you to make atonement for your souls upon the altar; for it is the blood that makes atonement for the soul.", "Acts 15:20": "Instead, we should write and tell them to abstain from food polluted by idols, from sexual immorality, from the meat of strangled animals, and from blood.", "John 6:63": "The Spirit gives life; the flesh profits nothing. The words I speak to you are spirit and they are life.", "Genesis 2:9": "Out of the ground the LORD God gave growth to every tree that is pleasing to the eye and good for food. And in the middle of the garden were the tree of life and the tree of the knowledge of good and evil.", "Genesis 3:22": "Then the LORD God said, \u201cBehold, the man has become like one of Us, knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever...\u201d", "Genesis 3:18": "Both thorns and thistles it will yield for you, and you will eat the plants of the field.", "Genesis 3:19": "By the sweat of your brow you will eat your bread, until you return to the ground\u2014because out of it were you taken. For dust you are, and to dust you shall return.\u201d", "Leviticus 1:6": "Next, he is to skin the burnt offering and cut it into pieces.", "Leviticus 2:13": "And you shall season each of your grain offerings with salt. You must not leave the salt of the covenant of your God out of your grain offering; you are to add salt to each of your offerings.", "Numbers 15:4": "then the one presenting his offering to the LORD shall also present a grain offering of a tenth of an ephah of fine flour mixed with a quarter hin of olive oil.", "Numbers 15:5": "With the burnt offering or sacrifice of each lamb, you are to prepare a quarter hin of wine as a drink offering.", "Malachi 1:7": "By presenting defiled food on My altar. But you ask, \u2018How have we defiled You?\u2019 By saying that the table of the LORD is contemptible.", "Deuteronomy 12:7": "There, in the presence of the LORD your God, you and your households shall eat and rejoice in all you do, because the LORD your God has blessed you.", "Deuteronomy 32:17": "They sacrificed to demons, not to God, to gods they had not known, to newly arrived gods, which your fathers did not fear.", "1 Corinthians 10:20": "No, but the sacrifices of pagans are offered to demons, not to God. And I do not want you to be participants with demons.", "Genesis 14:18": "Then Melchizedek king of Salem brought out bread and wine\u2014since he was priest of God Most High\u2014", "Psalm 110:4": "The LORD has sworn and will not change His mind: \u201cYou are a priest forever in the order of Melchizedek.\u201d", "Hebrews 8:3": "And since every high priest is appointed to offer both gifts and sacrifices, it was necessary for this One also to have something to offer.", "Exodus 12:5": "Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats.", "Exodus 12:6": "You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight.", "Exodus 12:7": "They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs.", "Exodus 12:8": "They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs.", "Exodus 12:10": "Do not leave any of it until morning; before the morning you must burn up any part that is left over.", "Exodus 12:13": "The blood on the houses where you are staying will be a sign; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt.", "John 1:29": "The next day John saw Jesus coming toward him and said, \u201cLook, the Lamb of God, who takes away the sin of the world!", "John 19:36": "Now these things happened so that the Scripture would be fulfilled: \u201cNot one of His bones will be broken.\u201d", "Exodus 12:46": "It must be eaten inside one house. You are not to take any of the meat outside the house, and you may not break any of the bones.", "1 Corinthians 5:7": "Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed for us.", "1 Corinthians 5:8": "Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.", "Exodus 24:5": "Then he sent out some young men of Israel, and they offered burnt offerings and sacrificed young bulls as peace offerings to the LORD.", "Exodus 24:8": "So Moses took the blood, splattered it on the people, and said, \u201cThis is the blood of the covenant that the LORD has made with you in accordance with all these words.\u201d", "Exodus 24:11": "But God did not lay His hand on the nobles of Israel; they saw Him, and they ate and drank.", "Leviticus 7:12": "If he offers it in thanksgiving, then along with the sacrifice of thanksgiving he shall offer unleavened cakes mixed with olive oil, unleavened wafers coated with oil, and well-kneaded cakes of fine flour mixed with oil.", "Exodus 16:4": "Then the LORD said to Moses, \u201cBehold, I will rain down bread from heaven for you. Each day the people are to go out and gather enough for that day. In this way I will test whether or not they will follow My instructions.", "Psalm 78:25": "Man ate the bread of angels; He sent them food in abundance.", "Exodus 16:31": "Now the house of Israel called the bread manna. It was white like coriander seed and tasted like wafers made with honey.", "Deuteronomy 8:4": "Your clothing did not wear out and your feet did not swell during these forty years.", "Exodus 16:33": "So Moses told Aaron, \u201cTake a jar and fill it with an omer of manna. Then place it before the LORD to be preserved for the generations to come.\u201d", "Exodus 16:34": "And Aaron placed it in front of the Testimony, to be preserved just as the LORD had commanded Moses.", "Hebrews 9:4": "containing the golden altar of incense and the gold-covered ark of the covenant. Inside the ark were the gold jar of manna, Aaron\u2019s staff that had budded, and the stone tablets of the covenant.", "Joshua 5:10": "On the evening of the fourteenth day of the month, while the Israelites were camped at Gilgal on the plains of Jericho, they kept the Passover.", "Joshua 5:11": "The day after the Passover, on that very day, they ate unleavened bread and roasted grain from the produce of the land.", "Joshua 5:12": "And the day after they had eaten from the produce of the land, the manna ceased. There was no more manna for the Israelites, so that year they began to eat the crops of the land of Canaan.", "Numbers 14:29": "Your bodies will fall in this wilderness\u2014all who were numbered in the census, everyone twenty years of age or older\u2014because you have grumbled against Me.", "Numbers 14:30": "Surely none of you will enter the land in which I swore to settle you, except Caleb son of Jephunneh and Joshua son of Nun.", "Numbers 14:31": "But I will bring your children, whom you said would become plunder, into the land you have rejected\u2014and they will enjoy it.", "Numbers 14:32": "As for you, however, your bodies will fall in this wilderness.", "Numbers 14:33": "Your children will be shepherds in the wilderness for forty years, and they will suffer for your unfaithfulness until the last of your bodies lies in the wilderness.", "Numbers 14:34": "In keeping with the forty days you spied out the land, you shall bear your guilt forty years\u2014a year for each day\u2014and you will experience My alienation.", "Numbers 14:35": "I, the LORD, have spoken, and I will surely do these things to this entire wicked congregation, which has conspired against Me. They will meet their end in the wilderness, and there they will die.\u201d", "John 6:31": "Our fathers ate the manna in the wilderness, as it is written: \u2018He gave them bread from heaven to eat.\u2019\u201d", "Exodus 25:30": "And place the Bread of the Presence on the table before Me at all times.", "Leviticus 24:5": "You are also to take fine flour and bake twelve loaves, using two-tenths of an ephah for each loaf,", "Leviticus 24:6": "and set them in two rows\u2014six per row\u2014on the table of pure gold before the LORD.", "Leviticus 24:7": "And you are to place pure frankincense near each row, so that it may serve as a memorial portion for the bread, a food offering to the LORD.", "Leviticus 24:8": "Every Sabbath day the bread is to be set out before the LORD on behalf of the Israelites as a permanent covenant.", "Leviticus 24:9": "It belongs to Aaron and his sons, who are to eat it in a holy place; for it is to him a most holy part of the food offerings to the LORD\u2014his portion forever.\u201d", "Luke 22:19": "And He took the bread, gave thanks and broke it, and gave it to them, saying, \u201cThis is My body, given for you; do this in remembrance of Me.\u201d", "Exodus 25:29": "You are also to make the plates and dishes, as well as the pitchers and bowls for pouring drink offerings. Make them out of pure gold.", "Matthew 12:3": "Jesus replied, \u201cHave you not read what David did when he and his companions were hungry?", "Matthew 12:4": "He entered the house of God, and he and his companions ate the consecrated bread, which was not lawful for them to eat, but only for the priests.", "John 6:32": "Jesus said to them, \u201cTruly, truly, I tell you, it was not Moses who gave you the bread from heaven, but it is My Father who gives you the true bread from heaven.", "John 6:49": "Your fathers ate the manna in the wilderness, yet they died.", "John 6:51": "I am the living bread that came down from heaven. If anyone eats of this bread, he will live forever. And this bread, which I will give for the life of the world, is My flesh.\u201d"};const pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-live','polite');document.body.appendChild(pop);let cur=null;
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function verses(r){const m=r.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);if(!m)return '';const a=+m[3],b=+(m[4]||m[3]);let o=[];for(let v=a;v<=b;v++){const t=V[m[1]+' '+m[2]+':'+v];if(t)o.push((b>a?'<sup>'+v+'</sup>':'')+esc(t));}return '<p>'+o.join(' ')+'</p>';}
+function close(){pop.classList.remove('show');if(cur){cur.classList.remove('on');cur.setAttribute('aria-expanded','false');}cur=null;}
+function open(el,head,sub,body){if(cur===el){close();return;}close();cur=el;el.classList.add('on');el.setAttribute('aria-expanded','true');pop.innerHTML='<div class="ph"><span>'+head+(sub?' <small>'+sub+'</small>':'')+'</span><button type="button" class="px" aria-label="Close">Close &times;</button></div>'+body;pop.querySelector('.px').onclick=close;
+const r=el.getBoundingClientRect();const blk=(el.closest('p,li,.txt,figcaption,div')||el.parentElement).getBoundingClientRect();const W=Math.min(Math.max(blk.width,280),620,innerWidth-24);pop.style.width=W+'px';pop.style.maxWidth=W+'px';let x=blk.left;x=Math.max(12,Math.min(x,innerWidth-W-12));pop.style.left=(x+scrollX)+'px';pop.style.top=(r.bottom+scrollY+14)+'px';pop.style.setProperty('--cx',Math.max(18,Math.min(W-18,r.left+r.width/2-x))+'px');pop.classList.add('show');requestAnimationFrame(()=>{const pr=pop.getBoundingClientRect();const over=pr.bottom-(innerHeight-16);if(over>0){const room=r.top-70;scrollBy({top:Math.min(over,Math.max(0,room)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});}
+document.addEventListener('click',e=>{const tm=e.target.closest('.tm');if(tm){e.preventDefault();const d=GL[tm.dataset.t];open(tm,d[0],d[1],'<p>'+d[2]+'</p>');return;}const v=e.target.closest('.vr');const f=e.target.closest('sup.fn a');if(v){e.preventDefault();open(v,v.dataset.r,'Majority Standard Bible',verses(v.dataset.r));return;}if(f){e.preventDefault();const li=document.getElementById('n'+f.dataset.n);open(f,'Note '+f.dataset.n,'',li?'<p>'+li.querySelector('.nt').innerHTML+'</p>':'');return;}if(cur&&!pop.contains(e.target))close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+document.querySelectorAll('.vr,.tm,sup.fn a').forEach(el=>el.setAttribute('aria-expanded','false'));})();</script><script id="vizjs">(()=>{const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=v=>Math.max(0,Math.min(1,v)),ez=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2,seg=(t,a,b)=>cl((t-a)/(b-a));
+const F=[...document.querySelectorAll('.viz[data-viz]')];
+F.forEach(f=>{const w=document.createElement('div');w.className='vizpin';f.before(w);w.appendChild(f)});
+const lay=()=>{const vh=innerHeight;F.forEach(f=>{const w=f.parentElement;if(R){w.style.height='';f.style.position='';return}
+ f.style.position='sticky';const h=f.offsetHeight;const top=Math.max(10,(vh-h)/2);f.style.top=top+'px';f._top=top;f._d=vh*(+f.dataset.d||.9);w.style.height=(h+f._d)+'px'})};
+const arc=(el,x,y,q,lift)=>{el.style.transform=`translate(${x*q}px,${y*q-Math.sin(Math.PI*q)*lift}px)`};
+const op=(f,s,v)=>f.querySelectorAll(s).forEach(e=>e.style.opacity=v);
+const U={
+trogo(f,t){const so=ez(seg(t,.15,.4)),si=ez(seg(t,.5,.75));
+ f.querySelectorAll('.ref .a,.gk .a,.gl .a').forEach(e=>{e.style.opacity=1-so;e.style.transform=`translateY(${-8*so}px)`});
+ f.querySelectorAll('.ref .b,.gk .b,.gl .b').forEach(e=>{e.style.opacity=si;e.style.transform=`translateY(${8*(1-si)}px)`});
+ f.querySelectorAll('.word .a i').forEach((e,i)=>{const q=ez(seg(t,.1+i*.07,.38+i*.07));e.style.opacity=1-q;e.style.transform=`translateY(${q*40}px) rotate(${(i-1)*q*18}deg)`});
+ f.querySelectorAll('.word .b i').forEach((e,i)=>{const q=ez(seg(t,.42+i*.07,.7+i*.07));const sh=Math.sin(seg(t,.85,1)*Math.PI*4)*(1-seg(t,.95,1))*2.5*(i%2?1:-1);e.style.opacity=q;e.style.transform=`translateY(${(1-q)*-40}px) rotate(${sh}deg)`});},
+peace(f,t){
+ const q0=ez(seg(t,.08,.3));arc(f.querySelector('.pz-p0'),98,-2,q0,34);f.querySelector('.pz-p0').style.opacity=1-seg(t,.26,.34);
+ const fl=seg(t,.24,.36);f.querySelector('.pz-fire').style.transform=`scale(${1+.45*fl*(1-seg(t,.5,.7)*.4)})`;f.querySelector('.pz-glow').style.opacity=.5+.5*fl;
+ f.querySelector('.pz-smoke').style.opacity=.25+.75*seg(t,.3,.5);op(f,'.pz-l0',.28+.72*seg(t,.32,.42));
+ arc(f.querySelector('.pz-p1'),-182,56,ez(seg(t,.4,.62)),70);f.querySelector('.pz-priest').style.opacity=.35+.65*seg(t,.42,.6);op(f,'.pz-l1',.28+.72*seg(t,.56,.66));
+ arc(f.querySelector('.pz-p2'),284,112,ez(seg(t,.66,.88)),80);f.querySelector('.pz-family').style.opacity=.35+.65*seg(t,.68,.86);op(f,'.pz-l2',.28+.72*seg(t,.84,.94));},
+conv(f,t){f.querySelector('.cv-paths').style.opacity=.85*seg(t,.04,.16)*(1-seg(t,.8,.92));
+ const L=f.querySelectorAll('.cv-l');
+ f.querySelectorAll('.cv-e').forEach((e,i)=>{const x=+e.dataset.x,y=+e.dataset.y;const a=.14+i*.1,q=ez(seg(t,a,a+.24));
+  const b=e.querySelector('.cv-b');const cx=410,cy=350;const lift=Math.sin(Math.PI*q)*30;
+  b.setAttribute('transform',`translate(${x+(cx-x)*q} ${y+(cy-y)*q-lift}) scale(${1-.8*q})`);b.style.opacity=1-seg(t,a+.18,a+.25);
+  e.querySelector('.cv-t').style.opacity=1-seg(t,a-.06,a+.04);if(L[i])L[i].style.opacity=q>.98?.28:1;});
+ f.querySelector('.cv-glow').style.opacity=.15+.85*seg(t,.74,.92);f.querySelector('.vq').style.opacity=seg(t,.86,.98);}
+};
+let req=0;const run=()=>{req=0;const vh=innerHeight;F.forEach(f=>{const w=f.parentElement.getBoundingClientRect();if(w.bottom<-50||w.top>vh+50)return;
+ const t=R?1:cl(((f._top||0)-w.top)/(f._d||vh));U[f.dataset.viz]&&U[f.dataset.viz](f,t)})};
+lay();addEventListener('scroll',()=>{if(!req)req=requestAnimationFrame(run)},{passive:true});addEventListener('resize',()=>{lay();run()});addEventListener('load',()=>{lay();run()});run();})();</script><script id="polishjs">(()=>{const st=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+const S=[.9,1,1.12,1.25,1.4];let i=S.indexOf(+st('bol-ts'));if(i<0)i=1;let hc=st('bol-hc')==='1';
+const root=document.documentElement;const set=()=>{root.style.setProperty('--ts',S[i]);root.classList.toggle('hc',hc);st('bol-ts',S[i]);st('bol-hc',hc?'1':'0');
+ if(lv)lv.textContent='Text size '+Math.round(S[i]*100)+'%';if(hb)hb.setAttribute('aria-pressed',hc);if(dn)dn.disabled=i===0;if(up)up.disabled=i===S.length-1;dispatchEvent(new Event('resize'))};
+const w=document.createElement('div');w.className='rc';w.innerHTML='<button type="button" aria-expanded="false" aria-label="Reading settings">Aa</button><div class="rp" role="group" aria-label="Reading settings"><b>Reading</b><div class="row"><button type="button" class="dn" aria-label="Smaller text">A&minus;</button><button type="button" class="up" aria-label="Larger text">A+</button></div><div class="lvl"></div><div class="row"><button type="button" class="hcb" aria-pressed="false">High contrast</button></div></div>';
+document.body.appendChild(w);const tg=w.firstChild,lv=w.querySelector('.lvl'),hb=w.querySelector('.hcb'),dn=w.querySelector('.dn'),up=w.querySelector('.up');
+tg.onclick=()=>{const o=w.classList.toggle('open');tg.setAttribute('aria-expanded',o)};
+dn.onclick=()=>{if(i>0){i--;set()}};up.onclick=()=>{if(i<S.length-1){i++;set()}};hb.onclick=()=>{hc=!hc;set()};
+document.addEventListener('click',e=>{if(!w.contains(e.target)){w.classList.remove('open');tg.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){w.classList.remove('open')}});set();})();</script></body>
+</html>

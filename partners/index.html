@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ancient Gospel Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  warm, generous, plain; an invitation, not a sales pitch
+   IDEA   the same book, seen from the side of the person who hands it on
+   PICTURE the Volume I cover in candlelight, then real pages from the promo kit
+   COLOUR cover green-black, gold, interior cream with rubric red (same as the pre-order page)
+   TYPE   Cinzel caps, EB Garamond with small caps */
+:root{color-scheme:light;--night:#13201a;--cream:#f3e8ca;--page:#fbf6ea;--box:#f5ecd9;--boxline:#c9b38a;--ink:#26211b;--soft:#6b5e4c;--rub:#a5432a;--gold:#c9a35a;--rule:#e2d5b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.1;text-wrap:balance;margin:0}
+h2{font:500 clamp(30px,4vw,44px)/1.1 Cinzel,serif;letter-spacing:.04em;color:var(--rub)}
+.dark h2{color:var(--cream)}
+p{margin:0 0 1em;text-wrap:pretty}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{max-width:70ch;color:var(--soft);margin-top:14px}
+.dark{background:radial-gradient(ellipse at 50% 45%,#2c3326 0%,var(--night) 70%);color:var(--cream)}
+.dark .lead{color:#d8cba9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid var(--gold);background:var(--gold);color:#1a140b;font:500 17px Cinzel,serif;letter-spacing:.08em;cursor:pointer;text-decoration:none}
+.btn.red{background:var(--rub);border-color:var(--rub);color:var(--page)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.orn{display:block;width:min(200px,52vw);height:auto;margin:0 0 20px}
+.stage{perspective:1700px;display:flex;justify-content:center;padding:30px 0 50px}
+.bk3{--w:min(300px,60vw);--h:calc(var(--w)*1.5087);--d:calc(var(--w)*.2217);position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateY(var(--ry,26deg)) rotateX(3deg) translateY(var(--fy,0px));will-change:transform}
+.bk3>i{position:absolute;display:block;backface-visibility:hidden}
+.bk3 .fr{inset:0;transform:translateZ(calc(var(--d)/2));background:url(/img/cover-front.jpg) center/cover;box-shadow:inset 3px 0 6px rgba(0,0,0,.35)}
+.bk3 .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 30%,rgba(255,240,205,.16) 48%,rgba(255,255,255,0) 64%);background-size:220% 100%;background-position:var(--gl,60%) 0}
+.bk3 .bk{inset:0;transform:rotateY(180deg) translateZ(calc(var(--d)/2));background:url(/img/cover-back.jpg) center/cover}
+.bk3 .sp{top:0;height:var(--h);width:var(--d);left:calc(50% - var(--d)/2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:url(/img/spine.jpg) center/100% 100%;filter:brightness(.82)}
+.bk3 .pg{top:4px;height:calc(var(--h) - 8px);width:calc(var(--d) - 6px);left:calc(50% - var(--d)/2 + 3px);transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 4px));background:repeating-linear-gradient(90deg,#f3ead4 0 2px,#ddd0b2 2px 3px);box-shadow:inset 0 0 12px rgba(80,60,30,.35)}
+.bk3 .tp{left:3px;width:calc(var(--w) - 7px);height:calc(var(--d) - 6px);top:calc(50% - var(--d)/2 + 3px);transform:rotateX(90deg) translateZ(calc(var(--h)/2 - 4px));background:repeating-linear-gradient(0deg,#f3ead4 0 2px,#ddd0b2 2px 3px)}
+.stage .shadow{position:absolute;bottom:18px;width:calc(min(300px,60vw)*1.1);height:26px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);filter:blur(6px)}
+.stage{position:relative}
+.ink{opacity:0;filter:blur(4px);transform:translateY(8px);transition:opacity 1s ease,filter 1s ease,transform 1s ease}
+.ink.on{opacity:1;filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ink{opacity:1;filter:none;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;overflow:hidden;background:var(--night);color:var(--cream)}
+.bgc{position:absolute;top:0;bottom:0;right:max(0px,calc((100vw - 1260px)/2));width:min(52%,600px);-webkit-mask-image:linear-gradient(to left,#000 45%,transparent 98%);mask-image:linear-gradient(to left,#000 45%,transparent 98%)}
+.cv{position:absolute;top:0;right:0;height:100%;aspect-ratio:920/1388;background:url(/img/cover-front.jpg) center/cover;opacity:.9}
+.halo{position:absolute;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.4),rgba(255,190,110,.14) 38%,transparent 68%);mix-blend-mode:screen;animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{0%{opacity:.55}100%{opacity:1}}
+.hero{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:clamp(64px,10vw,132px) max(5vw,16px);min-height:min(80vh,700px);display:flex;flex-direction:column;justify-content:center}
+.hero>div{max-width:620px}
+.kick{font:400 clamp(18px,2vw,22px)/1 Cinzel,serif;letter-spacing:.14em;color:var(--gold);margin-bottom:18px}
+.hero h1{font:500 clamp(36px,5.2vw,62px)/1.07 "EB Garamond",serif;margin-bottom:18px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.sub{font:italic 21px/1.45 "EB Garamond",serif;color:#e4d6b0;margin-bottom:30px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.lnk{color:#e4d6b0;font-style:italic;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(201,163,90,.6);min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.bgc{left:0;right:auto;width:64%;bottom:auto;aspect-ratio:388/446;-webkit-mask-image:radial-gradient(ellipse at 20% 15%,rgba(0,0,0,.7) 25%,transparent 72%);mask-image:radial-gradient(ellipse at 20% 15%,rgba(0,0,0,.7) 25%,transparent 72%)}.cv{width:100%;aspect-ratio:auto;background:url(/img/hero-angel.jpg) left top/100% auto no-repeat}.cv .halo{left:70%!important;top:28%!important;width:58%}.hero{min-height:auto;padding-top:96px}}
+.nums{background:#0f1913;border-block:1px solid rgba(201,163,90,.35);color:var(--cream);padding:clamp(26px,4vw,44px) max(5vw,16px)}
+.nums ul{list-style:none;margin:0 auto;padding:0;max-width:1100px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;text-align:center}
+.nums b{display:block;font:400 clamp(34px,4.6vw,56px)/1.05 Cinzel,serif;color:var(--gold)}
+.nums span{font:italic 17px "EB Garamond",serif;color:#d6c8a4}
+@media(max-width:620px){.nums ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
+</style>
+<header class="top">
+  <div class="bgc" aria-hidden="true"><div class="cv"><i class="halo" style="left:35.9%;top:10.8%"></i></div></div>
+  <div class="hero">
+    <div>
+      <p class="kick">ANCIENT GOSPEL PARTNERS</p>
+      <h1>Hand on a book you would be glad to give anyone.</h1>
+      <p class="sub">Earn 20% on every copy of Volume I sold through your link, and give your audience a discount of their own.</p>
+      <div class="ctas"><a class="btn apply" href="#apply">Apply to be a partner</a><a class="lnk" href="#how">See how it works</a></div>
+    </div>
+  </div>
+</header>
+<section class="nums" aria-label="The program at a glance">
+  <ul>
+    <li><b>20%</b><span>of every sale</span></li>
+    <li><b>$6</b><span>on each $30 copy</span></li>
+    <li><b>Free</b><span>review copy</span></li>
+    <li><b>Code</b><span>a discount for your audience</span></li>
+  </ul>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:36px;counter-reset:s}
+.step{border-top:2px solid var(--rub);padding-top:18px}
+.step .n{font:400 44px/1 Cinzel,serif;color:var(--rub);margin-bottom:10px}
+.step h3{font:500 25px/1.2 "EB Garamond",serif;margin-bottom:8px}
+.step p{color:#3d352b}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <img class="orn ink" src="/img/orn-64.png" alt="" width="548" height="98">
+    <h2 class="ink">How it works</h2>
+    <div class="steps">
+      <div class="step ink"><div class="n">I</div><h3>Apply</h3><p>Tell us who you are and who you serve, whether a show, a channel, a parish or a class. There is no cost to join and nothing to buy.</p></div>
+      <div class="step ink"><div class="n">II</div><h3>Receive your kit</h3><p>Partners who will feature the book get a free review copy, a personal link, a discount code for their audience and the promo kit below.</p></div>
+      <div class="step ink"><div class="n">III</div><h3>Share, and earn</h3><p>Every copy bought through your link or code earns you 20% of the sale, which is $6 on a $30 copy.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.who{background:#efe5cc}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.card{background:var(--page);border:1px solid var(--boxline);padding:22px}
+.card h3{font:500 23px/1.2 "EB Garamond",serif;margin-bottom:10px}
+.card p{font-size:16px;margin:0;color:#3d352b}
+.card .eg{display:block;margin-top:12px;font-style:italic;color:var(--rub);font-size:16px}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band who">
+  <div class="wrap">
+    <img class="orn ink" src="/img/orn-362.png" alt="" width="469" height="203">
+    <h2 class="ink">Who it is for</h2>
+    <div class="cards">
+      <div class="card ink"><h3>Podcasters and YouTubers</h3><p>Christian, apologetics, church history and Bible channels. Read a Father on air, show an art plate, or walk through a day's reading with your audience.</p><span class="eg">An interview with the editor is available.</span></div>
+      <div class="card ink"><h3>Churches and parishes</h3><p>Offer it at the bookstall or as a fundraiser. The commission goes to the parish, and members get the discount code.</p><span class="eg">Good for Advent, Lent and catechism classes.</span></div>
+      <div class="card ink"><h3>Teachers and study leaders</h3><p>Ninety-six readings and thirty-nine essays give a class a full term of material, with the world behind each passage ready before you meet.</p><span class="eg">Your group earns while it studies.</span></div>
+      <div class="card ink"><h3>Bookstores and gift shops</h3><p>Stores usually do better buying copies outright than earning a link commission. Apply and say you are a store, and we will send wholesale terms.</p><span class="eg">Wholesale terms on request.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:30px}
+.calc label{display:flex;justify-content:space-between;align-items:baseline;font-size:19px;color:#d6c8a4}
+.calc output{font:400 30px Cinzel,serif;color:var(--gold)}
+.calc input{width:100%;height:32px;accent-color:var(--gold);margin:14px 0 6px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.presets button{min-height:44px;padding:0 14px;border:1px solid rgba(201,163,90,.5);background:transparent;color:var(--cream);font:16px "EB Garamond",serif;cursor:pointer}
+.presets button[aria-pressed=true]{background:rgba(201,163,90,.2);border-color:var(--gold)}
+.earn{text-align:center;border:1px solid rgba(201,163,90,.4);padding:clamp(24px,4vw,44px)}
+.earn b{display:block;font:400 clamp(54px,8vw,92px)/1 Cinzel,serif;color:var(--gold)}
+.earn span{font:italic 19px "EB Garamond",serif;color:#d6c8a4}
+.earn small{display:block;margin-top:14px;font-size:15px;color:#a99d80}
+@media(max-width:820px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="band dark">
+  <div class="wrap">
+    <h2 class="ink">What your audience could earn you</h2>
+    <p class="lead ink">Move the slider, or pick an example.</p>
+    <div class="calc">
+      <div class="ink">
+        <label for="copies"><span>Copies sold through your link</span><output id="cout">40</output></label>
+        <input type="range" id="copies" min="5" max="1000" step="5" value="40">
+        <div class="presets" id="presets">
+          <button data-v="25" aria-pressed="false">A study group</button>
+          <button data-v="40" aria-pressed="true">A parish fundraiser</button>
+          <button data-v="150" aria-pressed="false">A podcast episode</button>
+          <button data-v="600" aria-pressed="false">A YouTube series</button>
+        </div>
+      </div>
+      <div class="earn ink" aria-live="polite"><b id="earn">$240</b><span id="earnl">for 40 copies</span><small>Figured at 20% of the $30 price. Sales made with a discount code earn 20% of the discounted price.</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.kit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kitlist{list-style:none;padding:0;margin:22px 0 0}
+.kitlist li{padding:12px 0 12px 30px;border-bottom:1px solid var(--rule);position:relative}
+.kitlist li::before{content:"◆";position:absolute;left:4px;top:13px;color:var(--rub);font-size:14px}
+.kitlist b{font-weight:600}
+.fan{position:relative;height:min(62vw,520px)}
+.fan img{position:absolute;width:44%;border:1px solid var(--boxline);box-shadow:0 24px 40px -22px rgba(40,25,10,.6);background:#fff;transition:transform .8s cubic-bezier(.3,.1,.2,1)}
+.fan img:nth-child(1){left:2%;top:10%;transform:rotate(-7deg)}
+.fan img:nth-child(2){left:28%;top:2%;transform:rotate(-1deg);z-index:2}
+.fan img:nth-child(3){left:54%;top:12%;transform:rotate(6deg)}
+.fan.on img:nth-child(1){transform:rotate(-11deg) translateX(-4%)}
+.fan.on img:nth-child(3){transform:rotate(10deg) translateX(4%)}
+.chips{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.chips img{width:74px;height:74px;object-fit:cover;border:1px solid var(--boxline)}
+@media(max-width:820px){.kit .wrap{grid-template-columns:1fr}.fan{height:78vw}}
+</style>
+<section class="band kit">
+  <div class="wrap">
+    <div>
+      <img class="orn ink" src="/img/orn-45.png" alt="" width="486" height="213">
+      <h2 class="ink">The promo kit</h2>
+      <p class="lead ink">Everything you need to show the book well, taken from the book itself.</p>
+      <ul class="kitlist ink">
+        <li><b>Sample pages</b> from Volume I, ready to show on screen or on a slide.</li>
+        <li><b>Art plates</b> from the first thousand years, each with its caption and credit.</li>
+        <li><b>A sample essay</b> to read aloud or share in full.</li>
+        <li><b>Short descriptions</b> in three lengths, for a show note, a bulletin or a post.</li>
+        <li><b>Social images</b> sized for the main platforms.</li>
+        <li><b>Your link and discount code,</b> with a short note on disclosure.</li>
+      </ul>
+      <div class="chips ink"><img src="/img/art-190.jpg" alt="Christ Pantocrator, Sinai" loading="lazy"><img src="/img/art-354.jpg" alt="The Baptism of Christ, Ravenna" loading="lazy"><img src="/img/art-320.jpg" alt="The Crucifixion, Rabbula Gospels" loading="lazy"></div>
+    </div>
+    <div class="fan ink" id="fan">
+      <img src="/img/page-487.jpg" alt="Page 487, Palm Sunday, with the Fathers" loading="lazy">
+      <img src="/img/page-45.jpg" alt="Day 7, the Beatitudes" loading="lazy">
+      <img src="/img/page-220.jpg" alt="The essay The Blessing Hand" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<style>
+.ed{background:#efe5cc}
+.ed .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ed figure{margin:0}
+.ed figure img{width:100%;max-width:360px;display:block;box-shadow:24px 30px 50px -22px rgba(0,0,0,.55)}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.topics span{border:1px solid var(--boxline);background:var(--page);padding:6px 12px;font-size:16px}
+@media(max-width:820px){.ed .wrap{grid-template-columns:1fr}.ed figure img{max-width:240px}}
+</style>
+<section class="band ed">
+  <div class="wrap">
+    <div class="stage ink" role="img" aria-label="Ancient Gospel, Volume I"><span class="shadow"></span><div class="bk3" id="bk3"><i class="fr"></i><i class="bk"></i><i class="sp"></i><i class="pg"></i><i class="tp"></i></div></div>
+    <div>
+      <h2 class="ink">Have the editor on your show</h2>
+      <p class="lead ink" style="color:#3d352b">Daniel Elijah Seraphim, general editor of Ancient Gospel, is a former minister who taught church history. He is glad to join partners for an interview, a class session or a live Q&amp;A.</p>
+      <p class="ink" style="color:var(--soft)">Some conversations the book opens up:</p>
+      <div class="topics ink"><span>What the first hearers heard</span><span>The Name too holy to say</span><span>Why Mark 7:16 is missing from your Bible</span><span>The Fathers on the Beatitudes</span><span>Art from the first thousand years</span><span>The Watchers and the demonic</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{max-width:1240px}
+.faqs{columns:2 460px;column-gap:48px;margin-top:20px}
+.faq details{break-inside:avoid;border-bottom:1px solid var(--boxline);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:500 21px/1.3 "EB Garamond",serif;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--rub);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:#3d352b}
+</style>
+<section class="band faq">
+  <div class="wrap">
+    <h2 class="ink">Questions</h2>
+    <div class="faqs" id="faqs"></div>
+  </div>
+</section>
+
+<style>
+.final{text-align:center}
+.final .lead{margin-left:auto;margin-right:auto}
+.final .ctas{justify-content:center;margin-top:26px}
+#amsg{min-height:1.6em;margin-top:16px;font-style:italic;color:#e4d6b0}
+footer{background:#0b130e;color:#bfb293;padding:36px max(5vw,16px);text-align:center;font-size:16px}
+footer a{color:var(--gold)}
+</style>
+<section class="band dark final" id="apply">
+  <div class="wrap">
+    <h2 class="ink">Become a partner</h2>
+    <p class="lead ink">Tell us about your show, channel, parish, class or store.</p>
+    <div class="ctas ink"><a class="btn apply" href="#apply" id="applyBtn">Apply to be a partner</a></div>
+    <p id="amsg" aria-live="polite"></p>
+  </div>
+</section>
+<footer>
+  <p style="margin:0">Ancient Gospel · Daniel Elijah Seraphim, General Editor · <a href="/">See the book and pre-order</a></p>
+</footer>
+
+<script>
+{
+/* Paste the application form link here (Tally, Google Forms, Typeform, etc.) */
+const APPLY_URL='';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+document.querySelectorAll('.apply').forEach(a=>{
+  if(APPLY_URL){a.href=APPLY_URL;return}
+  a.addEventListener('click',e=>{if(a.id==='applyBtn'){e.preventDefault();$('amsg').textContent='Applications open soon. The form is being set up now.'}});
+});
+
+const cin=$('copies'),pre=$('presets');
+function calc(){const n=+cin.value;$('cout').textContent=n;$('earn').textContent='$'+(n*6).toLocaleString();$('earnl').textContent=`for ${n.toLocaleString()} ${n===1?'copy':'copies'}`;[...pre.children].forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===n))}
+cin.addEventListener('input',calc);
+pre.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cin.value=b.dataset.v;calc()});calc();
+
+const faqs=[
+ ['Does it cost anything to join?','No. There is no fee and nothing to buy. Partners who will feature the book receive a free review copy.'],
+ ['How much do I earn?','20% of every sale made through your link or code. On a $30 copy that is $6. Sales made with your audience’s discount code earn 20% of the discounted price.'],
+ ['How are sales tracked and paid?','The tracking and payment system is being finalized alongside pre-order checkout. Every partner will have the full details, including when and how payouts are made, before receiving a link.'],
+ ['Do I have to tell my audience I earn a commission?','Yes. Say plainly that you earn a commission when someone buys through your link. The kit includes a short line you can use.'],
+ ['Can a parish or ministry be the partner?','Yes. The commission can be paid to the parish or ministry, which makes it a simple fundraiser.'],
+ ['Can I use the art and sample pages?','Yes, the ones in the promo kit, with the captions and credits that come with them.'],
+ ['I run a bookstore. Should I apply?','Yes, and mention that you are a store. Stores usually do better with wholesale terms, buying copies outright, than with a link commission.'],
+ ['Can the editor join my show or class?','Often, yes. Mention it in your application with the format and a few possible dates.']];
+$('faqs').innerHTML=faqs.map((f,i)=>`<details class="ink"${i===0?' open':''}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,bk3=$('bk3');
+const turn=()=>{const r=bk3.getBoundingClientRect();const t=Math.max(-.2,Math.min(1.2,(r.top+r.height/2)/innerHeight));bk3.style.setProperty('--ry',(RM?26:40-30*t).toFixed(2)+'deg');bk3.style.setProperty('--gl',(20+70*t).toFixed(1)+'%')};
+let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{turn();tk=false})}},{passive:true});turn();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.ink').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>

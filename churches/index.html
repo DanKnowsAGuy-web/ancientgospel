@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ancient Gospel for Churches</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  practical and warm; a pastor's toolkit, not a sales pitch
+   IDEA   everything a parish needs to read Matthew and Mark together this season
+   PICTURE the turning book, then the real insert and plan, then a live reading calendar
+   COLOUR cover green-black, gold, cream page, rubric red (same family as the pre-order page)
+   TYPE   Cinzel caps, EB Garamond with small caps */
+:root{color-scheme:light;--night:#13201a;--cream:#f3e8ca;--page:#fbf6ea;--box:#f5ecd9;--boxline:#c9b38a;--ink:#26211b;--soft:#6b5e4c;--rub:#a5432a;--gold:#c9a35a;--rule:#e2d5b8}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.1;text-wrap:balance;margin:0}
+h2{font:500 clamp(30px,4vw,44px)/1.1 Cinzel,serif;letter-spacing:.04em;color:var(--rub)}
+.dark h2{color:var(--cream)}
+p{margin:0 0 1em;text-wrap:pretty}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{max-width:70ch;color:var(--soft);margin-top:14px}
+.dark{background:radial-gradient(ellipse at 50% 45%,#2c3326 0%,var(--night) 70%);color:var(--cream)}
+.dark .lead{color:#d8cba9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:1px solid var(--gold);background:var(--gold);color:#1a140b;font:500 17px Cinzel,serif;letter-spacing:.08em;cursor:pointer;text-decoration:none}
+.btn.red{background:var(--rub);border-color:var(--rub);color:var(--page)}
+.btn.line{background:transparent;color:var(--rub);border-color:var(--rub)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.orn{display:block;width:min(200px,52vw);height:auto;margin:0 0 20px}
+.stage{perspective:1700px;display:flex;justify-content:center;padding:30px 0 50px;position:relative}
+.bk3{--w:min(280px,56vw);--h:calc(var(--w)*1.5087);--d:calc(var(--w)*.2217);position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateY(var(--ry,26deg)) rotateX(3deg)}
+.bk3>i{position:absolute;display:block;backface-visibility:hidden}
+.bk3 .fr{inset:0;transform:translateZ(calc(var(--d)/2));background:url(/img/cover-front.jpg) center/cover;box-shadow:inset 3px 0 6px rgba(0,0,0,.35)}
+.bk3 .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 30%,rgba(255,240,205,.16) 48%,rgba(255,255,255,0) 64%);background-size:220% 100%;background-position:var(--gl,60%) 0}
+.bk3 .bk{inset:0;transform:rotateY(180deg) translateZ(calc(var(--d)/2));background:url(/img/cover-back.jpg) center/cover}
+.bk3 .sp{top:0;height:var(--h);width:var(--d);left:calc(50% - var(--d)/2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:url(/img/spine.jpg) center/100% 100%;filter:brightness(.82)}
+.bk3 .pg{top:4px;height:calc(var(--h) - 8px);width:calc(var(--d) - 6px);left:calc(50% - var(--d)/2 + 3px);transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 4px));background:repeating-linear-gradient(90deg,#f3ead4 0 2px,#ddd0b2 2px 3px)}
+.bk3 .tp{left:3px;width:calc(var(--w) - 7px);height:calc(var(--d) - 6px);top:calc(50% - var(--d)/2 + 3px);transform:rotateX(90deg) translateZ(calc(var(--h)/2 - 4px));background:repeating-linear-gradient(0deg,#f3ead4 0 2px,#ddd0b2 2px 3px)}
+.stage .shadow{position:absolute;bottom:18px;width:calc(min(280px,56vw)*1.1);height:26px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);filter:blur(6px)}
+.ink{opacity:0;filter:blur(4px);transform:translateY(8px);transition:opacity 1s ease,filter 1s ease,transform 1s ease}
+.ink.on{opacity:1;filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.ink{opacity:1;filter:none;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(78vh,680px)}
+.kick{font:400 clamp(18px,2vw,22px)/1 Cinzel,serif;letter-spacing:.14em;color:var(--gold);margin-bottom:18px}
+.top h1{font:500 clamp(36px,5.2vw,62px)/1.07 "EB Garamond",serif;margin-bottom:18px}
+.sub{font:italic 21px/1.45 "EB Garamond",serif;color:#e4d6b0;margin-bottom:30px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.lnk{color:#e4d6b0;font-style:italic;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(201,163,90,.6);min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:820px){.top .wrap{grid-template-columns:1fr;min-height:auto}}
+</style>
+<header class="band dark top">
+  <div class="wrap">
+    <div>
+      <p class="kick">FOR PASTORS AND PARISHES</p>
+      <h1>Read the Gospels together, the way the first Christians heard them.</h1>
+      <p class="sub">Ten copies at $22 each, a 96-day reading plan and a bulletin insert ready to print. Everything a parish needs to read Matthew and Mark together this season.</p>
+      <div class="ctas"><a class="btn" href="/#order">Order ten copies · $220</a><a class="lnk" href="#kit">Get the insert and plan</a></div>
+    </div>
+    <div class="stage" role="img" aria-label="Ancient Gospel, Volume I"><span class="shadow"></span><div class="bk3" id="bk3"><i class="fr"></i><i class="bk"></i><i class="sp"></i><i class="pg"></i><i class="tp"></i></div></div>
+  </div>
+</header>
+
+<style>
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.tier{background:var(--box);border:1px solid var(--boxline);padding:24px 22px;position:relative}
+.tier.hi{background:var(--page);border:2px solid var(--rub)}
+.tier .q{font:400 38px/1 Cinzel,serif;color:var(--rub)}
+.tier .q small{font:italic 17px "EB Garamond",serif;color:var(--soft);margin-left:6px}
+.tier .p{font:600 21px "EB Garamond",serif;margin:12px 0 6px}
+.tier p{font-size:16px;margin:0;color:#3d352b}
+.tier .tag{position:absolute;top:-12px;left:20px;background:var(--rub);color:var(--page);font-size:13px;padding:2px 10px;letter-spacing:.06em}
+.note{margin-top:18px;color:var(--soft);font-style:italic;font-size:16px}
+@media(max-width:980px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiers{grid-template-columns:1fr}}
+</style>
+<section class="band" id="price">
+  <div class="wrap">
+    <img class="orn ink" src="/img/orn-64.png" alt="" width="548" height="98">
+    <h2 class="ink">Group pricing</h2>
+    <p class="lead ink">One order, shipped together, priced by how many copies your parish needs.</p>
+    <div class="tiers">
+      <div class="tier hi ink"><span class="tag">Most parishes</span><div class="q">10<small>copies</small></div><div class="p">$22 each · $220</div><p>You save $80 against single copies. Enough for a study group or a parish council.</p></div>
+      <div class="tier ink"><div class="q">25<small>or more</small></div><div class="p">$20 each</div><p>The lowest price per copy, plus one free leader’s copy for every 25 ordered.</p></div>
+      <div class="tier ink"><div class="q">50<small>or more</small></div><div class="p">$20 each</div><p>Adds a live video Q&amp;A with the general editor for your group.</p></div>
+      <div class="tier ink"><div class="q">100<small>or more</small></div><div class="p">$20 each</div><p>Adds personalized bookplates for your parish.</p></div>
+    </div>
+    <p class="note ink">Set your quantity on the pre-order page. Copies ship together to one address.</p>
+    <div class="ink" style="margin-top:22px"><a class="btn red" href="/#order">Choose your quantity</a></div>
+  </div>
+</section>
+
+<style>
+.kit{background:#efe5cc}
+.kitg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);margin-top:34px;align-items:start}
+.doc{background:var(--page);border:1px solid var(--boxline);padding:18px;box-shadow:0 22px 40px -26px rgba(40,25,10,.5)}
+.doc img{width:100%;display:block;border:1px solid var(--rule)}
+.doc h3{font:500 24px/1.2 "EB Garamond",serif;margin:16px 0 6px}
+.doc p{font-size:16px;color:#3d352b;margin-bottom:14px}
+.doc .row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.doc .sl{font:500 15px Cinzel,serif;letter-spacing:.08em;color:var(--soft)}
+@media(max-width:820px){.kitg{grid-template-columns:1fr}}
+</style>
+<section class="band kit" id="kit">
+  <div class="wrap">
+    <img class="orn ink" src="/img/orn-362.png" alt="" width="469" height="203">
+    <h2 class="ink">The parish kit</h2>
+    <p class="lead ink">Free to print and share. Both are PDFs on letter paper.</p>
+    <div class="kitg">
+      <div class="doc ink">
+        <img src="/img/insert.jpg" alt="The bulletin insert, two half-page inserts on one sheet with the cover, three ways to read each day, the group price, blanks for a start date and sign-up, and a QR code" loading="lazy">
+        <h3>Bulletin insert</h3>
+        <p>Two half-page inserts per sheet. Print landscape, cut down the middle, and fill in your start date and who takes sign-ups. The QR code leads to bit.ly/ancientgospel.</p>
+        <div class="row"><a class="btn red" href="https://bit.ly/ag-insert">Download the insert</a><span class="sl">bit.ly/ag-insert</span></div>
+      </div>
+      <div class="doc ink">
+        <img src="/img/plan.jpg" alt="The 96-day reading plan, a two-page checklist of every day's passage with a column for dates" loading="lazy">
+        <h3>96-day reading plan</h3>
+        <p>Two pages listing every day’s passage, with a column to write in dates and a box to tick off.</p>
+        <div class="row"><a class="btn red" href="https://bit.ly/ag-readingplan">Download the plan</a><span class="sl">bit.ly/ag-readingplan</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cal .ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:30px;align-items:start}
+.presets{display:grid;gap:10px}
+.presets button{text-align:left;min-height:56px;padding:10px 16px;border:1px solid rgba(201,163,90,.5);background:rgba(8,14,10,.35);color:var(--cream);font:18px/1.3 "EB Garamond",serif;cursor:pointer}
+.presets button small{display:block;color:#bfb293;font-size:15px;font-style:italic}
+.presets button[aria-pressed=true]{border-color:var(--gold);background:rgba(201,163,90,.18)}
+.own{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px;color:#d6c8a4}
+.own input[type=date]{min-height:48px;font:17px "EB Garamond",serif;padding:0 10px;border:1px solid rgba(201,163,90,.5);background:#0f1913;color:var(--cream);color-scheme:dark}
+.own label.ck{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.own input[type=checkbox]{width:20px;height:20px;accent-color:var(--gold)}
+.sumc{border:1px solid rgba(201,163,90,.45);padding:22px;text-align:center}
+.sumc b{display:block;font:400 clamp(26px,3vw,34px)/1.15 Cinzel,serif;color:var(--gold)}
+.sumc span{font:italic 18px "EB Garamond",serif;color:#e4d6b0}
+.sumc .btn{margin-top:16px}
+#cmsg{min-height:1.4em;margin:10px 0 0;font-style:italic;color:#e4d6b0;font-size:16px}
+.weeks{margin-top:30px;columns:3 300px;column-gap:26px}
+.wk{break-inside:avoid;margin-bottom:18px;border-top:1px solid rgba(201,163,90,.4);padding-top:8px}
+.weeks.short .wk:nth-child(n+4){display:none}
+.wk h4{margin:0 0 4px;font:500 14px Cinzel,serif;letter-spacing:.12em;color:var(--gold)}
+.wk div{display:grid;grid-template-columns:5.2em 2.6em minmax(0,1fr);gap:8px;font-size:15.5px;padding:3px 0;color:#e9dcb8}
+.wk div span:first-child{color:#bfb293}
+.wk div b{font:500 13px Cinzel,serif;color:#e07a5f;align-self:center}
+.wk div i{color:#bfb293;font-size:14px}
+@media(max-width:820px){.cal .ctl{grid-template-columns:1fr}}
+</style>
+<section class="band dark cal" id="plan">
+  <div class="wrap">
+    <h2 class="ink">Plan your season</h2>
+    <p class="lead ink">Pick a start date and see every day’s reading with its date. Copy the plan into your bulletin, newsletter or email.</p>
+    <div class="ctl">
+      <div class="ink">
+        <div class="presets" id="presets">
+          <button data-s="2027-02-10" data-wk="0" aria-pressed="false">Ash Wednesday to Pentecost 2027<small>Wednesday, February 10 to Sunday, May 16. Exactly 96 days.</small></button>
+          <button data-s="2027-03-17" data-wk="0" aria-pressed="false">Great Lent to Pentecost 2027, Orthodox calendar<small>Wednesday, March 17 to Sunday, June 20</small></button>
+        </div>
+        <div class="own">
+          <label for="start">Or start on</label><input type="date" id="start">
+          <label class="ck"><input type="checkbox" id="wkd"> Weekdays only</label>
+        </div>
+      </div>
+      <div class="sumc ink" aria-live="polite">
+        <b id="range">Choose a start date</b>
+        <span id="rsub"></span>
+        <div><button class="btn" id="copy">Copy the plan</button></div>
+        <p id="cmsg"></p>
+      </div>
+    </div>
+    <div class="weeks" id="weeks"></div>
+    <div style="text-align:center;margin-top:10px"><button class="btn" id="more" hidden>Show all weeks</button></div>
+  </div>
+</section>
+
+<style>
+.lead2 .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.lc{border-top:2px solid var(--rub);padding-top:16px}
+.lc h3{font:500 24px/1.2 "EB Garamond",serif;margin-bottom:8px}
+.lc p{color:#3d352b}
+.lc a{color:var(--rub)}
+@media(max-width:820px){.lead2 .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band lead2">
+  <div class="wrap">
+    <div class="lc ink"><h3>For the leader</h3><p>Thirty-nine background essays on the parties, the Temple, the feasts and the unseen world give you the world behind each passage before the group meets.</p></div>
+    <div class="lc ink"><h3>For every member</h3><p>Three ways through each day, from three minutes to twelve or more, so the busy and the eager can read together.</p></div>
+    <div class="lc ink"><h3>For another parish</h3><p>Send copies to pastors in another church family through the giving fund. <a href="/give/">Give a copy</a></p></div>
+  </div>
+</section>
+
+<style>
+.faq{background:#efe5cc}
+.faqs{columns:2 460px;column-gap:48px;margin-top:20px}
+.faq details{break-inside:avoid;border-bottom:1px solid var(--boxline);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font:500 21px/1.3 "EB Garamond",serif;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--rub);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:#3d352b}
+footer{background:#0b130e;color:#bfb293;padding:36px max(5vw,16px);text-align:center;font-size:16px}
+footer a{color:var(--gold)}
+</style>
+<section class="band faq">
+  <div class="wrap">
+    <img class="orn ink" src="/img/orn-45.png" alt="" width="486" height="213">
+    <h2 class="ink">Questions from pastors</h2>
+    <div class="faqs" id="faqs"></div>
+  </div>
+</section>
+<footer>
+  <p style="margin:0">Ancient Gospel · Daniel Elijah Seraphim, General Editor · <a href="/">The book and pre-order</a> · <a href="/give/">Give a copy</a> · <a href="/partners/">Become a partner</a></p>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PLAN=[[1,"Matthew 1:1-25","the Nativity"],[2,"Matthew 2:1-12","the Magi"],[3,"Matthew 2:13-23","the flight"],[4,"Matthew 3:1-17","the Baptism"],[5,"Matthew 4:1-11","the temptation"],[6,"Matthew 4:12-24","the fishermen"],[7,"Matthew 4:25-5:19","the Beatitudes"],[8,"Matthew 5:20-32","inner purity"],[9,"Matthew 5:33-48","loving enemies"],[10,"Matthew 6:1-21","Our Father"],[11,"Matthew 6:22-34","seeking first"],[12,"Matthew 7:1-11","judge not"],[13,"Matthew 7:12-8:4","the two ways"],[14,"Matthew 8:5-22","the centurion"],[15,"Matthew 8:23-9:8","storm and paralytic"],[16,"Matthew 9:9-17","Matthew called"],[17,"Matthew 9:18-35","girl raised"],[18,"Matthew 9:36-10:15","the harvest"],[19,"Matthew 10:16-31","no fear"],[20,"Matthew 10:32-11:1","the cross"],[21,"Matthew 11:2-26","John and the cities"],[22,"Matthew 11:27-12:13","the Sabbath rest"],[23,"Matthew 12:14-37","house divided"],[24,"Matthew 12:38-13:2","sign of Jonah"],[25,"Matthew 13:3-23","the sower"],[26,"Matthew 13:24-43","wheat and tares"],[27,"Matthew 13:44-58","hidden treasure"],[28,"Matthew 14:1-21","John beheaded"],[29,"Matthew 14:22-34","Peter on water"],[30,"Matthew 14:35-15:20","defiled"],[31,"Matthew 15:21-39","the Canaanite"],[32,"Matthew 16:1-28","the confession"],[33,"Matthew 17:1-9","transfigured"],[34,"Matthew 17:10-23","the boy healed"],[35,"Matthew 17:24-18:11","the temple tax"],[36,"Matthew 18:12-22","the lost sheep"],[37,"Matthew 18:23-35","the debtor"],[38,"Matthew 19:1-15","little children"],[39,"Matthew 19:16-30","the rich man"],[40,"Matthew 20:1-16","the laborers"],[41,"Matthew 20:17-34","two blind men"],[42,"Matthew 21:1-17","Palm Sunday"],[43,"Matthew 21:18-32","fig tree and two sons"],[44,"Matthew 21:33-46","the tenants"],[45,"Matthew 22:1-14","wedding feast"],[46,"Matthew 22:15-33","Caesar's coin"],[47,"Matthew 22:34-23:12","the great commandment"],[48,"Matthew 23:13-39","the woes and the lament"],[49,"Matthew 24:1-28","temple's fall"],[50,"Matthew 24:29-25:13","the ten virgins"],[51,"Matthew 25:14-30","the talents"],[52,"Matthew 25:31-46","sheep and goats"],[53,"Matthew 26:1-35","the Last Supper"],[54,"Matthew 26:36-75","Gethsemane and the denial"],[55,"Matthew 27:1-31","Judas's end"],[56,"Matthew 27:32-66","crucifixion"],[57,"Matthew 28:1-20","the empty tomb"],[58,"Mark 1:1-15","Baptism and temptation"],[59,"Mark 1:16-28","the first disciples"],[60,"Mark 1:29-2:12","healings at Capernaum"],[61,"Mark 2:13-3:12","Levi and the Sabbath"],[62,"Mark 3:13-35","the Twelve and true family"],[63,"Mark 4:1-23","the parable of the sower"],[64,"Mark 4:24-41","the storm stilled"],[65,"Mark 5:1-20","the Gerasene demoniac"],[66,"Mark 5:21-43","the woman's faith"],[67,"Mark 6:1-13","sent two by two"],[68,"Mark 6:14-29","John the Baptist slain"],[69,"Mark 6:30-44","the five thousand"],[70,"Mark 6:45-56","walking on water"],[71,"Mark 7:1-23","the defiled heart"],[72,"Mark 7:24-37","the Syrophoenician"],[73,"Mark 8:1-26","the feeding and the blind man"],[74,"Mark 8:27-9:1","Peter confesses"],[75,"Mark 9:2-13","the Transfiguration"],[76,"Mark 9:14-29","a father's plea"],[77,"Mark 9:30-41","who is greatest"],[78,"Mark 9:42-50","salt losing savor"],[79,"Mark 10:1-16","marriage and children"],[80,"Mark 10:17-31","the rich young man"],[81,"Mark 10:32-45","the highest seats"],[82,"Mark 10:46-11:11","Bartimaeus and the entry"],[83,"Mark 11:12-33","the temple cleansed"],[84,"Mark 12:1-27",""],[85,"Mark 12:28-34","greatest law"],[86,"Mark 12:35-44","the widow's mite"],[87,"Mark 13:1-23","temple's fall"],[88,"Mark 13:24-37","His return in glory"],[89,"Mark 14:1-11","the anointing at Bethany"],[90,"Mark 14:12-31","the Last Supper"],[91,"Mark 14:32-52","the kiss of Judas"],[92,"Mark 14:53-72","Peter's denial"],[93,"Mark 15:1-15","Barabbas chosen"],[94,"Mark 15:16-41",""],[95,"Mark 15:42-16:13","the empty tomb"],[96,"Mark 16:14-20","the Ascension"]];
+
+/* dates are built as local calendar days, never through UTC */
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const short=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const long=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+let rows=[],showAll=false;
+function build(){
+  const v=$('start').value;if(!v){$('weeks').innerHTML='';return}
+  const wkd=$('wkd').checked;let d=parse(v);rows=[];
+  for(const p of PLAN){if(wkd)while(d.getDay()===0||d.getDay()===6)d.setDate(d.getDate()+1);rows.push([new Date(d),...p]);d.setDate(d.getDate()+1)}
+  const end=rows[rows.length-1][0];
+  $('range').textContent=`${short(rows[0][0])} to ${short(end)}`;
+  $('rsub').textContent=`${rows[0][0].getFullYear()===end.getFullYear()?'':rows[0][0].getFullYear()+' to '}${end.getFullYear()} · ${wkd?'weekdays only, ':''}96 readings`;
+  const weeks=[];rows.forEach((r,i)=>{const k=Math.floor(i/(wkd?5:7));(weeks[k]=weeks[k]||[]).push(r)});
+  $('weeks').classList.toggle('short',!showAll);$('more').hidden=showAll;$('more').textContent=`Show all ${weeks.length} weeks`;
+  $('weeks').innerHTML=weeks.map((w,i)=>`<div class="wk"><h4>WEEK ${i+1}</h4>${w.map(r=>`<div><span>${esc(short(r[0]))}</span><b>${r[1]}</b><span>${esc(r[2])}${r[3]?` <i>${esc(r[3])}</i>`:''}</span></div>`).join('')}</div>`).join('');
+}
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('presets').children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('start').value=b.dataset.s;$('wkd').checked=false;build()});
+$('start').addEventListener('change',()=>{[...$('presets').children].forEach(x=>x.setAttribute('aria-pressed','false'));build()});
+$('wkd').addEventListener('change',build);
+$('more').addEventListener('click',()=>{showAll=true;build()});
+$('copy').addEventListener('click',async()=>{
+  if(!rows.length){$('cmsg').textContent='Choose a start date first.';return}
+  const txt='Ancient Gospel, Volume I: 96 days through Matthew and Mark\n\n'+rows.map(r=>`${long(r[0])}  Day ${r[1]}  ${r[2]}${r[3]?'  ('+r[3]+')':''}`).join('\n')+'\n\nbit.ly/ancientgospel';
+  try{await navigator.clipboard.writeText(txt);$('cmsg').textContent='Copied. Paste it into your bulletin, newsletter or email.'}catch(err){$('cmsg').textContent='Copying is blocked here. Select the plan below and copy it by hand.'}
+});
+const d0=new Date();$('start').value=iso(new Date(d0.getFullYear(),d0.getMonth(),d0.getDate()+7));build();
+
+const faqs=[
+ ['How do I order ten copies at $22?','Choose 10 on the pre-order page. Group pricing applies to one order of ten or more copies shipped together to one address.'],
+ ['Will copies arrive in time for Lent?','The ship date will be announced soon. Choose a season that begins after your copies arrive, or use the calendar above to start whenever you are ready.'],
+ ['Can people from different traditions read it together?','Yes. Volume I reads the Gospels with voices the churches share, from the Dead Sea Scrolls to Chrysostom, Augustine and Bede, and keeps to that shared inheritance.'],
+ ['Does every member need the long way through each day?','No. The short way is the Gospel and a prayer in three or four minutes. The middle and long ways add a sermon from the Fathers, then the notes and essays.'],
+ ['May we print and copy the insert and plan?','Yes. Print as many as you need for your parish.'],
+ ['Can the editor visit our group?','Groups of 50 or more receive a live video Q&A with the general editor.']];
+$('faqs').innerHTML=faqs.map((f,i)=>`<details class="ink"${i===0?' open':''}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,bk3=$('bk3');
+const turn=()=>{const r=bk3.getBoundingClientRect();const t=Math.max(-.2,Math.min(1.2,(r.top+r.height/2)/innerHeight));bk3.style.setProperty('--ry',(RM?26:40-30*t).toFixed(2)+'deg');bk3.style.setProperty('--gl',(20+70*t).toFixed(1)+'%')};
+let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{turn();tk=false})}},{passive:true});turn();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.ink').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>

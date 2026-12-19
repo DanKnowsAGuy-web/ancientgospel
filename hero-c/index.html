@@ -86,24 +86,28 @@ p{margin:0 0 1em;text-wrap:pretty}
 .hxpick a.on{background:var(--gold);color:#16110a}
 @media (prefers-reduced-motion:reduce){.hx .fade{opacity:1;transform:none;transition:none}}
 
-.hxC{height:185svh;overflow:visible;background:radial-gradient(ellipse 60% 50% at 50% 45%,#16221b 0%,#0a110d 70%,#060a08 100%)}
-.hxC .pin{position:sticky;top:0;height:100svh;overflow:hidden}
-.hxC .col{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 max(6vw,20px);transform:translateY(var(--sh,0px));transition:transform 1.6s cubic-bezier(.6,0,.2,1)}
-.hxC .gk{margin:0;font:400 clamp(30px,4.4vw,64px)/1.2 "GFS Didot",serif;color:var(--gold);transform:scale(var(--gs,1));transition:transform 1.6s cubic-bezier(.6,0,.2,1);text-wrap:balance}
-.hxC .gk{display:grid;width:min(100%,1050px)}
-.hxC .gl,.hxC .el{grid-area:1/1;align-self:center;display:block;text-align:center;text-wrap:balance}
-.hxC .el{font-family:"EB Garamond",serif;font-style:italic}
-.hxC .w{display:inline-block;transition:opacity 1.2s ease calc(var(--i)*.38s),filter 1.2s ease calc(var(--i)*.38s)}
-.hxC .el .w{opacity:0;filter:blur(10px)}
-.hxC.x .gl .w{opacity:0;filter:blur(10px)}.hxC.x .el .w{opacity:1;filter:none}
-.hxC .ref{margin:10px 0 0;font:italic 18px "EB Garamond",serif;color:#c98a6a;opacity:0;transition:opacity 1.2s ease}
-.hxC .cc{margin-top:clamp(28px,4svh,46px);opacity:0;transform:translateY(16px);transition:opacity 1.4s ease .2s,transform 1.4s ease .2s}
-.hxC.p2 .ref,.hxC.p2 .cc{opacity:1;transform:none}
-.hxC .hx-h1{max-width:16ch;margin-left:auto;margin-right:auto}
-.hxC .rise{position:absolute;left:50%;top:0;width:min(46svh,72vw);aspect-ratio:1000/1511;transform:translate(-50%,var(--ry,100svh)) scale(var(--rs,.86));opacity:0;transition:opacity 1.6s ease;box-shadow:0 40px 80px -30px rgba(0,0,0,.85)}
-.hxC.p3 .rise{opacity:1}
-.hxC .rise img{width:100%;height:100%;display:block;object-fit:cover}
-@media (prefers-reduced-motion:reduce){.hxC{height:auto}.hxC .pin{position:relative;height:auto;padding:90px 0 40px}.hxC .col{position:relative}.hxC .gl{display:none}.hxC .el .w{opacity:1;filter:none}.hxC .ref,.hxC .cc{opacity:1;transform:none}.hxC .rise{position:relative;left:auto;transform:none;margin:40px auto 60px;opacity:1}}</style>
+.hxA{min-height:100svh;background:radial-gradient(ellipse 70% 80% at 72% 48%,#1b2820 0%,#0e1612 55%,#080d0a 100%)}
+.hxA .art{position:absolute;top:50%;right:max(1vw,calc((100vw - 1440px)/2));width:min(54vw,940px,calc(94svh/.845));aspect-ratio:1100/930;transform:translateY(calc(-50% + var(--py,0px)))}
+.hxA .art img,.hxA .art canvas{position:absolute;inset:0;width:100%;height:100%}
+.hxA .art img{opacity:0;transition:opacity var(--fi) ease;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.hxA.real .art img{opacity:1}
+.hxA canvas{transition:opacity var(--fc) ease var(--fd)}
+.hxA.real canvas{opacity:0}
+.hxA .glint{position:absolute;inset:0;-webkit-mask:url(/img/hero/deesis.webp) center/100% 100%;mask:url(/img/hero/deesis.webp) center/100% 100%;background:linear-gradient(115deg,transparent 35%,rgba(255,236,180,.28) 48%,transparent 60%) 0 0/250% 100%;mix-blend-mode:screen;opacity:0}
+.hxA.real .glint{animation:glint 9s 1.5s ease-in-out infinite}
+@keyframes glint{0%{background-position:120% 0;opacity:0}12%{opacity:1}45%{background-position:-30% 0;opacity:0}100%{opacity:0}}
+.hxA .copy{position:relative;z-index:2;max-width:1440px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:90px max(5vw,20px)}
+.hxA .copy>*{max-width:min(540px,40vw)}
+.hxA .hx-h1{font-size:clamp(40px,4.6vw,70px)}
+.hxA .copy::before{content:"";position:absolute;inset:0 auto 0 0;width:min(62vw,820px);background:linear-gradient(90deg,rgba(8,13,10,.75),rgba(8,13,10,0));z-index:-1;pointer-events:none}
+.hxA .cap{position:absolute;right:max(3vw,calc((100vw - 1400px)/2));bottom:18px;margin:0;font:italic 14px "EB Garamond",serif;color:#a99d80;z-index:2}
+@media(max-width:820px){
+ .hxA .art{position:relative;top:auto;right:auto;transform:none;width:100%;margin-top:56px}
+ .hxA .copy{min-height:auto;padding:26px 22px 70px;text-align:center;align-items:center}
+ .hxA .copy>*{max-width:none}.hxA .copy::before{display:none}
+ .hxA .cap{right:0;left:0;text-align:center}
+}.hxA{--fi:.85s;--fc:1s;--fd:.15s}
+.hxnote{position:fixed;left:12px;bottom:12px;z-index:90;max-width:min(420px,70vw);background:rgba(10,16,13,.85);border:1px solid rgba(201,163,90,.45);padding:8px 12px;font:italic 15px "EB Garamond",serif;color:#e4d6b0}</style>
 </head>
 <body>
 
@@ -144,19 +148,20 @@ p{margin:0 0 1em;text-wrap:pretty}
 .nums p{text-align:center;margin:22px 0 0;color:#a99d80;font-size:16px}
 @media(max-width:620px){.nums ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
 </style>
-<header class="hx hxC" id="hx">
-  <div class="pin"><div class="col" id="col">
-    <p class="gk" id="gk" aria-label="The beginning of the gospel of Jesus Christ. Mark 1:1"><span class="gl" lang="grc" aria-hidden="true"><span class="w" style="--i:0">ἀρχὴ</span> <span class="w" style="--i:1">τοῦ</span> <span class="w" style="--i:2">εὐαγγελίου</span> <span class="w" style="--i:3">Ἰησοῦ</span> <span class="w" style="--i:4">Χριστοῦ</span></span><span class="el" aria-hidden="true"><span class="w" style="--i:0">The beginning</span> <span class="w" style="--i:1">of the</span> <span class="w" style="--i:2">gospel</span> <span class="w" style="--i:3">of Jesus</span> <span class="w" style="--i:4">Christ.</span></span></p>
-    <p class="ref" id="ref">Mark 1:1</p>
-    <div class="cc" id="cc">
-      <p class="hx-eye">Ancient Gospel &middot; Volume I</p>
-      <h1 class="hx-h1">The Gospels, read in the world that first heard them.</h1>
-      <div><a class="btn hx-btn" href="#order">Pre-order Volume I &middot; $30</a></div>
-    </div>
+<header class="hx hxA" id="hx">
+  <div class="art" id="art" role="img" aria-label="Christ, from the Deesis mosaic in Hagia Sophia, Constantinople">
+    <img id="mimg" src="/img/hero/deesis.webp" alt="">
+    <canvas id="mos" aria-hidden="true"></canvas>
+    <i class="glint" aria-hidden="true"></i>
   </div>
-  <div class="rise" id="rise"><img src="/img/hero/cover-hi.jpg" alt="The cover of Ancient Gospel, Volume I"></div>
+  <div class="copy">
+    <p class="hx-eye fade">Ancient Gospel &middot; Volume I</p>
+    <h1 class="hx-h1 fade d2">The Gospels, read in the world that first heard them.</h1>
+    <div class="fade d3"><a class="btn hx-btn" href="#order">Pre-order Volume I &middot; $30</a></div>
   </div>
+  <p class="cap fade d3">Christ, Deesis mosaic &middot; Hagia Sophia, c. A.D. 1261</p>
 </header>
+<p class="hxnote"><b style="font:500 13px Cinzel,serif;letter-spacing:.1em;color:var(--gold)">Mosaic C</b> &middot; Medium tiles, slow flight, fade starts just before the last tiles land</p>
 <section class="nums" aria-label="The series at a glance">
   <ul>
     <li><b>96</b><span>daily readings</span></li>
@@ -815,26 +820,38 @@ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(f
 addEventListener('resize',frame);frame();
 }
 </script>
-<nav class="hxpick" aria-label="Hero test versions"><span style="padding:0 4px">Hero</span><a href="/hero-a/">A</a><a href="/hero-b/">B</a><a href="/hero-c/" class=on>C</a><a href="/hero-d/">D</a><a href="/">Live</a></nav>
-<script>
+<nav class="hxpick" aria-label="Hero test versions"><span style="padding:0 4px">Mosaic</span><a href="/hero-a/">A</a><a href="/hero-b/">B</a><a href="/hero-c/" class=on>C</a><a href="/hero-d/">D</a><a href="javascript:location.reload()">Replay</a><a href="/">Live</a></nav>
+<script>const CFG={"div": 7, "cmin": 52, "cmax": 150, "spread": 1500, "rand": 350, "dur": 1150, "text": 1500, "real": -420, "fade": 850};
 (function(){
- const hx=document.getElementById('hx'),col=document.getElementById('col'),gk=document.getElementById('gk'),cc=document.getElementById('cc'),ref=document.getElementById('ref'),rise=document.getElementById('rise');
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){hx.classList.add('p2','p3');return}
- const ws=[...gk.querySelectorAll('.gl .w')];
- const setup=()=>{const sh=(cc.offsetHeight+ref.offsetHeight+parseFloat(getComputedStyle(cc).marginTop))/2;col.style.transition='none';gk.style.transition='none';
-  if(!hx.classList.contains('p2')){col.style.setProperty('--sh',sh+'px');gk.style.setProperty('--gs',innerWidth<700?1.1:1.18)}
-  col.offsetHeight;col.style.transition='';gk.style.transition=''};
- setup();
- setTimeout(()=>hx.classList.add('x'),1400);
- setTimeout(()=>{hx.classList.add('p2');col.style.setProperty('--sh','0px');gk.style.setProperty('--gs',.62)},1400+ws.length*380+1300);
- setTimeout(()=>hx.classList.add('p3'),1400+ws.length*380+2700);
- const pin=hx.querySelector('.pin');
- function sc(){const span=hx.offsetHeight-innerHeight,p=Math.max(0,Math.min(1,scrollY/Math.max(1,span)));
-  const vh=innerHeight,ch=rise.offsetHeight,peek=vh-Math.min(90,vh*.11),end=(vh-ch)/2;
-  const e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
-  rise.style.setProperty('--ry',(peek+(end-peek)*e)+'px');rise.style.setProperty('--rs',.86+.14*e);
-  col.style.opacity=String(1-Math.min(1,p*1.8));}
- sc();addEventListener('scroll',()=>requestAnimationFrame(sc),{passive:true});addEventListener('resize',sc);
+ const hx=document.getElementById('hx'),art=document.getElementById('art'),cv=document.getElementById('mos'),img=document.getElementById('mimg');
+ const RMo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const finish=()=>{hx.classList.add('in','real')};
+ if(RMo){finish();return}
+ const src=new Image();src.src='/img/hero/deesis-tiles.png';
+ src.onload=()=>{
+  const r=art.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(2,devicePixelRatio||1);
+  cv.width=W*dpr;cv.height=H*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
+  const cols=Math.max(CFG.cmin,Math.min(CFG.cmax,Math.round(W/CFG.div))),s=W/cols,rows=Math.round(H/s);
+  const oc=document.createElement('canvas');oc.width=cols;oc.height=rows;const ox=oc.getContext('2d');
+  ox.imageSmoothingQuality='high';ox.drawImage(src,0,0,cols,rows);const px=ox.getImageData(0,0,cols,rows).data;
+  const ex=W*.5,ey=H*.33,md=Math.hypot(W,H)*.75,T=[];
+  for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const k=(j*cols+i)*4;if(px[k+3]<110)continue;
+   const cx=(i+.5)*s,cy=(j+.5)*s,a=Math.random()*6.283,rr=(.35+Math.random()*.8)*Math.max(W,H);
+   const jit=.9+Math.random()*.2;
+   T.push({cx,cy,x0:cx+Math.cos(a)*rr,y0:cy+Math.sin(a)*rr*.7+H*.15,r0:(Math.random()-.5)*3,rf:(Math.random()-.5)*.14,
+     c:`rgb(${Math.min(255,px[k]*jit)|0},${Math.min(255,px[k+1]*jit)|0},${Math.min(255,px[k+2]*jit)|0})`,
+     d:Math.hypot(cx-ex,cy-ey)/md*CFG.spread+Math.random()*CFG.rand,a:px[k+3]/255})}
+  const DUR=CFG.dur,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),sz=s*.86;
+  const eo=t=>1-Math.pow(1-t,3);
+  setTimeout(()=>hx.classList.add('in'),CFG.text);let real=false;
+  function f(now){const t=now-t0;x.clearRect(0,0,W,H);
+   for(const q of T){let p=(t-q.d)/DUR;if(p<=0)continue;p=Math.min(1,p);const e=eo(p);
+    const px_=q.x0+(q.cx-q.x0)*e,py=q.y0+(q.cy-q.y0)*e,ro=q.r0+(q.rf-q.r0)*e;
+    x.globalAlpha=Math.min(1,p*2.2)*q.a;x.fillStyle=q.c;x.save();x.translate(px_,py);x.rotate(ro);x.fillRect(-sz/2,-sz/2,sz,sz);x.restore()}
+   if(!real&&t>=END+CFG.real){real=true;hx.classList.add('real')}
+   if(t<END+CFG.real+CFG.fade+300)requestAnimationFrame(f)}
+  requestAnimationFrame(f)};
+ let tk=false;addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{art.style.setProperty('--py',Math.min(scrollY,900)*.12+'px');tk=false})},{passive:true});
 })();</script>
 </body>
 </html>

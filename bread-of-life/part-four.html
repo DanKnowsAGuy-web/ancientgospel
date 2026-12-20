@@ -510,6 +510,35 @@ nav.scroll{position:sticky;top:0;z-index:30}
 .film .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .film p.src{margin:18px 0 0;font:italic 19px "Cormorant Garamond",Georgia,serif;color:#cbbfa8}
 .film p.src a{color:#e0c486}
+</style><style id="schmvizcss">
+.vleg.gf{grid-template-columns:repeat(4,1fr)}.vleg.gf2{grid-template-columns:repeat(3,1fr)}
+@media (max-width:620px){.vleg.gf{grid-template-columns:repeat(2,1fr)}}
+.symfig{margin:clamp(30px,5vw,54px) 0;padding:clamp(26px,4vw,46px) clamp(14px,3vw,36px);background:radial-gradient(ellipse at 50% 35%,#fffaf0 0%,#f6ecda 60%,#ead9bd 100%);border:1px solid rgba(120,92,52,.28);border-radius:14px;box-shadow:0 30px 60px -38px rgba(20,16,24,.7);text-align:center;color:#2b2333}
+.symfig .sy1{position:relative;display:flex;justify-content:center;align-items:center;gap:.35em;height:clamp(70px,11vw,110px);font:600 italic clamp(40px,7vw,76px)/1 'Cormorant Garamond',Georgia,serif}
+.symfig .w,.symfig .et{display:inline-block;will-change:transform,opacity,color}
+.symfig .et{font-size:.6em;color:#8a6a2a}
+.symfig .crack{position:absolute;left:50%;top:0;width:28px;height:100%;transform:translateX(-50%);overflow:visible}
+.symfig .crack path{fill:none;stroke:#5b4a3a;stroke-width:3;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.symfig .sc{margin:12px auto 0;max-width:30em;font:italic 500 clamp(18px,1.8vw,21px)/1.35 'Cormorant Garamond',Georgia,serif;color:#5b5368;opacity:0}
+.symfig .ring{position:relative;width:min(78vw,360px);aspect-ratio:1;margin:clamp(26px,4vw,40px) auto 0;display:grid;place-content:center;gap:10px}
+.symfig .ring svg{position:absolute;inset:0;width:100%;height:100%}
+.symfig .ring circle{fill:rgba(255,236,190,.35);stroke:#c99a3e;stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;transform:rotate(-90deg);transform-origin:50% 50%}
+.symfig .gw{position:relative;display:grid;gap:6px;font:400 clamp(24px,3.4vw,34px)/1.15 "GFS Didot",Georgia,serif;color:#8a5a14}
+.symfig .gw span{opacity:0}
+.symfig .ge{position:relative;font:italic 500 clamp(17px,1.7vw,20px)/1.3 'Cormorant Garamond',Georgia,serif;color:#5b5368;opacity:0}
+.theo{margin:clamp(30px,5vw,50px) auto;max-width:min(100%,520px)}
+.theo .tw{position:relative;overflow:hidden;border-radius:6px;box-shadow:0 30px 60px -30px rgba(20,16,24,.6)}
+.theo img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover}
+.theo .rip{position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen;
+ background:linear-gradient(100deg,transparent 30%,rgba(190,235,255,.55) 46%,rgba(255,255,255,.75) 50%,rgba(190,235,255,.55) 54%,transparent 70%) 130% 0/300% 100% no-repeat;
+ -webkit-mask-image:radial-gradient(ellipse 24% 32% at 47% 62%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 24% 32% at 47% 62%,#000 40%,transparent 100%)}
+.theo .r2{background:repeating-linear-gradient(170deg,transparent 0 14px,rgba(210,240,255,.22) 16px,transparent 20px);background-size:100% 200%}
+.theo.lit .rip{animation:tsweep 3.6s ease-out forwards}
+.theo.lit .r2{animation:tshim 7s 1s ease-in-out infinite}
+@keyframes tsweep{0%{opacity:0;background-position:130% 0}25%{opacity:1}100%{opacity:0;background-position:-30% 0}}
+@keyframes tshim{0%,100%{opacity:0;background-position:0 0}50%{opacity:.9;background-position:0 40px}}
+.theo figcaption{text-align:center;font-style:italic;font-size:16px;color:var(--soft);margin-top:12px}
+@media (prefers-reduced-motion:reduce){.theo .rip{animation:none!important}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -716,7 +745,9 @@ nav.scroll{position:sticky;top:0;z-index:30}
 </section>
 <section id="blessing">
   <div class="part col"><h2>A blessing shows what things were made for</h2></div>
-  <div class="col"><p>Schmemann makes the same point about water. When the Church blesses water, he says, the blessing can be understood in two ways. In the first, ordinary water becomes "holy water," set apart from "mere" water and opposed to it, as the sacred is opposed to the profane. That reading tells us nothing about water itself. In the second, the blessing reveals what water truly is and what it was made for. Restored to its proper purpose, it becomes again a way of knowing God and having communion with him. Schmemann insisted that the Church's own prayers of blessing at Baptism and Theophany mean the second.<sup class="fn"><a href="#n6" id="r6" data-n="6">6</a></sup> The iron in the forge shows the same thing. The fire fills the iron with its own heat and light, and the iron stays iron. In the Eucharist the gifts are changed into Christ's body and blood, and through them his life fills the people who receive.</p></div>
+  <div class="col"><p>Schmemann makes the same point about water. When the Church blesses water, he says, the blessing can be understood in two ways. In the first, ordinary water becomes "holy water," set apart from "mere" water and opposed to it, as the sacred is opposed to the profane. That reading tells us nothing about water itself. In the second, the blessing reveals what water truly is and what it was made for. Restored to its proper purpose, it becomes again a way of knowing God and having communion with him. Schmemann insisted that the Church's own prayers of blessing at Baptism and Theophany mean the second.<sup class="fn"><a href="#n6" id="r6" data-n="6">6</a></sup> The iron in the forge shows the same thing. The fire fills the iron with its own heat and light, and the iron stays iron. In the Eucharist the gifts are changed into Christ's body and blood, and through them his life fills the people who receive.</p>
+<figure class="theo"><div class="tw"><img src="img/bol-theophany.jpg" alt="Icon of the Baptism of Christ in the Jordan, with John the Baptist and angels" loading="lazy"><i class="rip" aria-hidden="true"></i><i class="rip r2" aria-hidden="true"></i></div>
+<figcaption>The Baptism of Christ (Theophany), icon, Annunciation Cathedral, Moscow, fifteenth century. At this feast the Church performs the Great Blessing of Waters.</figcaption></figure></div>
 </section>
 
 
@@ -816,7 +847,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
   <p>Sources. Fr. Stephen De Young, The Whole Counsel of God podcast ("John, Chapter 6, Conclusion," 2018), his blog essays "The Bread of Heaven and the Blood of the Covenant" (2019) and "Angels, Demons, and the Eucharist" (2018), and The Lord of Spirits episode "Thanksgiving" (2022). Brant Pitre, <em>Jesus and the Jewish Roots of the Eucharist</em> (Image, 2011). Erick Ybarra, <em>Melchizedek and the Last Supper</em> (Classical Christian Thought, 2022). Fr. Jeremy Davis, <em>Welcoming Gifts: Sacrifice in the Bible and Christian Life</em> (Ancient Faith, 2022), and the <em>Welcoming Gifts</em> podcast with Greg Waters (Ancient Faith, 2026). Fr. Andrew Stephen Damick, "Can Anything Be Worship?" (video, 2024).</p>
   <p>The first seven questions follow Nathan Jacobs, "The Eucharist," parts 1 and 2, The Nathan Jacobs Podcast. Schmemann references follow Alexander Schmemann, <em>The Eucharist, Sacrament of the Kingdom</em>, translated by Paul Kachur (St Vladimir's Seminary Press, 1988).</p>
   <p>Texts. Scripture is quoted from the King James Version. Athenagoras, Clement of Alexandria, Justin Martyr and Cyprian follow the Ante-Nicene Fathers, Augustine the Pusey translation, and 2 Baruch the translation of R. H. Charles. Rabbinic sources are cited as Pitre gives them. Ignatius follows the Roberts and Donaldson translation, Gregory the Theologian the Nicene and Post-Nicene Fathers, and Athanasius <em>On the Incarnation</em>.</p>
-  <p>Images. <em>The Gathering of Manna</em>, tapestry after Alessandro Allori, and the Passover, manna, gold-glass and Antioch Chalice images are from the Metropolitan Museum of Art. The offering bearers relief and the other banners are public-domain works from the Art Institute of Chicago, tinted for this page. The Ravenna mosaic of Abel and Melchizedek is photographed by DRTAMBROSE, CC BY-SA 4.0, via Wikimedia Commons. <em>The Communion of the Apostles</em>, fresco, Monastery of Saint George, Pološko, fourteenth century, public domain. <em>Christ Pantocrator</em>, encaustic icon, Saint Catherine's Monastery, Sinai, sixth century, public domain. Prosphora photograph by АннаМариа, Wikimedia Commons, CC BY-SA 4.0.</p>
+  <p>Images. <em>The Gathering of Manna</em>, tapestry after Alessandro Allori, and the Passover, manna, gold-glass and Antioch Chalice images are from the Metropolitan Museum of Art. The offering bearers relief and the other banners are public-domain works from the Art Institute of Chicago, tinted for this page. The Ravenna mosaic of Abel and Melchizedek is photographed by DRTAMBROSE, CC BY-SA 4.0, via Wikimedia Commons. <em>The Communion of the Apostles</em>, fresco, Monastery of Saint George, Pološko, fourteenth century, public domain. <em>Christ Pantocrator</em>, encaustic icon, Saint Catherine's Monastery, Sinai, sixth century, public domain. Prosphora photograph by АннаМариа, Wikimedia Commons, CC BY-SA 4.0. <em>The Baptism of Christ</em>, icon, Annunciation Cathedral, Moscow, fifteenth century, public domain.</p>
   <p>Icons, in the public domain via Wikimedia Commons. <em>The Triumph of Orthodoxy</em>, Constantinople, about 1400 (British Museum). <em>The Belief of Thomas</em> and <em>The Descent into Hades</em>, Kirillo-Belozersky Monastery, 1497 (State Russian Museum). St. Gregory Palamas, Northern Greece, early 15th century (Pushkin Museum). <em>The Ladder of Divine Ascent</em>, Monastery of St. Catherine, Sinai, 12th century.</p>
   <p>Councils. Icon of the First Council of Nicaea. Homilies of Gregory the Theologian, BnF MS grec 510, 879 to 882. Frescoes of Ephesus and Chalcedon by Dionisius, Ferapontov Monastery, about 1502. Vasily Surikov, <em>The Fourth Ecumenical Council</em>, 1876. Chronicle of Constantine Manasses, 14th century.</p>
   <p>Portraits. Hans Asper, Ulrich Zwingli, about 1531. Anonymous, John Calvin, about 1550 (Museum Catharijneconvent). Lucas Cranach the Elder, Martin Luther, 1528 (Veste Coburg). Carlo Crivelli, St. Thomas Aquinas, 1476. Justus van Gent, Duns Scotus, about 1476. August Noack, <em>The Marburg Colloquy</em>, 1867 (Hessisches Landesmuseum Darmstadt). Innocent III, engraving (Library of Congress). Dositheos II of Jerusalem, engraving, public domain.</p>
@@ -1102,5 +1133,38 @@ let tk=false;const frame=()=>{const vh=innerHeight;
   else if(t>vh&&(r.el.classList.contains(r.cls)||r.t)){clearTimeout(r.t);r.t=0;r.el.classList.remove(r.cls);r.off&&r.off()}});
  SC.forEach(s=>{const r=s.el.getBoundingClientRect();const p=RM?1:cl((vh*.5-r.top)/(r.height-vh*.5));s.f(p)});tk=false};
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);frame();
-})();</script></body>
+})();</script><script id="schmvizjs">(()=>{const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=v=>Math.max(0,Math.min(1,v)),ez=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2,seg=(t,a,b)=>cl((t-a)/(b-a));
+const mix=(a,b,k)=>'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join(',')+')',GOLD=[201,154,62],GREY=[158,150,142];
+const G=[...document.querySelectorAll('.viz[data-viz^="gift"]')];
+const up=(f,t)=>{const two=f.dataset.viz==='gift2',L=f.querySelector('.g-l'),Rr=f.querySelector('.g-r'),lg=f.querySelectorAll('.vleg>div'),vq=f.querySelector('.vq');
+ let k,dl,dr;
+ if(!two){dl=ez(seg(t,.04,.26));dr=ez(seg(t,.2,.4));k=ez(seg(t,.66,.86));
+  f.querySelectorAll('.g-gift').forEach((g,i)=>{g.style.opacity=seg(t,.06+i*.05,.14+i*.05);g.style.filter=`grayscale(${k})`});
+  const fr=f.querySelector('.g-fr'),q=ez(seg(t,.58,.7));fr.style.opacity=seg(t,.46,.56);fr.setAttribute('transform',`translate(${-160*q} ${-4*q})`);
+  [.1,.24,.4,.62].forEach((a,i)=>lg[i].style.opacity=.28+.72*seg(t,a,a+.08));
+ }else{dl=1;dr=1;k=1-ez(seg(t,.32,.72));f.querySelector('.g-off').style.opacity=seg(t,.06,.2);
+  [.1,.38,.72].forEach((a,i)=>lg[i].style.opacity=.28+.72*seg(t,a,a+.08));}
+ L.style.strokeDashoffset=1-dl;Rr.style.strokeDashoffset=Math.min(1,1-dr+.35*k);
+ const c=mix(GOLD,GREY,k);L.style.stroke=c;Rr.style.stroke=c;L.style.opacity=Rr.style.opacity=1-.35*k;
+ f.querySelector('.g-god').style.opacity=1-.55*k;f.querySelector('.g-adam').style.filter=`saturate(${1-.7*k})`;
+ const show=two?seg(t,.5,.6)*(t<.98?1:1):(seg(t,.14,.2)*(1-seg(t,.62,.68)));
+ f.querySelectorAll('.g-dot').forEach((d,i)=>{const p=d.classList.contains('gl')?L:Rr;const n=d.classList.contains('gl')?i:i-2;const len=p.getTotalLength();
+  const fr=((n/(d.classList.contains('gl')?2:3))+t*3)%1;const pt=p.getPointAtLength(fr*len*(d.classList.contains('gr')?(1-.35*k):1));d.setAttribute('cx',pt.x);d.setAttribute('cy',pt.y);
+  d.style.opacity=(d.classList.contains('gr')?seg(t,two?.5:.3,two?.6:.36):1)*show});
+ vq.style.opacity=seg(t,two?.84:.82,two?.94:.92)};
+const S=[...document.querySelectorAll('.symfig')];
+const sym=(f,p)=>{const s=ez(seg(p,.12,.42)),dx=Math.min(f.clientWidth*.13,140)*s;
+ f.querySelector('.wa').style.transform=`translateX(${-dx}px)`;f.querySelector('.wb').style.transform=`translateX(${dx}px)`;
+ f.querySelector('.et').style.opacity=1-s;f.querySelectorAll('.w').forEach(w=>w.style.color=mix([43,35,51],[122,110,104],s));
+ f.querySelector('.crack path').style.strokeDashoffset=1-seg(p,.22,.42);f.querySelector('.sc1').style.opacity=seg(p,.34,.46);
+ f.querySelector('.ring circle').style.strokeDashoffset=1-ez(seg(p,.5,.72));
+ f.querySelectorAll('.gw span').forEach((e,i)=>e.style.opacity=seg(p,.6+i*.06,.68+i*.06));
+ f.querySelector('.ge').style.opacity=seg(p,.78,.86);f.querySelector('.sc2').style.opacity=seg(p,.84,.92)};
+const T=[...document.querySelectorAll('.theo')];
+let rq=0;const run=()=>{rq=0;const vh=innerHeight;
+ G.forEach(f=>{const w=f.parentElement.getBoundingClientRect();if(w.bottom<-50||w.top>vh+50)return;up(f,R?1:cl(((f._top||0)-w.top)/(f._d||vh)))});
+ S.forEach(f=>{const r=f.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;sym(f,R?1:cl((vh*.82-r.top)/(r.height*.75+vh*.05)))});
+ T.forEach(f=>{const t=f.getBoundingClientRect().top;if(t<vh*.6)f.classList.add('lit');else if(t>vh)f.classList.remove('lit')})};
+addEventListener('scroll',()=>{if(!rq)rq=requestAnimationFrame(run)},{passive:true});addEventListener('resize',run);addEventListener('load',run);run();})();</script></body>
 </html>

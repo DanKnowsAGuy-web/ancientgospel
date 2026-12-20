@@ -500,7 +500,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
 }
 /* closing film */
 .film{padding:clamp(60px,9vw,110px) max(5vw,18px);background:#120f18;color:#f3ecdf;text-align:center}
-.film .eye{margin:0 0 10px;font:500 14px/1 "Alegreya SC",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#d6b062}
+.film .eye{text-align:center!important;max-width:none;width:auto;margin:0 auto 10px;font:500 14px/1 "Alegreya SC",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#d6b062}
 .film h2{margin:0 0 26px;font:500 clamp(34px,5vw,56px)/1.05 "Alegreya SC",Georgia,serif;color:#f1e2bd}
 .film .vbox{position:relative;width:min(100%,960px);margin:0 auto;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000 center/cover no-repeat;box-shadow:0 0 0 1px rgba(214,176,98,.35),0 40px 80px -30px #000}
 .film .vbox button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
@@ -794,8 +794,8 @@ nav.scroll{position:sticky;top:0;z-index:30}
 <section class="film" id="film" aria-label="Closing film">
  <p class="eye">To close</p>
  <h2>Give Us This Bread</h2>
- <div class="vbox" style="background-image:url(https://i.ytimg.com/vi/jzwMM1h7h28/hqdefault.jpg)"><button type="button" aria-label="Play the film Give Us This Bread"><span></span></button></div>
- <p class="src">A short film from Right Glory, about seven minutes. <a href="https://www.youtube.com/watch?v=jzwMM1h7h28" target="_blank" rel="noopener">Watch on YouTube</a></p>
+ <div class="vbox" style="background-image:url(https://i.ytimg.com/vi/jzwMM1h7h28/hqdefault.jpg)"><button type="button" aria-label="Play the video Give Us This Bread"><span></span></button></div>
+ <p class="src">A video from the Orthodox channel Right Glory, about seven minutes long. <a href="https://www.youtube.com/watch?v=jzwMM1h7h28" target="_blank" rel="noopener">Watch on YouTube</a></p>
 </section>
 <script>(()=>{const b=document.querySelector('#film .vbox button');if(!b)return;b.onclick=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/jzwMM1h7h28?autoplay=1&rel=0';f.title='Give Us This Bread';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}})()</script>
 <section id="words">

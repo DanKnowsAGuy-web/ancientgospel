@@ -21,14 +21,12 @@ d.innerHTML='<form autocomplete="off"><p class="t">Ancient Gospel</p><p class="s
 document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),er=d.querySelector('.e');i.focus();
 f.addEventListener('submit',function(ev){ev.preventDefault();sha(i.value.toLowerCase().replace(/\s+/g,'')).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(e){}location.reload()}else{er.textContent='That password is not right.';i.select()}})})}
 if(document.body)build();else document.addEventListener('DOMContentLoaded',build)})();</script>
-<!--/ag-gate-->
-
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Flesh That Gives Life</title>
 <meta name="claude:search" content="A scrolling, illustrated essay with seven guiding questions and a closing comparison grid, on why every argument about the Eucharist has been an argument about Christ. Medieval icons, council frescoes, Reformation portraits, drawn diagrams and icons with drawn light carry the reader from the early Church through the councils and the Reformation to the Eastern teaching on God's energies, a forge where iron glows, and wheat in three soils. Ivory, navy, plum and gold, set like a printed book. A scrollytelling explainer on Christology and Eucharistic theology.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=GFS+Didot&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f7f1e7,#1c1f30);--paper:light-dark(#fffbf4,#23273f);--sand:light-dark(#ede2d0,#272c47);--ink:light-dark(#262a40,#efe8dc);--soft:light-dark(#585c75,#b9b5c6);--navy:light-dark(#3f4769,#bcc3e6);--plum:light-dark(#673f63,#d3a6cd);--line:light-dark(rgba(63,71,105,.2),rgba(255,255,255,.14));--night:#1c1f30;--gold:#c99a3e;--gold2:#e7c27a;--ease:cubic-bezier(.65,.05,.2,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -418,7 +416,91 @@ html.hc .beat:not(.on){opacity:.8!important}
 html.hc .vr,html.hc .tm{border-bottom-width:2px}
 html.hc p,html.hc li{font-weight:500}
 @media print{.rc{display:none}}
-</style><style id="tintcss">:root{--bg:light-dark(#f3e8d4,#231e18);--sand:light-dark(#e8d8bc,#2c251d)}html,body{background:var(--bg)}</style></head>
+</style><style id="tintcss">:root{--bg:light-dark(#f3e8d4,#231e18);--sand:light-dark(#e8d8bc,#2c251d)}html,body{background:var(--bg)}</style><style id="dropgild">p.drop::first-letter{background-image:linear-gradient(100deg,transparent 40%,rgba(255,252,228,.9) 50%,transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23fff6d8' stroke-opacity='.35' stroke-width='1.2'%3E%3Cpath d='M0 30c10-14 20-14 30 0s20 14 30 0M30 0c-14 10-14 20 0 30s14 20 0 30'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#f7e3a4 0%,#c9973a 42%,#f3d58b 58%,#9c6f28 100%);background-size:320% 100%,60px 60px,100% 100%;background-position:110% 0,0 0,0 0;background-repeat:no-repeat,repeat,no-repeat}p.drop.gl::first-letter{animation:dgild 2.6s .3s ease-in-out both}@keyframes dgild{from{background-position:110% 0,0 0,0 0}to{background-position:-10% 0,0 0,0 0}}</style><style id="momcss">
+body{overflow-x:clip}
+/* mosaic heroes */
+.hero .mos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity 1.1s ease}
+.hero.m0 .mos{opacity:1}.hero.m2 .mos{opacity:0}
+.hero .art{transition:opacity 1.1s ease}
+.hero.m0:not(.m2) .art{opacity:0}
+.hero .in{transition:opacity 1.5s ease,transform 1.5s cubic-bezier(.2,.7,.2,1)}
+.hero.m0:not(.m1) .in{opacity:0;transform:translateY(18px)}
+.hero .seam{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:linear-gradient(180deg,rgba(214,176,98,0),rgba(214,176,98,.55) 30%,rgba(214,176,98,.55) 70%,rgba(214,176,98,0));opacity:0;transition:opacity 1.6s ease;pointer-events:none}
+.hero.m0 .seam{opacity:.75}.hero.m2 .seam{opacity:.22}
+/* original language becoming English */
+.xband{list-style:none;position:relative;width:100vw;margin:clamp(30px,5vw,60px) 0 clamp(30px,5vw,60px) calc(50% - 50vw);background:radial-gradient(ellipse 60% 70% at 50% 50%,#2a2236 0%,#120f18 78%);color:#f3ecdf;text-align:center;padding:clamp(80px,14vh,150px) max(6vw,20px);border-block:1px solid rgba(214,176,98,.28)}
+section.xband{margin:0}
+.xband .xg{margin:0 auto;display:grid;width:min(100%,1050px);font:400 clamp(30px,4.4vw,62px)/1.22 "GFS Didot",Georgia,serif;color:#d9b46a}
+.xband .ol,.xband .en{grid-area:1/1;align-self:center;display:block;text-wrap:balance}
+.xband .ol[lang=he]{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:500}
+.xband .en{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#f1e2bd}
+.xband .w{display:inline-block;transition:opacity 1.2s ease calc(var(--i)*.38s),filter 1.2s ease calc(var(--i)*.38s)}
+.xband .en .w{opacity:0;filter:blur(10px)}
+.xband.x .ol .w{opacity:0;filter:blur(10px)}
+.xband.x .en .w{opacity:1;filter:none}
+.xband .xref{margin:22px 0 0;font:italic 20px 'Cormorant Garamond',Georgia,serif;color:#d79a7a;opacity:0;transition:opacity 1.2s ease 1.9s}
+.xband.x .xref{opacity:1}
+.close blockquote .xg{display:grid}
+.close blockquote .ol,.close blockquote .en{grid-area:1/1;align-self:end;display:block;text-wrap:balance}
+.close blockquote .ol{font-family:"GFS Didot",Georgia,serif;font-variant:normal;text-transform:none}
+.close blockquote .w{display:inline-block;transition:opacity 1.3s ease calc(var(--i)*.42s),filter 1.3s ease calc(var(--i)*.42s)}
+.close blockquote .en .w{opacity:0;filter:blur(10px)}
+.close.x blockquote .ol .w{opacity:0;filter:blur(10px)}
+.close.x blockquote .en .w{opacity:1;filter:none}
+.close cite{transition:opacity 1.2s ease 2s}.close:not(.x) cite{opacity:0}
+/* Marburg */
+.marb{position:relative;height:300vh;background:#100e12}
+.marb .st{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse 70% 70% at 50% 50%,#2a2433 0%,#100e12 80%);color:#f3ecdf}
+.marb .pt{position:absolute;bottom:0;width:min(30vw,420px);will-change:transform,opacity}
+.marb .pt img{display:block;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 52% 62% at 50% 40%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 52% 62% at 50% 40%,#000 45%,transparent 100%);transition:filter .8s ease}
+.marb .pl{left:max(1vw,calc(50vw - 700px))}.marb .pz{right:max(1vw,calc(50vw - 700px))}
+.marb .pt .nm{position:absolute;left:0;right:0;bottom:clamp(16px,4vh,40px);text-align:center;font:600 clamp(18px,1.7vw,24px)/1.3 'Cormorant Garamond',Georgia,serif;color:#f3ecdf;text-shadow:0 2px 10px #000}
+.marb .pt .nm i{display:block;font-weight:500;color:#e0c486}
+.marb .slate{position:relative;z-index:2;width:min(46vw,640px);padding:clamp(28px,4vw,48px) clamp(20px,3vw,40px);border-radius:6px;background:radial-gradient(ellipse at 40% 35%,#35473d 0%,#1f2b25 70%);box-shadow:0 0 0 10px #5a3d27,0 0 0 12px #2c1d12,0 40px 80px -30px #000;text-align:center}
+.marb .chalk{margin:0;font:700 clamp(32px,4.6vw,66px)/1.1 'Cormorant Garamond',Georgia,serif;font-style:italic;color:#f2efe6;filter:url(#chalkf);text-shadow:0 0 1px rgba(255,255,255,.4)}
+.marb .chalk .cw{display:inline-block;clip-path:inset(0 100% 0 0)}
+.marb .slot{display:inline-grid;vertical-align:bottom;justify-items:center;white-space:nowrap}
+.marb .slot>span{display:inline-block;white-space:nowrap;grid-area:1/1;transition:opacity .9s ease,filter .9s ease}
+.marb .gloss{margin:20px 0 0;font:500 clamp(20px,2vw,27px)/1.35 'Cormorant Garamond',Georgia,serif;color:#e6dccb}
+.marb .gloss .slot>span{font-style:italic;color:#e0c486}
+.marb .mcap{position:absolute;left:0;right:0;width:100%;top:clamp(70px,11vh,110px);text-align:center;font:500 clamp(13px,1.1vw,15px)/1 'Alegreya SC',Georgia,serif;letter-spacing:.24em;color:#d6b062;margin:0}
+/* Communion of the Apostles */
+.comm{position:relative;height:240vh;background:#120f18}
+.comm .st{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vh,34px);background:radial-gradient(ellipse 60% 65% at 50% 52%,#3a2c26 0%,#1a1520 55%,#0d0b11 100%);color:#f3ecdf;padding:0 12px}
+.comm .pair{position:relative;display:flex;justify-content:center;width:100%}
+.comm .half{position:relative;width:min(44vw,560px);will-change:transform,opacity}
+.comm .half img{display:block;width:100%;aspect-ratio:1.05/1;object-fit:cover;box-shadow:0 30px 60px -24px rgba(0,0,0,.8)}
+.comm .hb img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+.comm .hw img{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 18%);mask-image:linear-gradient(270deg,transparent 0,#000 18%)}
+.comm .glow{position:absolute;width:44%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.5) 0%,rgba(255,190,110,.18) 38%,transparent 68%);mix-blend-mode:screen;opacity:0;animation:cflick 5.5s ease-in-out infinite alternate;pointer-events:none}
+@keyframes cflick{0%{transform:translate(-50%,-50%) scale(.95)}60%{transform:translate(-50%,-50%) scale(1.04)}100%{transform:translate(-50%,-50%) scale(1)}}
+.comm .eye{margin:0;font:500 clamp(13px,1.1vw,15px)/1 'Alegreya SC',Georgia,serif;letter-spacing:.24em;color:#d6b062;text-transform:uppercase}
+.comm .line{margin:0;max-width:30em;text-align:center;font:500 clamp(22px,2.3vw,30px)/1.3 'Cormorant Garamond',Georgia,serif;color:#f1e6cf;text-wrap:balance}
+.comm .fc{margin:0;font:italic 15px 'Cormorant Garamond',Georgia,serif;color:#b9ac94;text-align:center}
+/* bread becomes Christ */
+.b2c{position:relative;height:170vh;margin:10px 0 0}
+.b2c .st{position:sticky;top:calc(50vh - min(42vw,230px) - 30px);display:flex;flex-direction:column;align-items:center}
+.b2c .disc{position:relative;width:min(84vw,460px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px rgba(214,176,98,.5),0 30px 70px -30px rgba(40,20,10,.7)}
+.b2c .disc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:opacity,transform,filter}.b2c .disc .loaf{transform:scale(1.26);transform-origin:50% 64%}
+.b2c .bloom{position:absolute;inset:0;background:radial-gradient(circle at 50% 46%,rgba(255,236,190,.95) 0%,rgba(255,214,140,.45) 35%,rgba(255,200,120,0) 70%);mix-blend-mode:screen;opacity:0;pointer-events:none}
+.b2c figcaption{margin-top:16px;text-align:center;font-style:italic;font-size:16px;color:var(--soft);max-width:30em}
+/* small touches */
+.mvo::before,.mvo::after{transform:scaleX(0);transition:transform 1.4s cubic-bezier(.5,.1,.2,1) .2s}
+.mvo.op::before,.mvo.op::after{transform:scaleX(1)}
+.fbi{position:relative}
+.fbi::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 32%,rgba(255,214,150,.42) 48%,transparent 64%) 120% 0/300% 100% no-repeat;opacity:0;mix-blend-mode:screen;pointer-events:none}
+.fbi.lit::after{animation:csweep 2.8s ease-out forwards}
+@keyframes csweep{0%{opacity:0;background-position:120% 0}20%{opacity:1}100%{opacity:0;background-position:-30% 0}}
+.fa{background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size .9s ease}
+.fa.on{background-size:100% 2px}
+@media (max-width:760px){
+ .marb .pt{width:44vw;top:auto;bottom:0}
+ .marb .slate{width:88vw;margin-top:-24vh}
+ .marb .pt .nm{font-size:16px;bottom:78px}
+ .comm .half{width:47vw}
+}
+@media (prefers-reduced-motion:reduce){.xband .w,.close blockquote .w{transition:none}}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -448,14 +530,14 @@ html.hc p,html.hc li{font-weight:500}
  </defs>
 </svg>
 <style>#partone a,#parttwo a,#partthree a,#partfour a{color:var(--plum);text-underline-offset:3px}</style>
-<header class="hero"><nav class="topbar"><a href="index.html">All parts</a><a href="part-one.html">Part One</a><a href="part-two.html" aria-current="page">Part Two</a><a href="part-three.html">Part Three</a><a href="part-four.html">Part Four</a></nav>
-  <div class="art" role="img" aria-label="Icon of the Mystical Supper, 1497, Christ and the apostles around the table" style="background-image:url(img/supper.jpg);background-position:52% 52%"></div>
+<header class="hero" data-mos="gather"><nav class="topbar"><a href="index.html">All parts</a><a href="part-one.html">Part One</a><a href="part-two.html" aria-current="page">Part Two</a><a href="part-three.html">Part Three</a><a href="part-four.html">Part Four</a></nav>
+  <div class="art" role="img" aria-label="Icon of the Mystical Supper, 1497, Christ and the apostles around the table" style="background-image:url(img/supper.jpg);background-position:52% 52%"></div><canvas class="mos" aria-hidden="true"></canvas>
   <div class="in wide">
     <h1>The flesh<br>that gives life</h1>
     <p>Part Two. The Last Supper, the first Christians and the councils.</p>
     <div class="credit"><em>The Mystical Supper</em>, Kirillo-Belozersky Monastery, 1497</div>
   </div>
-</header>
+</header><script>matchMedia("(prefers-reduced-motion: reduce)").matches||document.querySelector("header.hero").classList.add("m0")</script>
 <p class="hint">Tap or click any <b>verse</b>, <b style="border-bottom-style:dashed;border-color:var(--gold)">term</b> or note number<s>¹</s> to read it right where you are. <a href="part-four.html#words" style="color:var(--plum)">See all the terms</a>.</p>
 <section class="hard" id="partone" style="padding-bottom:0">
   <div class="col">
@@ -513,6 +595,7 @@ html.hc p,html.hc li{font-weight:500}
 <div class="vq">"This is my body." "This is my blood."</div>
 <figcaption>The patterns of Part One gather at the Last Supper (Matthew 26:26-28).</figcaption>
 </figure></li>
+<li class="xband" data-xb aria-label="Take, eat; this is my body. Matthew 26:26"><div class="xb"><p class="xg" aria-hidden="true"><span class="ol" lang="grc" dir="ltr"><span class="w" style="--i:0">Λάβετε</span> <span class="w" style="--i:1">φάγετε·</span> <span class="w" style="--i:2">τοῦτό ἐστιν</span> <span class="w" style="--i:3">τὸ σῶμά μου.</span></span><span class="en"><span class="w" style="--i:0">Take,</span> <span class="w" style="--i:1">eat;</span> <span class="w" style="--i:2">this is</span> <span class="w" style="--i:3">my body.</span></span></p><p class="xref" aria-hidden="true">Matthew 26:26</p></div></li>
 <li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-chalice.jpg" alt="Christ and the apostles at the table of the Last Supper" loading="lazy" style="object-position:50% 55%"></div><figcaption>Master I.A.M. of Zwolle, <em>The Last Supper</em>, about 1485. Luke 22, Matthew 26, 1 Corinthians 10.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M18 10h28c0 16-6 24-14 24S18 26 18 10z"/><path pathLength="1" d="M32 34v14M22 54c0-4 4-6 10-6s10 2 10 6z"/><path pathLength="1" d="M24 22h16"/></g></svg><div><h3>The new covenant and communion</h3><p>Jesus chose the Passover for this meal. "With desire I have desired to eat this passover with you before I suffer" (<a href="#" role="button" class="vr" data-r="Luke 22:15">Luke 22:15</a>). Like Melchizedek, he took bread and wine, and he gave the bread as his body. Then he took the cup and said, "this is my blood of the new testament" (<a href="#" role="button" class="vr" data-r="Matthew 26:28">Matthew 26:28</a>), the words of Moses at Sinai, now spoken of himself. Like every <a href="#" role="button" class="tm" data-t="peace">peace offering</a>, the meal joined a <a href="#" role="button" class="tm" data-t="sacrifice">sacrifice</a> given to God with a meal shared in his presence. Saint Paul explains what the meal does. "The cup of blessing which we bless, is it not the communion of the blood of Christ?" (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:16">1 Corinthians 10:16</a>). The Greek word for communion is <em>koinonia</em>, a real sharing. In the ancient world, a sacrifice bound a family or a city to the power it worshipped. For that reason Paul warns that no one can drink "the cup of the Lord, and the cup of devils" (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:21">10:21</a>). The Eucharist binds the Church to Christ and makes many people one body (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:17">10:17</a>).</p><p class="tq"><b>Does the sign share the reality?</b>Paul calls the cup a communion in Christ's blood, a true sharing.</p></div></li>
     </ol>
   </div>
@@ -872,5 +955,58 @@ document.body.appendChild(w);const tg=w.firstChild,lv=w.querySelector('.lvl'),hb
 tg.onclick=()=>{const o=w.classList.toggle('open');tg.setAttribute('aria-expanded',o)};
 dn.onclick=()=>{if(i>0){i--;set()}};up.onclick=()=>{if(i<S.length-1){i++;set()}};hb.onclick=()=>{hc=!hc;set()};
 document.addEventListener('click',e=>{if(!w.contains(e.target)){w.classList.remove('open');tg.setAttribute('aria-expanded','false')}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){w.classList.remove('open')}});set();})();</script></body>
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){w.classList.remove('open')}});set();})();</script><script id="momjs">(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const sm=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)};
+/* mosaic hero */
+(function(){const h=document.querySelector('header.hero[data-mos]');if(!h)return;const mode=h.dataset.mos,art=h.querySelector('.art'),cv=h.querySelector('canvas.mos');
+const done=()=>{h.classList.add('m1','m2')};if(RM||!cv){done();return}
+const m=/url\(["']?(.*?)["']?\)/.exec(art.style.backgroundImage||'');if(!m){done();return}
+const pos=(art.style.backgroundPosition||'50% 50%').split(' ').map(parseFloat);const im=new Image();let go=false;setTimeout(()=>{if(!go)done()},3500);
+im.onload=()=>{go=true;const r=h.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
+ const cols=cl(Math.round(W/(W<700?9:13)),36,130),s=W/cols,rows=Math.ceil(H/s);const sc=Math.max(W/im.width,H/im.height),dw=im.width*sc,dh=im.height*sc,ox=(W-dw)*pos[0]/100,oy=(H-dh)*pos[1]/100;
+ const oc=document.createElement('canvas');oc.width=cols;oc.height=rows;const o=oc.getContext('2d');o.imageSmoothingQuality='high';o.drawImage(im,ox/s,oy/s,dw/s,dh/s);let px;try{px=o.getImageData(0,0,cols,rows).data}catch(e){done();return}
+ const ex=W*.5,ey=H*(mode==='kindle'?.42:.5),md=Math.hypot(W,H)*.6,T=[];
+ for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const k=(j*cols+i)*4,cx=(i+.5)*s,cy=(j+.5)*s,R=Math.random,dd=Math.hypot(cx-ex,cy-ey)/md;let x0,y0,d,r0=(R()-.5)*2;
+  if(mode==='fall'){x0=cx+(R()-.5)*s*4;y0=cy-H*(.45+R()*.8);d=(cy/H)*700+R()*900}
+  else if(mode==='gather'){const a=Math.atan2(cy-ey,cx-ex)+(R()-.5)*.5,rr=Math.max(W,H)*(.75+R()*.5);x0=ex+Math.cos(a)*rr;y0=ey+Math.sin(a)*rr;d=dd*1300+R()*350}
+  else if(mode==='split'){const sd=cx<W/2?-1:1;x0=cx+sd*W*(.5+R()*.5);y0=cy+(R()-.5)*H*.25;d=(1-Math.abs(cx-W/2)/(W/2))*1250+R()*350}
+  else{x0=cx+(R()-.5)*s*2;y0=cy+s*(2+R()*5);r0=(R()-.5)*.6;d=dd*1500+R()*450}
+  T.push({cx,cy,x0,y0,r0,d,c:[px[k],px[k+1],px[k+2]]})}
+ const DUR=mode==='kindle'?1300:1100,END=Math.max(...T.map(t=>t.d))+DUR,t0=performance.now(),z=s*.9,eo=t=>1-Math.pow(1-t,3);
+ setTimeout(()=>h.classList.add('m1'),1500);let fin=false;
+ (function f(now){const t=now-t0;x.clearRect(0,0,W,H);
+  for(const q of T){let p=(t-q.d)/DUR;if(p<=0)continue;p=Math.min(1,p);const e=eo(p),X=q.x0+(q.cx-q.x0)*e,Y=q.y0+(q.cy-q.y0)*e,ro=q.r0*(1-e);let c=q.c;
+   if(mode==='kindle'){const k=1-e;c=[c[0]+(255-c[0])*k,c[1]+(168-c[1])*k,c[2]+(70-c[2])*k];x.globalAlpha=Math.min(1,p*2.5)*(.85+.15*Math.sin(t/90+q.cx))}else x.globalAlpha=Math.min(1,p*2.2);
+   x.fillStyle='rgb('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+')';x.save();x.translate(X,Y);x.rotate(ro);x.fillRect(-z/2,-z/2,z,z);x.restore()}
+  if(!fin&&t>=END-350){fin=true;done()}
+  if(t<END+1600)requestAnimationFrame(f)})(t0)};
+im.onerror=done;im.src=m[1]})();
+/* reversible reveals: on when well into view, off again once back below the screen */
+const RV=[];const reg=(el,cls,at,delay)=>RV.push({el,cls,at,delay:delay||0,t:0});
+document.querySelectorAll('[data-xb]').forEach(e=>reg(e,'x',.62,500));
+document.querySelectorAll('section.close').forEach(e=>reg(e,'x',.7,500));
+document.querySelectorAll('.mvo').forEach(e=>reg(e,'op',.85));
+document.querySelectorAll('.fbi').forEach(e=>reg(e,'lit',.7));
+document.querySelectorAll('p.drop').forEach(e=>reg(e,'gl',.8));document.querySelectorAll('p.fathers').forEach(p=>{const fs=[...p.querySelectorAll('.fa')];RV.push({el:p,at:.75,on:()=>fs.forEach((f,i)=>setTimeout(()=>p.classList.contains('fon')&&f.classList.add('on'),i*320)),off:()=>fs.forEach(f=>f.classList.remove('on')),cls:'fon',delay:0,t:0})});
+if(RM)RV.forEach(r=>{r.el.classList.add(r.cls);r.on&&r.on()});
+/* scroll-driven stages */
+const SC=[];
+document.querySelectorAll('.marb').forEach(b=>{const L=b.querySelector('.pl'),Z=b.querySelector('.pz'),cw=[...b.querySelectorAll('.chalk .cw')],sE=b.querySelectorAll('.s-est'),sS=b.querySelectorAll('.s-sig'),slots=b.querySelectorAll('.slot'),u=b.querySelector('.uline'),nmL=L.querySelector('.nm'),nmZ=Z.querySelector('.nm');
+ SC.push({el:b,f:p=>{const a=sm(0,.22,p);L.style.transform=`translateX(${(1-a)*-60}vw)`;Z.style.transform=`translateX(${(1-a)*60}vw)`;L.style.opacity=Z.style.opacity=a;
+  cw.forEach((w,i)=>{const k=sm(.2+i*.05,.3+i*.05,p);w.style.clipPath=`inset(0 ${(1-k)*100}% 0 0)`});
+  const z=sm(.46,.54,p)*(1-sm(.66,.74,p));sE.forEach(e=>{e.style.opacity=1-z;e.style.filter=`blur(${z*6}px)`});sS.forEach(e=>{e.style.opacity=z;e.style.filter=`blur(${(1-z)*6}px)`});
+  const lf=z>.5?.45:1,zf=z>.5?1:(p>.44&&p<.8?.45:1);const both=p>=.8;L.querySelector('img').style.filter=`saturate(.8) brightness(${(both?1:lf)*.92})`;Z.querySelector('img').style.filter=`saturate(.55) sepia(.25) brightness(${(both?1:zf)*.85})`;
+  slots.forEach(sl=>{const a=sl.children[0].offsetWidth,b2=sl.children[1].offsetWidth;sl.style.width=(a+(b2-a)*z)+'px'});
+  nmL.style.opacity=both||z<=.5?1:.4;nmZ.style.opacity=both||z>.5||p<.44?1:.4}})});
+document.querySelectorAll('.comm').forEach(b=>{const B=b.querySelector('.hb'),Wn=b.querySelector('.hw'),g=b.querySelectorAll('.glow'),tx=b.querySelectorAll('.eye,.line,.fc');
+ SC.push({el:b,f:p=>{const a=sm(0,.45,p);B.style.transform=`translateX(${(1-a)*-55}vw)`;Wn.style.transform=`translateX(${(1-a)*55}vw)`;B.style.opacity=Wn.style.opacity=.2+.8*a;
+  const gl=sm(.45,.62,p);g.forEach(e=>e.style.opacity=gl);tx.forEach((e,i)=>{const k=sm(.35+i*.06,.5+i*.06,p);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*14}px)`})}})});
+document.querySelectorAll('.b2c').forEach(b=>{const L=b.querySelector('.loaf'),C=b.querySelector('.panto'),bl=b.querySelector('.bloom');
+ SC.push({el:b,f:p=>{const a=sm(.22,.62,p),k=Math.sin(Math.PI*cl((p-.2)/.48));L.style.opacity=1-a;L.style.filter=`blur(${a*7}px) brightness(${1+a*.25})`;L.style.transform=`scale(${1.26+a*.05})`;
+  C.style.opacity=a;C.style.filter=`blur(${(1-a)*8}px)`;C.style.transform=`scale(${.96+a*.04})`;bl.style.opacity=k*.85}})});
+let tk=false;const frame=()=>{const vh=innerHeight;
+ RV.forEach(r=>{const t=r.el.getBoundingClientRect().top;if(!r.el.classList.contains(r.cls)&&t<vh*r.at&&!r.t){r.t=setTimeout(()=>{r.t=0;if(r.el.getBoundingClientRect().top<vh){r.el.classList.add(r.cls);r.on&&r.on()}},RM?0:r.delay)}
+  else if(t>vh&&(r.el.classList.contains(r.cls)||r.t)){clearTimeout(r.t);r.t=0;r.el.classList.remove(r.cls);r.off&&r.off()}});
+ SC.forEach(s=>{const r=s.el.getBoundingClientRect();const p=RM?1:cl((vh*.5-r.top)/(r.height-vh*.5));s.f(p)});tk=false};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);frame();
+})();</script></body>
 </html>

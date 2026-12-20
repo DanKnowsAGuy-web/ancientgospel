@@ -478,6 +478,38 @@ section.xband{margin:0}
  .comm .half{width:47vw}
 }
 @media (prefers-reduced-motion:reduce){.xband .w,.close blockquote .w{transition:none}}
+</style><style id="phonecss">
+html{overflow-x:clip}
+.marb,.comm,.hero{overflow-x:clip}
+nav.scroll{position:sticky;top:0;z-index:30}
+@media(max-width:999px){nav.scroll{padding:4px 12px;gap:0;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}nav.scroll a{font-size:16px;padding:13px 11px}
+ .marb .mcap{top:84px}}
+@media(max-width:600px){
+ body{font-size:22.5px;line-height:1.58}
+ .tl{padding-left:28px;gap:36px}
+ .tl::before,.tl .fill{left:6px}
+ .tl li::before{left:-28px}
+ .tl li{grid-template-columns:minmax(0,1fr) 76px;column-gap:14px;row-gap:0}
+ .tl li>div:first-child{display:contents}
+ .tl .d{grid-column:1;grid-row:1;align-self:end}
+ .tl h4{grid-column:1;grid-row:2;font-size:25px;overflow-wrap:break-word}
+ .tl .pic{grid-column:2;grid-row:1/3;width:76px;height:76px;border-radius:50%;margin:0;align-self:center}
+ .tl .pic img{border-radius:50%}
+ .tl p{grid-column:1/-1;margin-top:10px}
+ .tl .cap{display:none}
+}
+/* closing film */
+.film{padding:clamp(60px,9vw,110px) max(5vw,18px);background:#120f18;color:#f3ecdf;text-align:center}
+.film .eye{margin:0 0 10px;font:500 14px/1 "Alegreya SC",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#d6b062}
+.film h2{margin:0 0 26px;font:500 clamp(34px,5vw,56px)/1.05 "Alegreya SC",Georgia,serif;color:#f1e2bd}
+.film .vbox{position:relative;width:min(100%,960px);margin:0 auto;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000 center/cover no-repeat;box-shadow:0 0 0 1px rgba(214,176,98,.35),0 40px 80px -30px #000}
+.film .vbox button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
+.film .vbox button span{width:92px;height:92px;border-radius:50%;background:rgba(214,176,98,.95);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.film .vbox button span::after{content:"";margin-left:8px;border-left:30px solid #1b1420;border-top:19px solid transparent;border-bottom:19px solid transparent}
+.film .vbox button:focus-visible span{outline:3px solid #fff;outline-offset:4px}
+.film .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film p.src{margin:18px 0 0;font:italic 19px "Cormorant Garamond",Georgia,serif;color:#cbbfa8}
+.film p.src a{color:#e0c486}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -758,7 +790,15 @@ section.xband{margin:0}
     <blockquote aria-label="He became man that we might become god."><span class="xg" aria-hidden="true"><span class="ol" lang="grc"><span class="w" style="--i:0">Αὐτὸς γὰρ</span> <span class="w" style="--i:1">ἐνηνθρώπησεν,</span> <span class="w" style="--i:2">ἵνα ἡμεῖς</span> <span class="w" style="--i:3">θεοποιηθῶμεν.</span></span><span class="en"><span class="w" style="--i:0">He became</span> <span class="w" style="--i:1">man</span> <span class="w" style="--i:2">that we might</span> <span class="w" style="--i:3">become god.</span></span></span></blockquote>
     <cite>St. Athanasius, On the Incarnation 54</cite>
   </div>
-</section><section id="words">
+</section>
+<section class="film" id="film" aria-label="Closing film">
+ <p class="eye">To close</p>
+ <h2>Give Us This Bread</h2>
+ <div class="vbox" style="background-image:url(https://i.ytimg.com/vi/jzwMM1h7h28/hqdefault.jpg)"><button type="button" aria-label="Play the film Give Us This Bread"><span></span></button></div>
+ <p class="src">A short film from Right Glory, about seven minutes. <a href="https://www.youtube.com/watch?v=jzwMM1h7h28" target="_blank" rel="noopener">Watch on YouTube</a></p>
+</section>
+<script>(()=>{const b=document.querySelector('#film .vbox button');if(!b)return;b.onclick=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/jzwMM1h7h28?autoplay=1&rel=0';f.title='Give Us This Bread';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}})()</script>
+<section id="words">
   <div class="part wide" style="padding-bottom:clamp(56px,8vw,110px)">
     <h2>A review of the Orthodox terms</h2>
     <p class="intro">Orthodox teaching on the Eucharist rests on a handful of Greek words. Each was explained along the way, and here they are together.</p>

@@ -2,6 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!--ag-gate-->
+<meta name="robots" content="noindex,nofollow">
+<style>html.aglock body>*:not(#aggate){display:none!important}
+#aggate{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 40%,#1b2820,#080d0a 75%);font-family:"EB Garamond",Georgia,serif;color:#f3e8ca;padding:24px}
+#aggate form{width:min(360px,100%);text-align:center}
+#aggate .t{font:500 15px/1 Cinzel,Georgia,serif;letter-spacing:.34em;color:#c9a35a;margin:0 0 18px;text-transform:uppercase}
+#aggate .s{font-style:italic;font-size:19px;margin:0 0 22px;color:#e4d6b0}
+#aggate input{width:100%;box-sizing:border-box;padding:14px 16px;font:18px Georgia,serif;background:rgba(255,255,255,.06);border:1px solid rgba(201,163,90,.55);color:#f3e8ca;text-align:center;letter-spacing:.12em;outline:none}
+#aggate input:focus{border-color:#c9a35a}
+#aggate button{margin-top:12px;width:100%;padding:13px;font:500 14px Cinzel,Georgia,serif;letter-spacing:.2em;background:#c9a35a;color:#16110a;border:0;cursor:pointer}
+#aggate .e{min-height:22px;margin:12px 0 0;color:#e08a6a;font-style:italic}</style>
+<script>(function(){var K='ag_gate_ok',H='e4250aaa1345bf8b87776d747c78fe4e7f54951b23a43eb21e102d0c07e13b61';try{if(localStorage.getItem(K)===H)return}catch(e){}
+document.documentElement.classList.add('aglock');
+function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
+function build(){if(document.getElementById('aggate'))return;var d=document.createElement('div');d.id='aggate';
+d.innerHTML='<form autocomplete="off"><p class="t">Ancient Gospel</p><p class="s">This site is in preview. Please enter the password.</p><input type="password" aria-label="Password" autofocus><button type="submit">Enter</button><p class="e" role="alert"></p></form>';
+document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),er=d.querySelector('.e');i.focus();
+f.addEventListener('submit',function(ev){ev.preventDefault();sha(i.value.toLowerCase().replace(/\s+/g,'')).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(e){}location.reload()}else{er.textContent='That password is not right.';i.select()}})})}
+if(document.body)build();else document.addEventListener('DOMContentLoaded',build)})();</script>
+<!--/ag-gate-->
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ancient Gospel Partners</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">

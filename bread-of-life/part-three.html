@@ -22,7 +22,7 @@ document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('in
 f.addEventListener('submit',function(ev){ev.preventDefault();sha(i.value.toLowerCase().replace(/\s+/g,'')).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(e){}location.reload()}else{er.textContent='That password is not right.';i.select()}})})}
 if(document.body)build();else document.addEventListener('DOMContentLoaded',build)})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where the Churches Parted</title>
+<title>Where the Churches Parted</title><!--og--><meta name="description" content="Part Three of The Bread of Life. How the Western churches came to explain the bread, and what divided them at Marburg."><meta property="og:type" content="article"><meta property="og:site_name" content="The Bread of Life"><meta property="og:title" content="Where the Churches Parted"><meta property="og:description" content="Part Three of The Bread of Life. How the Western churches came to explain the bread, and what divided them at Marburg."><meta property="og:url" content="https://ancientgospel.org/bread-of-life/part-three.html"><meta property="og:image" content="https://ancientgospel.org/bread-of-life/img/og-part-three.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Where the Churches Parted"><meta name="twitter:description" content="Part Three of The Bread of Life. How the Western churches came to explain the bread, and what divided them at Marburg."><meta name="twitter:image" content="https://ancientgospel.org/bread-of-life/img/og-part-three.jpg"><!--/og-->
 <meta name="claude:search" content="A scrolling, illustrated essay with seven guiding questions and a closing comparison grid, on why every argument about the Eucharist has been an argument about Christ. Medieval icons, council frescoes, Reformation portraits, drawn diagrams and icons with drawn light carry the reader from the early Church through the councils and the Reformation to the Eastern teaching on God's energies, a forge where iron glows, and wheat in three soils. Ivory, navy, plum and gold, set like a printed book. A scrollytelling explainer on Christology and Eucharistic theology.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 </style>
 <style>
 .hero{position:relative;min-height:min(96vh,980px);display:grid;align-items:end;background:#120e12;color:#f3ecdf;overflow:hidden}
-.hero .art{position:absolute;inset:0;background:url(img/supper.jpg) 52% 52%/cover no-repeat;animation:drift 26s ease-out both}
+.hero .art{position:absolute;inset:0;background:url(img/w/supper-1600.webp) 52% 52%/cover no-repeat;animation:drift 26s ease-out both}
 @keyframes drift{from{transform:scale(1.14) translateY(2%)}to{transform:scale(1.02)}}
 .hero .bloom{position:absolute;left:30%;top:36%;width:40%;height:30%;background:radial-gradient(closest-side,rgba(255,220,150,.42),rgba(255,220,150,0));animation:breathe 6s ease-in-out infinite alternate}
 @keyframes breathe{from{opacity:.55}to{opacity:1}}
@@ -224,7 +224,7 @@ figure.icon figcaption,.platecap{font-size:16px;font-style:italic;color:var(--so
 </style>
 <style>
 .close{position:relative;min-height:90vh;display:grid;align-items:end;color:#f3ecdf;overflow:hidden;background:#120e12}
-.close .art{position:absolute;inset:0;background:url(img/pascha.jpg) 50% 58%/cover no-repeat}
+.close .art{position:absolute;inset:0;background:url(img/w/pascha-1600.webp) 50% 58%/cover no-repeat}
 .close::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,18,.2) 0%,rgba(18,14,18,.35) 45%,rgba(18,14,18,.94) 85%)}
 .close .in{position:relative;z-index:2;padding-block:0 clamp(56px,9vh,110px);text-align:center}
 .close blockquote{margin:0 auto;font:500 clamp(36px,6vw,72px)/1.04 "Alegreya SC",Georgia,serif;max-width:16em;color:var(--gold2);text-wrap:balance}
@@ -484,6 +484,10 @@ nav.scroll{position:sticky;top:0;z-index:30}
 .gstep span{grid-area:1/1;align-self:center;font:600 clamp(20px,3.4vw,34px)/1.12 'Alegreya SC',Georgia,serif;letter-spacing:.02em;color:#5a2a36;opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease;text-shadow:0 0 14px #fff8e6,0 0 4px #fff8e6}
 .gstep span.on{opacity:1;transform:none}
 .viz.gift .vleg>div{transition:opacity .35s}
+.viz.gift .vq{display:none}
+.gstep span b{display:block;font:inherit;font-size:1.08em;color:#7d2a2f}
+.gstep span i{display:block;margin-top:6px;font:italic 600 clamp(17px,2.4vw,24px)/1.2 'Cormorant Garamond',Georgia,serif;letter-spacing:0;color:#5a2a36}
+.gstep span:last-child{transition-duration:.7s}
 
 .vleg.gf{grid-template-columns:repeat(4,1fr)}.vleg.gf2{grid-template-columns:repeat(3,1fr)}
 @media (max-width:620px){.vleg.gf{grid-template-columns:repeat(2,1fr)}}
@@ -539,9 +543,14 @@ nav.scroll{position:sticky;top:0;z-index:30}
 .viz .vstep{position:relative;height:clamp(40px,5vw,52px);display:grid;place-items:center;margin-bottom:4px}
 .viz .vstep span{grid-area:1/1;font:italic 600 clamp(24px,3.2vw,34px)/1.1 'Cormorant Garamond',Georgia,serif;color:#7d2a2f;opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease;text-align:center}
 .viz .vstep span.on{opacity:1;transform:none}
+.rc{transition:transform .35s ease,opacity .35s ease}
+.rc.away{transform:translateY(90px);opacity:0;pointer-events:none}
+/* full-screen scenes pin below the section bar */
+.marb .st,.comm .st{top:var(--navh,0px)!important;height:calc(100vh - var(--navh,0px))!important}
+@media (max-width:999px){.scene .stage{top:var(--navh,0px)!important}}
 /* narrow screens: the opening picture and "three medieval answers" were the same picture twice */
 @media (max-width:999px){.beat[data-s="med"] .m{display:none}}
-</style></head>
+</style><style id="bgwcss">.bgw0{background-image:url(img/w/marburg-800.webp)!important}@media (min-width:761px){.bgw0{background-image:url(img/w/marburg-1600.webp)!important}}.bgw1{background-image:url(img/w/marburg-800.webp)!important}@media (min-width:761px){.bgw1{background-image:url(img/w/marburg-1600.webp)!important}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -572,7 +581,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
 </svg>
 <style>#partone a,#parttwo a,#partthree a,#partfour a{color:var(--plum);text-underline-offset:3px}</style>
 <header class="hero" data-mos="split"><nav class="topbar"><a href="index.html">All parts</a><a href="part-one.html">Part One</a><a href="part-two.html">Part Two</a><a href="part-three.html" aria-current="page">Part Three</a><a href="part-four.html">Part Four</a></nav>
-  <div class="art" role="img" aria-label="Painting of the Marburg Colloquy of 1529, Luther and Zwingli at the table" style="background-image:url(img/marburg.jpg);background-position:50% 40%"></div><canvas class="mos" aria-hidden="true"></canvas><i class="seam" aria-hidden="true"></i>
+  <div class="bgw0 art" role="img" aria-label="Painting of the Marburg Colloquy of 1529, Luther and Zwingli at the table" style="background-position:50% 40%"></div><canvas class="mos" aria-hidden="true"></canvas><i class="seam" aria-hidden="true"></i>
   <div class="in wide">
     <h1>Where the<br>churches parted</h1>
     <p>Part Three. How the Western churches came to explain the bread.</p>
@@ -628,11 +637,11 @@ nav.scroll{position:sticky;top:0;z-index:30}
     <div class="beats">
       <div class="beat" data-s="set"><div class="txt"><h3>Body above, bread below</h3><div class="when">The question</div><p>Christ ascended bodily into heaven. On the altar is bread. Every theology of the <a href="#" role="button" class="tm" data-t="eucharist">Eucharist</a> has to say how these two meet, and every answer leans on a view of how Christ's natures relate.</p></div></div>
       <div class="beat" data-s="med"><div class="txt"><h3>Three medieval answers</h3><div class="when">The Latin West, 11th to 14th centuries</div><p>After the dispute at Corbie, Western theologians began asking how the bread becomes Christ's body, and three answers emerged. <a href="#" role="button" class="tm" data-t="transub">Transubstantiation</a> said the substance of the bread is replaced by the substance of his body. <a href="#" role="button" class="tm" data-t="consub">Consubstantiation</a> said the bread remains and his body is present with it. <a href="#" role="button" class="tm" data-t="real">Real presence</a> said Christ is truly there and declined to explain how. Lateran IV used the word transubstantiation in 1215, and Trent defined it for the Roman Church in 1551.</p></div></div>
-      <div class="beat" data-s="tr"><div class="txt"><div class="head"><img class="pic" src="img/p-aquinas.jpg" alt="St. Thomas Aquinas, Carlo Crivelli, 1476" loading="lazy" style="object-position:50% 18%"><div class="hd"><h3>Rome</h3><div class="when">Lateran IV in 1215, Aquinas and Trent</div><div class="src">St. Thomas Aquinas, Carlo Crivelli, 1476</div></div></div><p>Catholic teaching, defined at Trent and explained by Aquinas in Aristotle's terms, holds that the <em>substance</em> of the bread, what it really is underneath, becomes the substance of Christ's body. Its <em>accidents</em>, what we see and taste, remain. Trent calls this change transubstantiation.</p><p class="tq"><b>Does the bread stay bread?</b>No. Its substance is replaced.</p></div></div>
-      <div class="beat" data-s="sco"><div class="txt"><div class="head"><img class="pic" src="img/p-scotus.jpg" alt="John Duns Scotus, Justus van Gent, c. 1476" loading="lazy" style="object-position:50% 22%"><div class="hd"><h3>Consubstantiation</h3><div class="when">Associated with John Duns Scotus, around 1300</div><div class="src">John Duns Scotus, Justus van Gent, c. 1476</div></div></div><p>Consubstantiation holds that the bread remains and the body of Christ is present together with it, two substances at once. Scotus also taught a principle of <em>thisness</em>, what makes an individual this one and no other.</p><p class="tq"><b>Does the bread stay bread?</b>It stays, and something is added to it.</p></div></div>
-      <div class="beat" data-s="zw"><div class="txt"><div class="head"><img class="pic" src="img/p-zwingli.jpg" alt="Ulrich Zwingli, Hans Asper, c. 1531" loading="lazy" style="object-position:50% 30%"><div class="hd"><h3>Zwingli</h3><div class="when">Zurich, 1520s, the Supper as a memorial</div><div class="src">Ulrich Zwingli, Hans Asper, c. 1531</div></div></div><p>Zwingli taught that a human body is in one place, and Christ's body is at the Father's right hand. So the bread is a sign that points to him and helps us remember, while his body stays in heaven.</p><p class="tq"><b>Whose flesh?</b>His body is in heaven, and the bread only points to it.</p><p class="tq"><b>Does the sign share the reality?</b>No. The bread is a reminder.</p><p class="tq"><b>Who receives the life?</b>The benefit lies in the believer's remembering.</p></div></div>
-      <div class="beat" data-s="cal"><div class="txt"><div class="head"><img class="pic" src="img/p-calvin.jpg" alt="John Calvin, anonymous, c. 1550, Museum Catharijneconvent" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Calvin</h3><div class="when">Geneva, 1540s, a spiritual feeding</div><div class="src">John Calvin, anonymous, c. 1550, Museum Catharijneconvent</div></div></div><p>Calvin taught more than a sign. The bread is a true pledge, and by the Holy Spirit the believer is lifted up to feed on Christ's body in heaven. The feeding is real, though Christ's body does not come down into the bread.</p><p class="tq"><b>Whose flesh?</b>Christ's own body, fed on in heaven.</p><p class="tq"><b>Does the sign share the reality?</b>Partly. The bread is a true pledge.</p><p class="tq"><b>Who receives the life?</b>Only those with faith.</p></div></div>
-      <div class="beat" data-s="lu"><div class="txt"><div class="head"><img class="pic" src="img/p-luther.jpg" alt="Martin Luther, Lucas Cranach the Elder, 1528" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Luther</h3><div class="when">Wittenberg, 1520s, a sacramental union</div><div class="src">Martin Luther, Lucas Cranach the Elder, 1528</div></div></div><p>Lutheran teaching, later set out in the Formula of Concord, holds that Christ's body is truly present "in, with and under" the bread. Because of the personal union, Christ's human nature shares in the majesty of the divine, so his body can be present wherever he has promised to be. Lutherans reject the label consubstantiation. Their confession is real presence.</p><p class="tq"><b>Whose flesh?</b>Yes, Christ's own.</p><p class="tq"><b>What makes it life-giving?</b>A sharing of divine attributes, which the Reformed charged with blending the natures.</p></div></div>
+      <div class="beat" data-s="tr"><div class="txt"><div class="head"><img class="pic" src="img/w/p-aquinas-1600.webp" srcset="img/w/p-aquinas-800.webp 800w, img/w/p-aquinas-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="St. Thomas Aquinas, Carlo Crivelli, 1476" loading="lazy" style="object-position:50% 18%"><div class="hd"><h3>Rome</h3><div class="when">Lateran IV in 1215, Aquinas and Trent</div><div class="src">St. Thomas Aquinas, Carlo Crivelli, 1476</div></div></div><p>Catholic teaching, defined at Trent and explained by Aquinas in Aristotle's terms, holds that the <em>substance</em> of the bread, what it really is underneath, becomes the substance of Christ's body. Its <em>accidents</em>, what we see and taste, remain. Trent calls this change transubstantiation.</p><p class="tq"><b>Does the bread stay bread?</b>No. Its substance is replaced.</p></div></div>
+      <div class="beat" data-s="sco"><div class="txt"><div class="head"><img class="pic" src="img/w/p-scotus-1600.webp" srcset="img/w/p-scotus-800.webp 800w, img/w/p-scotus-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="John Duns Scotus, Justus van Gent, c. 1476" loading="lazy" style="object-position:50% 22%"><div class="hd"><h3>Consubstantiation</h3><div class="when">Associated with John Duns Scotus, around 1300</div><div class="src">John Duns Scotus, Justus van Gent, c. 1476</div></div></div><p>Consubstantiation holds that the bread remains and the body of Christ is present together with it, two substances at once. Scotus also taught a principle of <em>thisness</em>, what makes an individual this one and no other.</p><p class="tq"><b>Does the bread stay bread?</b>It stays, and something is added to it.</p></div></div>
+      <div class="beat" data-s="zw"><div class="txt"><div class="head"><img class="pic" src="img/w/p-zwingli-1600.webp" srcset="img/w/p-zwingli-800.webp 800w, img/w/p-zwingli-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="Ulrich Zwingli, Hans Asper, c. 1531" loading="lazy" style="object-position:50% 30%"><div class="hd"><h3>Zwingli</h3><div class="when">Zurich, 1520s, the Supper as a memorial</div><div class="src">Ulrich Zwingli, Hans Asper, c. 1531</div></div></div><p>Zwingli taught that a human body is in one place, and Christ's body is at the Father's right hand. So the bread is a sign that points to him and helps us remember, while his body stays in heaven.</p><p class="tq"><b>Whose flesh?</b>His body is in heaven, and the bread only points to it.</p><p class="tq"><b>Does the sign share the reality?</b>No. The bread is a reminder.</p><p class="tq"><b>Who receives the life?</b>The benefit lies in the believer's remembering.</p></div></div>
+      <div class="beat" data-s="cal"><div class="txt"><div class="head"><img class="pic" src="img/w/p-calvin-1600.webp" srcset="img/w/p-calvin-800.webp 800w, img/w/p-calvin-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="John Calvin, anonymous, c. 1550, Museum Catharijneconvent" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Calvin</h3><div class="when">Geneva, 1540s, a spiritual feeding</div><div class="src">John Calvin, anonymous, c. 1550, Museum Catharijneconvent</div></div></div><p>Calvin taught more than a sign. The bread is a true pledge, and by the Holy Spirit the believer is lifted up to feed on Christ's body in heaven. The feeding is real, though Christ's body does not come down into the bread.</p><p class="tq"><b>Whose flesh?</b>Christ's own body, fed on in heaven.</p><p class="tq"><b>Does the sign share the reality?</b>Partly. The bread is a true pledge.</p><p class="tq"><b>Who receives the life?</b>Only those with faith.</p></div></div>
+      <div class="beat" data-s="lu"><div class="txt"><div class="head"><img class="pic" src="img/w/p-luther-1600.webp" srcset="img/w/p-luther-800.webp 800w, img/w/p-luther-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="Martin Luther, Lucas Cranach the Elder, 1528" loading="lazy" style="object-position:50% 25%"><div class="hd"><h3>Luther</h3><div class="when">Wittenberg, 1520s, a sacramental union</div><div class="src">Martin Luther, Lucas Cranach the Elder, 1528</div></div></div><p>Lutheran teaching, later set out in the Formula of Concord, holds that Christ's body is truly present "in, with and under" the bread. Because of the personal union, Christ's human nature shares in the majesty of the divine, so his body can be present wherever he has promised to be. Lutherans reject the label consubstantiation. Their confession is real presence.</p><p class="tq"><b>Whose flesh?</b>Yes, Christ's own.</p><p class="tq"><b>What makes it life-giving?</b>A sharing of divine attributes, which the Reformed charged with blending the natures.</p></div></div>
       </div>
   </div>
 </section>
@@ -655,8 +664,8 @@ nav.scroll{position:sticky;top:0;z-index:30}
 <section class="marb" id="marburg" aria-label="At Marburg in 1529 Luther chalked Hoc est corpus meum, This is my body, on the table. Luther read est as it is. Zwingli read it as significat, it signifies."><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="chalkf"><feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/><feComponentTransfer><feFuncA type="table" tableValues="0 .85 1"/></feComponentTransfer></filter></svg>
  <div class="st">
   <p class="mcap" aria-hidden="true">Marburg, 1529</p>
-  <div class="pt pl" aria-hidden="true"><img src="img/p-luther.jpg" alt=""><div class="nm">Martin Luther<i>est, "it is"</i></div></div>
-  <div class="pt pz" aria-hidden="true"><img src="img/p-zwingli.jpg" alt=""><div class="nm">Ulrich Zwingli<i>significat, "it signifies"</i></div></div>
+  <div class="pt pl" aria-hidden="true"><img src="img/w/p-luther-1600.webp" srcset="img/w/p-luther-800.webp 800w, img/w/p-luther-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt=""><div class="nm">Martin Luther<i>est, "it is"</i></div></div>
+  <div class="pt pz" aria-hidden="true"><img src="img/w/p-zwingli-1600.webp" srcset="img/w/p-zwingli-800.webp 800w, img/w/p-zwingli-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt=""><div class="nm">Ulrich Zwingli<i>significat, "it signifies"</i></div></div>
   <div class="slate" aria-hidden="true">
    <p class="chalk" lang="la"><span class="cw">Hoc</span> <span class="cw"><span class="slot"><span class="s-est">est</span><span class="s-sig" style="opacity:0">significat</span></span></span> <span class="cw">corpus</span> <span class="cw">meum</span></p>
    <p class="gloss">This <span class="slot"><span class="s-est">is</span><span class="s-sig" style="opacity:0">signifies</span></span> my body.</p>
@@ -666,7 +675,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
 <section id="both">
   <div class="part wide" style="padding-bottom:clamp(56px,8vw,110px)">
     <h2>Each side called the other a heretic</h2>
-    <figure class="icon" style="padding:0;margin:36px 0 34px;max-width:none"><div class="frame"><div style="background-image:url(img/marburg.jpg);background-position:50% 50%;background-size:cover"></div></div><figcaption>The Marburg Colloquy of 1529, August Noack, 1867. Luther points to the words he chalked on the table, "This is my body."</figcaption></figure>
+    <figure class="icon" style="padding:0;margin:36px 0 34px;max-width:none"><div class="frame"><div class="bgw1" style="background-position:50% 50%;background-size:cover"></div></div><figcaption>The Marburg Colloquy of 1529, August Noack, 1867. Luther points to the words he chalked on the table, "This is my body."</figcaption></figure>
     <p class="intro">At Marburg in 1529, Luther and Zwingli agreed on fourteen of fifteen articles. They split on the Supper, and each reached back a thousand years for a name to call the other.</p>
     <div class="duel">
       <div>
@@ -716,7 +725,7 @@ const TL=[
  ["1529","Marburg","Luther and Zwingli fail to agree on the Supper. The old Christological charges return.","marburg.jpg","The Marburg Colloquy, by August Noack, 1869","45% 40%"],
  ["1672","Jerusalem","The Orthodox answer a Calvinist confession, affirm a real change, and leave its manner a mystery.","t-dositheos.jpg","Dositheos II, Patriarch of Jerusalem, who led the Synod of 1672, engraving","50% 30%"]
 ];
-const tl=$('#tl');tl&&tl.insertAdjacentHTML('beforeend',TL.map(([d,t,p,im,alt,pos])=>`<li><div><div class="d">${esc(d)}</div><h4>${esc(t)}</h4><p>${esc(p)}</p></div>${im?`<span class="pic wait" title="${esc(alt)}"><img src="img/${im}" alt="${esc(alt)}" loading="lazy" style="object-position:${pos||'50% 30%'}"></span>`:''}</li>`).join(''));
+const tl=$('#tl');tl&&tl.insertAdjacentHTML('beforeend',TL.map(([d,t,p,im,alt,pos])=>`<li><div><div class="d">${esc(d)}</div><h4>${esc(t)}</h4><p>${esc(p)}</p></div>${im?`<span class="pic wait" title="${esc(alt)}"><img src="img/w/${im.replace(/\.(jpg|jpeg|png)$/i,'-800.webp')}" alt="${esc(alt)}" loading="lazy" style="object-position:${pos||'50% 30%'}"></span>`:''}</li>`).join(''));
 
 const W=[
  ["Epiclesis","Ἐπίκλησις","the calling down","The prayer asking the Father to send the Holy Spirit upon us and upon the gifts. Schmemann warned that the East had partly absorbed the Western debate by treating this prayer as its own consecrating formula (p. 214). For him the whole Liturgy is \"entirely, from beginning to end, an epiklesis\" (p. 222)."],
@@ -923,7 +932,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){w.classList.remove(
 /* mosaic hero */
 (function(){const h=document.querySelector('header.hero[data-mos]');if(!h)return;const mode=h.dataset.mos,art=h.querySelector('.art'),cv=h.querySelector('canvas.mos');
 const done=()=>{h.classList.add('m1','m2')};if(RM||!cv){done();return}
-const m=/url\(["']?(.*?)["']?\)/.exec(art.style.backgroundImage||'');if(!m){done();return}
+const m=/url\(["']?(.*?)["']?\)/.exec(getComputedStyle(art).backgroundImage||'');if(!m){done();return}
 const pos=(art.style.backgroundPosition||'50% 50%').split(' ').map(parseFloat);const im=new Image();let go=false;setTimeout(()=>{if(!go)done()},3500);
 im.onload=()=>{go=true;const r=h.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);
  const cols=cl(Math.round(W/(W<700?9:13)),36,130),s=W/cols,rows=Math.ceil(H/s);const sc=Math.max(W/im.width,H/im.height),dw=im.width*sc,dh=im.height*sc,ox=(W-dw)*pos[0]/100,oy=(H-dh)*pos[1]/100;
@@ -993,8 +1002,8 @@ const up=(f,t)=>{const two=f.dataset.viz==='gift2',L=f._L,Rr=f._R,orb=f.querySel
   const dl=ez(seg(t,.06,.16));L.style.strokeDashoffset=1-dl;
   f.querySelectorAll('.g-gift').forEach((g,i)=>{const a=.12+i*.065,q=seg(t,a,a+.11),h=ez(seg(t,.36,.44));
    if(q<=0){g.style.opacity=0;return}g.style.opacity=Math.min(1,q*4);
-   let p=ptL(f,Math.min(1,q));const hx=[374,400,426][i],hy=[402,414,402][i];
-   const x=p.x+(hx-p.x)*h,y=p.y+(hy-p.y)*h;tr(g,x,y,q<1?1:1-.28*h)});
+   let p=ptL(f,Math.min(1,q));const hx=[380,400,420][i],hy=[396,410,396][i];
+   const x=p.x+(hx-p.x)*h,y=p.y+(hy-p.y)*h;tr(g,x,y,q<1?1:1-.4*h)});
   const rq=ez(seg(t,.48,.62));const tk=seg(t,.47,.63);
   orb.style.opacity=tk>0&&tk<1?1:0;if(tk>0&&tk<1){const p=ptR(f,ez(tk));orb.setAttribute('cx',p.x);orb.setAttribute('cy',p.y)}
   k=ez(seg(t,.76,.88));
@@ -1003,13 +1012,13 @@ const up=(f,t)=>{const two=f.dataset.viz==='gift2',L=f._L,Rr=f._R,orb=f.querySel
   const fr=f.querySelector('.g-fr'),fg=f.querySelector('.g-frglow'),m=ez(seg(t,.69,.77));fg.style.opacity=seg(t,.64,.68)*(1-m);
   tr(fr,-150*m,30*m);
   f.querySelectorAll('.g-gift').forEach(g=>g.style.filter=`grayscale(${k})`);
-  step=t<.08?-1:t<.34?0:t<.46?1:t<.64?2:3;
+  step=t<.08?-1:t<.34?0:t<.46?1:t<.64?2:t<.87?3:4;
   chev(f,dl,rq,1-k);
-  god.style.opacity=1-.5*k;god.querySelector('.g-rays').style.opacity=1-k;
+  god.style.opacity=1-.5*k;god.querySelector('.g-rays').style.opacity=1-k;f.querySelector('.g-halo').style.opacity=.9*(1-k*.85);
   vq.style.opacity=seg(t,.88,.95);
  }else{
   const kL=1-ez(seg(t,.6,.8));k=kL;
-  const o=f.querySelector('.g-off'),oq=ez(seg(t,.06,.24));o.style.opacity=oq;tr(o,400,420-114*oq,1);
+  const o=f.querySelector('.g-off'),oq=ez(seg(t,.06,.24));o.style.opacity=oq;tr(o,400,420-128*oq,1);
   adam.style.filter=`saturate(${.3+.7*oq})`;
   const rq=ez(seg(t,.3,.56)),tk=seg(t,.29,.57),td=seg(t,.59,.81);
   if(tk>0&&tk<1){orb.style.opacity=1;const p=ptR(f,ez(tk));orb.setAttribute('cx',p.x);orb.setAttribute('cy',p.y)}
@@ -1017,7 +1026,7 @@ const up=(f,t)=>{const two=f.dataset.viz==='gift2',L=f._L,Rr=f._R,orb=f.querySel
   else orb.style.opacity=0;
   Rr.style.strokeDashoffset=.42*(1-rq);L.style.strokeDashoffset=0;
   whole.style.opacity=seg(t,.78,.86)*.9;
-  step=t<.05?-1:t<.28?0:t<.58?1:2;
+  step=t<.05?-1:t<.28?0:t<.58?1:t<.84?2:3;
   chev(f,1,1,1-.6*kL*(1-rq));
   god.style.opacity=.5+.5*rq;god.querySelector('.g-rays').style.opacity=.2+.8*rq;
   L.style.stroke=mix(GOLD,GREY,kL);Rr.style.stroke=mix(GOLD,GREY,1-rq);L.style.opacity=1-.3*kL;Rr.style.opacity=1-.3*(1-rq);
@@ -1039,6 +1048,9 @@ let rq=0;const run=()=>{rq=0;const vh=innerHeight;
  S.forEach(f=>{const r=f.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;sym(f,R?1:cl((vh*.82-r.top)/(r.height*.75+vh*.05)))});
  T.forEach(f=>{const t=f.getBoundingClientRect().top;if(t<vh*.6)f.classList.add('lit');else if(t>vh)f.classList.remove('lit')})};
 addEventListener('scroll',()=>{if(!rq)rq=requestAnimationFrame(run)},{passive:true});addEventListener('resize',run);addEventListener('load',run);run();})();</script><script id="polish2js">(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nv=document.querySelector('nav.scroll');const setNav=()=>document.documentElement.style.setProperty('--navh',(nv&&getComputedStyle(nv).position==='sticky'?nv.offsetHeight:0)+'px');setNav();addEventListener('resize',setNav);
+let ly=scrollY;addEventListener('scroll',()=>{const rc=document.querySelector('.rc');if(!rc)return;const y=scrollY,narrow=innerWidth<1000,nearEnd=y<200||y+innerHeight>document.documentElement.scrollHeight-200;
+ if(!narrow||rc.classList.contains('open')||nearEnd||y<ly-6)rc.classList.remove('away');else if(y>ly+6)rc.classList.add('away');ly=y},{passive:true});
 const FX=['zoom','wipe','panl','focus','pullout','rise','panr'];
 const B=[...document.querySelectorAll('.fbi')];B.forEach((e,i)=>e.dataset.fx=FX[i%FX.length]);
 const V=[...document.querySelectorAll('.viz')].filter(f=>f.querySelector('.vstep'));

@@ -600,6 +600,20 @@ html[data-light="5"]{color-scheme:light;--bg:#fbf1d6;--paper:#fff8e4;--sand:#f7e
 html[data-light] body,html[data-light] main,html[data-light] section,html[data-light] nav.scroll,html[data-light] footer,html[data-light] .recap>div{
  transition:background-color 1.2s ease,color 1.2s ease,border-color 1.2s ease}
 @media (prefers-reduced-motion:reduce){html[data-light] body,html[data-light] section,html[data-light] nav.scroll,html[data-light] footer{transition:none}}
+</style><style id="pinfire">
+@media (max-width:999px){
+ .scene[data-pin]{padding:0}
+ .scene[data-pin] .stage{display:block!important;position:sticky;top:var(--navh,0px)!important;height:auto;z-index:3;
+  padding:10px max(5vw,20px) 14px;background:var(--pinbg,var(--bg));box-shadow:0 18px 22px -18px rgba(0,0,0,.45)}
+ #fire{--pinbg:var(--night)}
+ html[data-light] #fire{background:var(--bg);--pinbg:var(--bg)}
+ .scene[data-pin] .stage .plate{max-width:min(560px,100%);margin:0 auto}
+ .scene[data-pin] .stage svg{display:block;width:100%;height:auto;max-height:36vh}
+ .scene[data-pin] .beats{padding:0 max(5vw,20px)}
+ .scene[data-pin] .beat{min-height:64vh;display:flex;flex-direction:column;justify-content:center;padding:0}
+ .scene[data-pin] .beat:last-child{min-height:52vh}
+ .scene[data-pin] .beat:not(.on)>.txt{opacity:.45}
+}
 </style><style id="polish2css">
 /* no light sheen on photos; each image gets its own entrance instead */
 .pic::after,.pic.show::after{display:none!important;animation:none!important}
@@ -757,7 +771,7 @@ html[data-light] body,html[data-light] main,html[data-light] section,html[data-l
     <h2>Iron in the fire</h2>
     <p class="intro">Origen, Maximus the Confessor and John of Damascus all used this picture for the energies.</p>
   </div>
-  <div class="scene" data-f="fire" style="padding-bottom:60px">
+  <div class="scene" data-pin data-f="fire" style="padding-bottom:60px">
     <div class="stage"><div class="plate">
       <svg viewBox="0 0 800 600" role="img" aria-label="A forge where iron, then Christ, then the bread, then a saint glow with fire">
         <rect width="800" height="600" fill="url(#room)"/>
@@ -1101,7 +1115,7 @@ if(!reduce){
 const wide=matchMedia('(min-width:1000px)').matches;
 document.querySelectorAll('.scene').forEach(sc=>{
   const name=sc.dataset.f;const plate=sc.querySelector('.stage .plate');const beats=[...sc.querySelectorAll('.beat')];
-  if(wide){
+  if(wide||sc.hasAttribute('data-pin')){
     const svg=plate.querySelector('svg');addSparks(svg);
     let cur='';const set=b=>{if(cur===b.dataset.s)return;cur=b.dataset.s;beats.forEach(x=>x.classList.toggle('on',x===b));apply(svg,name,cur)};
     setNow(svg,name,beats[0].dataset.s);beats[0].classList.add('on');cur=beats[0].dataset.s;

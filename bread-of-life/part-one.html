@@ -557,6 +557,15 @@ nav.scroll .nvm{position:sticky;right:0;margin-left:auto;flex:0 0 auto;display:f
 nav.scroll .nvm.off{opacity:0;pointer-events:none}
 @media(max-width:999px){nav.scroll{-webkit-mask-image:none!important;mask-image:none!important}}
 @media (prefers-reduced-motion:reduce){nav.scroll{scroll-behavior:auto}}
+</style><style id="railfix">
+@media (max-width:999px){
+ .food::before{display:none!important}
+ .fb{display:block!important}
+ .fb>.fem{float:left;width:46px!important;height:46px!important;margin:4px 14px 0 0}
+ .fb>div>h3:first-child{min-height:50px;display:flex;align-items:center;margin-top:0}
+ .fb>div>h3:first-child~*{clear:left}
+ .fb>div{min-width:0}
+}
 </style><style id="polish2css">
 /* no light sheen on photos; each image gets its own entrance instead */
 .pic::after,.pic.show::after{display:none!important;animation:none!important}
@@ -1165,7 +1174,9 @@ let req=0;const run=()=>{req=0;if(!L.length)return;const nh=nv.offsetHeight,line
   else{const a=L[i].t.getBoundingClientRect().top,b=L[i+1].t.getBoundingClientRect().top;const p=Math.min(1,Math.max(0,(line-a)/Math.max(1,b-a)));x=posOf(L[i].a)+(posOf(L[i+1].a)-posOf(L[i].a))*p}
   nv.scrollLeft=Math.min(x,nv.scrollWidth-nv.clientWidth)}
  arrow()};
-const go=()=>{if(!req)req=requestAnimationFrame(run)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);nv.addEventListener('scroll',arrow,{passive:true});addEventListener('load',go);run();})();</script><script id="polish2js">(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go=()=>{if(!req)req=requestAnimationFrame(run)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);nv.addEventListener('scroll',arrow,{passive:true});addEventListener('load',go);run();})();</script><script id="railfixjs">(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{const li=e.target.closest('.fb');if(!li)return;
+if(e.isIntersecting)li.classList.add('in');else if(e.boundingClientRect.top>0)li.classList.remove('in')}),{threshold:.6});
+document.querySelectorAll('.fb>.fem').forEach(s=>io.observe(s));})();</script><script id="polish2js">(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nv=document.querySelector('nav.scroll');const setNav=()=>document.documentElement.style.setProperty('--navh',(nv&&getComputedStyle(nv).position==='sticky'?nv.offsetHeight:0)+'px');setNav();addEventListener('resize',setNav);
 let ly=scrollY;addEventListener('scroll',()=>{const rc=document.querySelector('.rc');if(!rc)return;const y=scrollY,narrow=innerWidth<1000,nearEnd=y<200||y+innerHeight>document.documentElement.scrollHeight-200;
  if(!narrow||rc.classList.contains('open')||nearEnd||y<ly-6)rc.classList.remove('away');else if(y>ly+6)rc.classList.add('away');ly=y},{passive:true});

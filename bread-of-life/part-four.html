@@ -600,7 +600,14 @@ html[data-light="5"]{color-scheme:light;--bg:#fbf1d6;--paper:#fff8e4;--sand:#f7e
 html[data-light] body,html[data-light] main,html[data-light] section,html[data-light] nav.scroll,html[data-light] footer,html[data-light] .recap>div{
  transition:background-color 1.2s ease,color 1.2s ease,border-color 1.2s ease}
 @media (prefers-reduced-motion:reduce){html[data-light] body,html[data-light] section,html[data-light] nav.scroll,html[data-light] footer{transition:none}}
+html[data-light] #fire .beat .txt{transition:background .45s,box-shadow .45s,border-color .45s}
 </style><style id="pinfire">
+.beat .srch h2{font-size:clamp(28px,3.2vw,40px);margin:0 0 8px}
+.beat .srch .intro{margin:0 0 18px}
+.beat .srcimg{display:block;width:100%;max-height:52vh;object-fit:cover;object-position:50% 14%;border-radius:10px;box-shadow:0 18px 36px -22px rgba(0,0,0,.6)}
+.beat .srccap{font:italic 15px/1.4 'Cormorant Garamond',Georgia,serif;opacity:.8;margin:8px 0 26px}
+#source{scroll-margin-top:calc(var(--navh,0px) + 40vh)}
+@media (min-width:1000px){#source{scroll-margin-top:var(--navh,0px)}}
 @media (max-width:999px){
  .scene[data-pin]{padding:0}
  .scene[data-pin] .stage{display:block!important;position:sticky;top:var(--navh,0px)!important;height:auto;z-index:3;
@@ -613,6 +620,7 @@ html[data-light] body,html[data-light] main,html[data-light] section,html[data-l
  .scene[data-pin] .beat{min-height:64vh;display:flex;flex-direction:column;justify-content:center;padding:0}
  .scene[data-pin] .beat:last-child{min-height:52vh}
  .scene[data-pin] .beat:not(.on)>.txt{opacity:.45}
+ .beat .srcimg{max-height:34vh}
 }
 </style><style id="polish2css">
 /* no light sheen on photos; each image gets its own entrance instead */
@@ -647,7 +655,7 @@ html[data-light] body,html[data-light] main,html[data-light] section,html[data-l
 @media (max-width:999px){.scene .stage{top:var(--navh,0px)!important}}
 /* narrow screens: the opening picture and "three medieval answers" were the same picture twice */
 @media (max-width:999px){.beat[data-s="med"] .m{display:none}}
-</style><style id="bgwcss">.bgw0{background-image:url(img/w/orthodoxy-800.webp)!important}@media (min-width:761px){.bgw0{background-image:url(img/w/orthodoxy-1600.webp)!important}}.bgw1{background-image:url(img/w/f-transfig-800.webp)!important}@media (min-width:761px){.bgw1{background-image:url(img/w/f-transfig-1600.webp)!important}}.bgw2{background-image:url(img/w/ladder-800.webp)!important}@media (min-width:761px){.bgw2{background-image:url(img/w/ladder-1600.webp)!important}}</style></head>
+</style><style id="bgwcss">.bgw0{background-image:url(img/w/orthodoxy-800.webp)!important}@media (min-width:761px){.bgw0{background-image:url(img/w/orthodoxy-1600.webp)!important}}.bgw1{background-image:url(img/w/ladder-800.webp)!important}@media (min-width:761px){.bgw1{background-image:url(img/w/ladder-1600.webp)!important}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -816,13 +824,11 @@ html[data-light] body,html[data-light] main,html[data-light] section,html[data-l
     <div class="beats">
       <div class="beat" data-s="iron"><div class="txt"><h3>Iron in the forge</h3><div class="when">The image</div><p>Leave a bar of iron in the fire. It glows, burns, lights and heats. It does what fire does. Yet it never stops being iron, and the fire never becomes metal. The two stay distinct, and they stay united.</p></div></div>
       <div class="beat" data-s="saint"><div class="txt"><h3>A person aflame</h3><div class="when">Theosis</div><p>The Fathers used this picture most of all for what God does in a human being. They called it <em><a href="#" role="button" class="tm" data-t="theosis">theosis</a></em>, becoming by grace what God is by nature. A person filled with God's energy begins to do what God does, to love, to forgive and to give light. He stays fully human, as the iron stays iron, and he never becomes God by nature. This is the goal the whole Christian life is aiming at.</p></div></div>
+      <div class="beat" data-s="christ" id="source"><div class="txt"><div class="srch"><h2>Where the fire comes from</h2><p class="intro">The fire reaches a human being through Christ. The same picture now runs in three steps, from his flesh, to the bread, to the people who eat it.</p><img class="srcimg" src="img/w/f-transfig-1600.webp" srcset="img/w/f-transfig-800.webp 800w, img/w/f-transfig-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="Icon of the Transfiguration, Christ in white glory on the mountain between Moses and Elijah, the apostles thrown to the ground below"><p class="srccap">The Transfiguration, attributed to Theophanes the Greek, about 1403. Tretyakov Gallery, Moscow.</p></div><h3>Christ's flesh, the first iron</h3><div class="when">Christ</div><p>Christ's humanity is the first iron placed in the fire. Filled with the energy of the Word, it heals with a touch, shines on Mount Tabor and rises incorrupt. The fire and the iron stay distinct and united, as Chalcedon said of Christ's two natures. Cyril said this flesh gives life because it is the Word's own flesh, burning with divine life.</p><p class="tq"><b>What makes it life-giving?</b>The Word's own energy, filling his flesh as fire fills iron.</p></div></div>
+      <div class="beat" data-s="bread"><div class="txt"><h3>The bread in the fire</h3><div class="when">The gifts</div><p>At every Liturgy the priest asks the Father to send down the Holy Spirit on the gifts. This prayer is the <em><a href="#" role="button" class="tm" data-t="epiclesis">epiclesis</a></em>. Schmemann stressed that the whole Liturgy of the gathered Church is the setting of the change.<sup class="fn"><a href="#n1" id="r1" data-n="1">1</a></sup> The bread and wine are changed, the Fathers say <em><a href="#" role="button" class="tm" data-t="transel">transelemented</a></em>, filled with Christ the way his body was transfigured. What the faithful receive is Christ's glorified, life-giving body. Gregory of Nyssa, Anastasius of Sinai, Maximus the Confessor and John of Damascus use this word, and the Fathers use it also for the resurrection body. Paul describes the dead rising in bodies that put on incorruption (<a href="#" role="button" class="vr" data-r="1 Corinthians 15:53">1 Corinthians 15:53</a>), and Peter speaks of becoming partakers of the divine nature (<a href="#" role="button" class="vr" data-r="2 Peter 1:4">2 Peter 1:4</a>). A risen body stays human and is transfigured, and in the same way the gifts stay what they are and are filled with Christ. The Church confesses the change and does not define its mechanism.</p><p class="tq"><b>Does the bread stay bread?</b>Yes, transfigured as a risen body is.</p></div></div>
+      <div class="beat" data-s="saint"><div class="txt"><h3>The fire passes on</h3><div class="when">You</div><p>We take the glowing iron into ourselves, and the fire spreads. This is how the theosis pictured above comes to us. In the Orthodox reading, this answers the question raised at the table, because what we receive is flesh full of divine life.</p></div></div>
     </div>
   </div>
-</section>
-<section id="source">
-  <div class="part col"><h2>Where the fire comes from</h2><p class="intro">The fire reaches a human being through Christ. The same picture now runs in three steps, from his flesh, to the bread, to the people who eat it.</p></div>
-  <figure class="icon" style="padding-top:10px"><div class="frame"><div class="bgw1" style="background-position:50% 16%;background-size:cover"></div></div><figcaption>The Transfiguration, attributed to Theophanes the Greek, about 1403. Tretyakov Gallery, Moscow.</figcaption></figure>
-  <div class="col"><h3 style="margin-top:42px">Christ's flesh, the first iron</h3><p>Christ's humanity is the first iron placed in the fire. Filled with the energy of the Word, it heals with a touch, shines on Mount Tabor and rises incorrupt. The fire and the iron stay distinct and united, as Chalcedon said of Christ's two natures. Cyril said this flesh gives life because it is the Word's own flesh, burning with divine life.</p><p class="tq"><b>What makes it life-giving?</b>The Word's own energy, filling his flesh as fire fills iron.</p><h3 style="margin-top:42px">The bread in the fire</h3><p>At every Liturgy the priest asks the Father to send down the Holy Spirit on the gifts. This prayer is the <em><a href="#" role="button" class="tm" data-t="epiclesis">epiclesis</a></em>. Schmemann stressed that the whole Liturgy of the gathered Church is the setting of the change.<sup class="fn"><a href="#n1" id="r1" data-n="1">1</a></sup> The bread and wine are changed, the Fathers say <em><a href="#" role="button" class="tm" data-t="transel">transelemented</a></em>, filled with Christ the way his body was transfigured. What the faithful receive is Christ's glorified, life-giving body. Gregory of Nyssa, Anastasius of Sinai, Maximus the Confessor and John of Damascus use this word, and the Fathers use it also for the resurrection body. Paul describes the dead rising in bodies that put on incorruption (<a href="#" role="button" class="vr" data-r="1 Corinthians 15:53">1 Corinthians 15:53</a>), and Peter speaks of becoming partakers of the divine nature (<a href="#" role="button" class="vr" data-r="2 Peter 1:4">2 Peter 1:4</a>). A risen body stays human and is transfigured, and in the same way the gifts stay what they are and are filled with Christ. The Church confesses the change and does not define its mechanism.</p><p class="tq"><b>Does the bread stay bread?</b>Yes, transfigured as a risen body is.</p><h3 style="margin-top:42px">The fire passes on</h3><p>We take the glowing iron into ourselves, and the fire spreads. This is how the theosis pictured above comes to us. In the Orthodox reading, this answers the question raised at the table, because what we receive is flesh full of divine life.</p></div>
 </section>
 <section id="blessing">
   <div class="part col"><h2>A blessing shows what things were made for</h2></div>
@@ -887,7 +893,7 @@ html[data-light] body,html[data-light] main,html[data-light] section,html[data-l
       <div class="beat" data-s="harv"><div class="txt"><h3>The saints</h3><div class="when">The evidence</div><p>The Orthodox Church points to the saints as proof that the fire works. Prayer, fasting, almsgiving and repentance prepare the ground to receive a gift no one can earn. In this picture the Eucharist is the sun and the ascetic life is the plough. Athanasius, in <em>On the Incarnation</em>, pointed to lives transformed by Christ as evidence that he had risen.</p></div></div>
     </div>
   </div>
-  <figure class="icon" style="padding-top:40px"><div class="frame"><div class="bgw2" style="background-position:50% 40%;background-size:118%"></div></div><figcaption>The Ladder of Divine Ascent, Monastery of St. Catherine, Sinai, 12th century.</figcaption></figure>
+  <figure class="icon" style="padding-top:40px"><div class="frame"><div class="bgw1" style="background-position:50% 40%;background-size:118%"></div></div><figcaption>The Ladder of Divine Ascent, Monastery of St. Catherine, Sinai, 12th century.</figcaption></figure>
   <div class="col" style="padding-block:48px clamp(72px,9vw,120px)">
     <p class="drop">That preparation is what St. John of Sinai, a seventh-century abbot of the monastery on Mount Sinai, set out in <em>The Ladder of Divine Ascent</em>. He pictured the Christian life as a ladder of thirty rungs, with Christ waiting at the top. In the icon some climb steadily, some are pulled down, and the angels and saints look on. Holiness is received at the chalice and grown into over a lifetime, rung by rung.</p>
   </div>
@@ -1311,7 +1317,7 @@ let q=0;const run=()=>{q=0;const st=W.querySelector('.wk-stage').getBoundingClie
  let best=0,bd=1e9;B.forEach((b,i)=>{const r=b.getBoundingClientRect();const d=r.top<=line&&r.bottom>=line?0:Math.min(Math.abs(r.top-line),Math.abs(r.bottom-line));if(d<bd){bd=d;best=i}});show(best)};
 addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(run)},{passive:true});addEventListener('resize',()=>{setTop();run()});setTop();run();})();</script><script id="light4js">(()=>{const H=document.documentElement;
 const MAP={partfour:0,tool:0,fire:1,source:2,blessing:2,whole:3,liturgy:3,soil:4,answer:5,answers:5,words:5,notes:5};
-const S=[...document.querySelectorAll('body section')].map(el=>{let k=el.id;if(!k){if(el.classList.contains('comm'))k='whole';else if(el.classList.contains('close')||el.classList.contains('film'))k='answer'}return[el,k in MAP?MAP[k]:null]}).filter(x=>x[1]!==null);
+const S=[...document.querySelectorAll('body section, #source')].map(el=>{let k=el.id;if(!k){if(el.classList.contains('comm'))k='whole';else if(el.classList.contains('close')||el.classList.contains('film'))k='answer'}return[el,k in MAP?MAP[k]:null]}).filter(x=>x[1]!==null);
 let cur=null,req=0;const run=()=>{req=0;
  if(H.classList.contains('hc')){if(cur!==null){H.removeAttribute('data-light');cur=null;dispatchEvent(new Event('lightchange'))}return}
  const line=innerHeight*.45;let v=0;for(const[el,n]of S){if(el.getBoundingClientRect().top<=line)v=n}

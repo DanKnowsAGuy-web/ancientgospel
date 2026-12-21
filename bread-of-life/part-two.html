@@ -487,10 +487,6 @@ section.xband{margin:0}
 /* small touches */
 .mvo::before,.mvo::after{transform:scaleX(0);transition:transform 1.4s cubic-bezier(.5,.1,.2,1) .2s}
 .mvo.op::before,.mvo.op::after{transform:scaleX(1)}
-.fbi{position:relative}
-.fbi::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 32%,rgba(255,214,150,.42) 48%,transparent 64%) 120% 0/300% 100% no-repeat;opacity:0;mix-blend-mode:screen;pointer-events:none}
-.fbi.lit::after{animation:csweep 2.8s ease-out forwards}
-@keyframes csweep{0%{opacity:0;background-position:120% 0}20%{opacity:1}100%{opacity:0;background-position:-30% 0}}
 .fa{background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size .9s ease}
 .fa.on{background-size:100% 2px}
 @media (max-width:760px){
@@ -532,6 +528,34 @@ nav.scroll{position:sticky;top:0;z-index:30}
 .film .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .film p.src{margin:18px 0 0;font:italic 19px "Cormorant Garamond",Georgia,serif;color:#cbbfa8}
 .film p.src a{color:#e0c486}
+</style><style id="polish2css">
+/* no light sheen on photos; each image gets its own entrance instead */
+.pic::after,.pic.show::after{display:none!important;animation:none!important}
+.js .fbi[data-fx] img{transition:transform 2.8s cubic-bezier(.16,1,.3,1),clip-path 1.5s cubic-bezier(.65,0,.35,1),filter 1.8s ease,opacity 1.2s ease}
+.js .fbi[data-fx="zoom"]:not(.fx) img{transform:scale(1.16)!important}
+.js .fbi[data-fx="pullout"] img{transition-duration:5s,1.5s,1.8s,1.2s}
+.js .fbi[data-fx="pullout"]:not(.fx) img{transform:scale(1.32)!important}
+.js .fbi[data-fx="pullout"].fx img{transform:scale(1.04)!important}
+.js .fbi[data-fx="panl"] img,.js .fbi[data-fx="panr"] img{transition-duration:6s,1.5s,1.8s,1.2s}
+.js .fbi[data-fx="panl"]:not(.fx) img{transform:scale(1.14) translateX(4%)!important}
+.js .fbi[data-fx="panl"].fx img{transform:scale(1.14) translateX(-3%)!important}
+.js .fbi[data-fx="panr"]:not(.fx) img{transform:scale(1.14) translateX(-4%)!important}
+.js .fbi[data-fx="panr"].fx img{transform:scale(1.14) translateX(3%)!important}
+.js .fbi[data-fx="wipe"]:not(.fx) img{clip-path:inset(0 100% 0 0)}
+.js .fbi[data-fx="wipe"].fx img{clip-path:inset(0 0 0 0)}
+.js .fbi[data-fx="focus"]:not(.fx) img{filter:blur(10px) brightness(.7) saturate(.6);transform:scale(1.06)!important}
+.js .fbi[data-fx="rise"]{transition:transform 1.4s cubic-bezier(.16,1,.3,1),opacity 1.2s ease}
+.js .fbi[data-fx="rise"]:not(.fx){transform:translateY(34px);opacity:0}
+@media (prefers-reduced-motion:reduce){.js .fbi[data-fx] img,.js .fbi[data-fx]{transition:none!important;transform:none!important;clip-path:none!important;filter:none!important;opacity:1!important}}
+/* headlines on the animated figures */
+.viz .vtitle{text-align:center;margin:2px 0 6px}
+.viz .vtitle b{display:block;font:600 clamp(21px,2.6vw,28px)/1.2 'Alegreya SC',Georgia,serif;letter-spacing:.03em;color:#3f2f4a}
+.viz .vtitle span{display:block;margin-top:4px;font:italic 17px/1.3 'Cormorant Garamond',Georgia,serif;color:#7d6a5a}
+.viz .vstep{position:relative;height:clamp(40px,5vw,52px);display:grid;place-items:center;margin-bottom:4px}
+.viz .vstep span{grid-area:1/1;font:italic 600 clamp(24px,3.2vw,34px)/1.1 'Cormorant Garamond',Georgia,serif;color:#7d2a2f;opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease;text-align:center}
+.viz .vstep span.on{opacity:1;transform:none}
+/* narrow screens: the opening picture and "three medieval answers" were the same picture twice */
+@media (max-width:999px){.beat[data-s="med"] .m{display:none}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -588,7 +612,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
   <div class="part col">
     <ol class="food">
 <li class="mvo"><div class="mvn">IV</div><h3>The bread that is his flesh</h3><p>The last movement arrives at the Last Supper and the Church's altar.</p>
-<figure class="viz" data-viz="conv" data-d="1.05" aria-label="Six patterns from Part One, the tree of life, Melchizedek's bread and wine, the Passover lamb, the covenant blood at Sinai, the manna and the bread of the Presence, gather into the bread and cup of the Last Supper.">
+<figure class="viz" data-viz="conv" data-d="1.05" aria-label="Six patterns from Part One, the tree of life, Melchizedek's bread and wine, the Passover lamb, the covenant blood at Sinai, the manna and the bread of the Presence, gather into the bread and cup of the Last Supper."><div class="vtitle"><b>The patterns of Part One gather at the Last Supper</b><span>Matthew 26:26-28</span></div>
 <svg viewBox="0 0 820 500" aria-hidden="true">
  <defs>
   <filter id="cvTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .2  0 0 0 .09 0"/></filter><filter id="cvSh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -625,7 +649,7 @@ nav.scroll{position:sticky;top:0;z-index:30}
 </svg>
 <div class="vleg cv"><div class="cv-l"><b>Tree of life</b></div><div class="cv-l"><b>Melchizedek</b></div><div class="cv-l"><b>Passover</b></div><div class="cv-l"><b>Sinai</b></div><div class="cv-l"><b>Manna</b></div><div class="cv-l"><b>Bread of the Presence</b></div></div>
 <div class="vq">"This is my body." "This is my blood."</div>
-<figcaption>The patterns of Part One gather at the Last Supper (Matthew 26:26-28).</figcaption>
+
 </figure></li>
 <li class="xband" data-xb aria-label="Take, eat; this is my body. Matthew 26:26"><div class="xb"><p class="xg" aria-hidden="true"><span class="ol" lang="grc" dir="ltr"><span class="w" style="--i:0">Λάβετε</span> <span class="w" style="--i:1">φάγετε·</span> <span class="w" style="--i:2">τοῦτό ἐστιν</span> <span class="w" style="--i:3">τὸ σῶμά μου.</span></span><span class="en"><span class="w" style="--i:0">Take,</span> <span class="w" style="--i:1">eat;</span> <span class="w" style="--i:2">this is</span> <span class="w" style="--i:3">my body.</span></span></p><p class="xref" aria-hidden="true">Matthew 26:26</p></div></li>
 <li class="fb"><figure class="fbn"><div class="fbi"><img src="img/b-chalice.jpg" alt="Christ and the apostles at the table of the Last Supper" loading="lazy" style="object-position:50% 55%"></div><figcaption>Master I.A.M. of Zwolle, <em>The Last Supper</em>, about 1485. Luke 22, Matthew 26, 1 Corinthians 10.</figcaption></figure><svg class="fem" viewBox="0 0 64 64" aria-hidden="true"><g><path pathLength="1" d="M18 10h28c0 16-6 24-14 24S18 26 18 10z"/><path pathLength="1" d="M32 34v14M22 54c0-4 4-6 10-6s10 2 10 6z"/><path pathLength="1" d="M24 22h16"/></g></svg><div><h3>The new covenant and communion</h3><p>Jesus chose the Passover for this meal. "With desire I have desired to eat this passover with you before I suffer" (<a href="#" role="button" class="vr" data-r="Luke 22:15">Luke 22:15</a>). Like Melchizedek, he took bread and wine, and he gave the bread as his body. Then he took the cup and said, "this is my blood of the new testament" (<a href="#" role="button" class="vr" data-r="Matthew 26:28">Matthew 26:28</a>), the words of Moses at Sinai, now spoken of himself. Like every <a href="#" role="button" class="tm" data-t="peace">peace offering</a>, the meal joined a <a href="#" role="button" class="tm" data-t="sacrifice">sacrifice</a> given to God with a meal shared in his presence. Saint Paul explains what the meal does. "The cup of blessing which we bless, is it not the communion of the blood of Christ?" (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:16">1 Corinthians 10:16</a>). The Greek word for communion is <em>koinonia</em>, a real sharing. In the ancient world, a sacrifice bound a family or a city to the power it worshipped. For that reason Paul warns that no one can drink "the cup of the Lord, and the cup of devils" (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:21">10:21</a>). The Eucharist binds the Church to Christ and makes many people one body (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:17">10:17</a>).</p><p class="tq"><b>Does the sign share the reality?</b>Paul calls the cup a communion in Christ's blood, a true sharing.</p></div></li>
@@ -864,10 +888,10 @@ if(!reduce){
   const size=()=>{const vw=innerWidth,vh=innerHeight,wide=vw>=1000;
     Z.forEach(z=>{const ar=z.img.naturalWidth?z.img.naturalWidth/z.img.naturalHeight:1.4;
       const cw=z.sp.parentNode.clientWidth;
-      let bw=wide?cw:vw-32,bh=bw/ar;const mh=vh*(wide?.76:.7);if(bh>mh){bh=mh;bw=bh*ar}
-      z.bw=bw;z.bh=bh;z.D=Math.round(vh*.42);
-      Object.assign(z.zs.style,{width:bw+'px',height:bh+'px'});z.sp.style.height=Math.round(bh+z.D)+'px'})};
-  const frame=()=>{const vh=innerHeight,T=innerWidth>=1000?84:14;
+      let bw=wide?cw:vw-32,bh=bw/ar;const mh=vh*(wide?.76:.5);if(bh>mh){bh=mh;bw=bh*ar}
+      z.bw=bw;z.bh=bh;z.D=Math.round(vh*(wide?.42:.3));
+      Object.assign(z.zs.style,{width:bw+'px',height:bh+'px',top:(wide?84:((document.querySelector('nav.scroll')||{}).offsetHeight||0)+12)+'px'});z.sp.style.height=Math.round(bh+z.D)+'px'})};
+  const navH=()=>((document.querySelector('nav.scroll')||{}).offsetHeight||0);const frame=()=>{const vh=innerHeight,T=innerWidth>=1000?84:navH()+12;
     const M=Z.map(z=>({z,st:z.sp.getBoundingClientRect().top,E:z.zs.getBoundingClientRect(),R:z.w.getBoundingClientRect()}));
     M.forEach(({z,st,E,R})=>{
       if(z.bh===0)return;
@@ -1017,7 +1041,7 @@ const RV=[];const reg=(el,cls,at,delay)=>RV.push({el,cls,at,delay:delay||0,t:0})
 document.querySelectorAll('[data-xb]').forEach(e=>reg(e,'x',.62,500));
 document.querySelectorAll('section.close').forEach(e=>reg(e,'x',.7,500));
 document.querySelectorAll('.mvo').forEach(e=>reg(e,'op',.85));
-document.querySelectorAll('.fbi').forEach(e=>reg(e,'lit',.7));
+
 document.querySelectorAll('p.drop').forEach(e=>reg(e,'gl',.8));document.querySelectorAll('p.fathers').forEach(p=>{const fs=[...p.querySelectorAll('.fa')];RV.push({el:p,at:.75,on:()=>fs.forEach((f,i)=>setTimeout(()=>p.classList.contains('fon')&&f.classList.add('on'),i*320)),off:()=>fs.forEach(f=>f.classList.remove('on')),cls:'fon',delay:0,t:0})});
 if(RM)RV.forEach(r=>{r.el.classList.add(r.cls);r.on&&r.on()});
 /* scroll-driven stages */
@@ -1040,5 +1064,16 @@ let tk=false;const frame=()=>{const vh=innerHeight;
   else if(t>vh&&(r.el.classList.contains(r.cls)||r.t)){clearTimeout(r.t);r.t=0;r.el.classList.remove(r.cls);r.off&&r.off()}});
  SC.forEach(s=>{const r=s.el.getBoundingClientRect();const p=RM?1:cl((vh*.5-r.top)/(r.height-vh*.5));s.f(p)});tk=false};
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);frame();
-})();</script></body>
+})();</script><script id="polish2js">(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FX=['zoom','wipe','panl','focus','pullout','rise','panr'];
+const B=[...document.querySelectorAll('.fbi')];B.forEach((e,i)=>e.dataset.fx=FX[i%FX.length]);
+const V=[...document.querySelectorAll('.viz')].filter(f=>f.querySelector('.vstep'));
+V.forEach(f=>{f._lit=[];f._legs=[...f.querySelectorAll('.vleg>div')];f._sp=[...f.querySelectorAll('.vstep span')]});
+let q=0;const run=()=>{q=0;const vh=innerHeight;
+ B.forEach(e=>{const t=e.getBoundingClientRect().top;if(RM||t<vh*.82)e.classList.add('fx');else if(t>vh)e.classList.remove('fx')});
+ V.forEach(f=>{const r=f.getBoundingClientRect();if(r.bottom<-80||r.top>vh+80)return;
+  f._legs.forEach((d,i)=>{const on=parseFloat(d.style.opacity||getComputedStyle(d).opacity)>.93,at=f._lit.indexOf(i);
+   if(on&&at<0)f._lit.push(i);else if(!on&&at>=0)f._lit.splice(at,1)});
+  const cur=f._lit.length?f._lit[f._lit.length-1]:-1;if(cur!==f._cur){f._cur=cur;f._sp.forEach((s,i)=>s.classList.toggle('on',i===cur))}})};
+addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(run)},{passive:true});addEventListener('resize',run);addEventListener('load',run);run();})();</script></body>
 </html>

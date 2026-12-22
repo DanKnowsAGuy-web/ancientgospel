@@ -656,7 +656,30 @@ html[data-light] #fire .beat .txt{transition:background .45s,box-shadow .45s,bor
 @media (max-width:999px){.scene .stage{top:var(--navh,0px)!important}}
 /* narrow screens: the opening picture and "three medieval answers" were the same picture twice */
 @media (max-width:999px){.beat[data-s="med"] .m{display:none}}
-</style><style id="bgwcss">.bgw0{background-image:url(img/w/orthodoxy-800.webp)!important}@media (min-width:761px){.bgw0{background-image:url(img/w/orthodoxy-1600.webp)!important}}.bgw1{background-image:url(img/w/ladder-800.webp)!important}@media (min-width:761px){.bgw1{background-image:url(img/w/ladder-1600.webp)!important}}</style></head>
+</style><style id="bgwcss">.bgw0{background-image:url(img/w/orthodoxy-800.webp)!important}@media (min-width:761px){.bgw0{background-image:url(img/w/orthodoxy-1600.webp)!important}}.bgw1{background-image:url(img/w/ladder-800.webp)!important}@media (min-width:761px){.bgw1{background-image:url(img/w/ladder-1600.webp)!important}}</style><style id="motioncss">
+.mgr{position:relative;margin:34px 0 40px;border-radius:14px;overflow:hidden;background:radial-gradient(90% 75% at 46% 46%,#2b1b17,#130c0d 82%);box-shadow:0 34px 60px -38px rgba(28,20,16,.7)}
+.mgr-st{position:relative;height:64vh;height:64svh;min-height:470px;max-height:760px}.mgr canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mgr .mgr-cap{text-shadow:0 2px 14px rgba(0,0,0,.7);position:absolute;left:0;right:0;bottom:6%;margin:0 auto;padding:0 20px;max-width:22em;text-align:center;font-style:italic;font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.22;color:#f3dfb6;opacity:0;text-wrap:balance}
+.mgr-cap small{display:block;margin-top:8px;font-size:18px;font-weight:500;color:#cdb48f}
+.mgr.flat .mgr-st{height:auto;min-height:0;padding:72px 0}.mgr.flat canvas{display:none}.mgr.flat .mgr-cap{position:static;opacity:1!important}
+@media print{.mgr canvas{display:none}.mgr-st{height:auto;min-height:0;padding:30px 0}.mgr .mgr-cap{position:static;opacity:1!important}}
+canvas.mgold{position:absolute;display:block;pointer-events:none;max-width:none}
+.mlad{max-width:640px!important}.mlad .frame img{display:block;width:100%;height:auto}
+canvas.mpal{-webkit-mask-image:linear-gradient(90deg,#000 56%,transparent 90%);mask-image:linear-gradient(90deg,#000 56%,transparent 90%)}
+#onebread h2{margin-top:0}
+#fire canvas.mfire{display:none;aspect-ratio:4/3;width:100%;margin:0 auto}#fire .plate.live canvas.mfire{display:block}#fire .plate.live svg{display:none!important}
+@media(max-width:999px){#fire canvas.mfire{width:min(100%,calc(38vh*4/3))}}
+html[data-light] #fire.mlit .beat .txt{transition:background-color .45s,box-shadow .45s,border-color .45s}
+html[data-light="1"] #fire.mlit .beat.on .txt,html[data-light="2"] #fire.mlit .beat.on .txt{background-image:radial-gradient(120% 90% at var(--gx,50%) var(--gy,-30%),rgba(255,140,50,calc(.28*var(--fl,.8))),transparent 70%)}
+@media(min-width:1000px){#fire{--gx:-25%;--gy:40%}}
+#answer{padding-top:0;background:var(--bg)!important}.mfin{height:185vh;position:relative;background:#120d18}.mfin-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(90% 70% at 50% 42%,#33203a,#120d18 78%)}
+.mfin-day{position:absolute;inset:0;--d:-60;-webkit-mask-image:radial-gradient(circle at 50% 42%,#000 calc(var(--d)*1%),transparent calc(var(--d)*1% + 42%));mask-image:radial-gradient(circle at 50% 42%,#000 calc(var(--d)*1%),transparent calc(var(--d)*1% + 42%));background:radial-gradient(70% 55% at 50% 42%,#fffdf2 0,#ffeab0 38%,#fbf1d6 80%)}
+.mfin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mfin .mfin-tx{position:absolute;left:0;right:0;bottom:5.5%;margin:auto;padding:0 22px;max-width:24em;text-align:center;opacity:0;font-style:italic;font-weight:600;font-size:clamp(25px,3.4vw,38px);line-height:1.2;color:#f6e3b8;text-wrap:balance}
+.mfin .mfin-tx.z{color:#3a1a26;font-style:normal;font-size:clamp(30px,4.4vw,50px);bottom:7%}.mfin-tx.z em{color:#8a5a0c}
+.mfin .fb{display:none}.mfin.flat{height:auto;padding:72px 0 40px;background:#fbf1d6}.mfin.flat .mfin-st{position:static;height:auto;background:none;display:grid;justify-items:center;gap:24px}.mfin.flat canvas,.mfin.flat .mfin-day,.mfin.flat .mfin-tx:not(.z){display:none}.mfin.flat .mfin-tx{position:static;opacity:1}.mfin.flat .fb{display:block;width:min(80vw,460px);border-radius:50%;box-shadow:0 0 0 10px #d6b062}
+.mfin-cr{font-style:italic;font-size:17px;color:var(--soft);text-align:center;margin:18px auto 44px}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -820,7 +843,7 @@ html[data-light] #fire .beat .txt{transition:background .45s,box-shadow .45s,bor
         <g><circle cx="300" cy="474" r="24" fill="url(#coal)"/><circle cx="346" cy="480" r="28" fill="url(#coal)"/><circle cx="398" cy="476" r="26" fill="url(#coal)"/><circle cx="450" cy="482" r="30" fill="url(#coal)"/><circle cx="500" cy="476" r="24" fill="url(#coal)"/></g>
         <rect x="240" y="490" width="320" height="22" fill="#120c0e"/>
         <g class="spk" fill="#ffd98f" opacity="0"></g>
-      </svg>
+      </svg><canvas class="mfire" role="img" aria-label="A forge with living flame. An iron bar heats from black to white, then a saint, Christ and the bread appear in the fire, and at last a row of candles is lit."></canvas>
     </div></div>
     <div class="beats">
       <div class="beat" data-s="iron"><div class="txt"><h3>Iron in the forge</h3><div class="when">The image</div><p>Leave a bar of iron in the fire. It glows, burns, lights and heats. It does what fire does. Yet it never stops being iron, and the fire never becomes metal. The two stay distinct, and they stay united.</p></div></div>
@@ -866,6 +889,10 @@ html[data-light] #fire .beat .txt{transition:background .45s,box-shadow .45s,bor
   <p class="fc">Fresco, Monastery of Saint George, Pološko, North Macedonia, fourteenth century</p>
  </div>
 </section>
+<section class="hard" id="onebread"><div class="col">
+<h2>Many grains, one loaf</h2>
+<p>Paul saw the whole Church in this gift. "For we being many are one bread, and one body: for we are all partakers of that one bread" (<a href="#" role="button" class="vr" data-r="1 Corinthians 10:17">1 Corinthians 10:17</a>). The <em>Didache</em>, the early church manual quoted in Part Two, prays with the same picture. Grain once scattered over the hills has been gathered into one, and the prayer asks God to gather his Church in the same way, from the ends of the earth.</p>
+<div class="mgr" data-shape="seal"><div class="mgr-st"><canvas aria-hidden="true"></canvas><p class="mgr-cap">This broken bread was scattered over the hills, and was gathered together and became one.<small>The Didache, chapter 9</small></p></div></div></div></section>
 <section id="soil" style="background:var(--sand)">
   <div class="part col">
     <h2>Why aren't there more saints?</h2>
@@ -894,18 +921,15 @@ html[data-light] #fire .beat .txt{transition:background .45s,box-shadow .45s,bor
       <div class="beat" data-s="harv"><div class="txt"><h3>The saints</h3><div class="when">The evidence</div><p>The Orthodox Church points to the saints as proof that the fire works. Prayer, fasting, almsgiving and repentance prepare the ground to receive a gift no one can earn. In this picture the Eucharist is the sun and the ascetic life is the plough. Athanasius, in <em>On the Incarnation</em>, pointed to lives transformed by Christ as evidence that he had risen.</p></div></div>
     </div>
   </div>
-  <figure class="icon" style="padding-top:40px"><div class="frame"><div class="bgw1" style="background-position:50% 40%;background-size:118%"></div></div><figcaption>The Ladder of Divine Ascent, Monastery of St. Catherine, Sinai, 12th century.</figcaption></figure>
+  <figure class="icon mlad" style="padding-top:40px"><div class="frame"><img src="img/w/ladder-1600.webp" srcset="img/w/ladder-800.webp 800w, img/w/ladder-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 640px" width="873" height="1250" alt="Icon of the Ladder of Divine Ascent. Monks climb toward Christ at the top right while dark spirits pull some of them down." loading="lazy"></div><figcaption>The Ladder of Divine Ascent, Monastery of St. Catherine, Sinai, 12th century.</figcaption></figure>
   <div class="col" style="padding-block:48px clamp(72px,9vw,120px)">
     <p class="drop">That preparation is what St. John of Sinai, a seventh-century abbot of the monastery on Mount Sinai, set out in <em>The Ladder of Divine Ascent</em>. He pictured the Christian life as a ladder of thirty rungs, with Christ waiting at the top. In the icon some climb steadily, some are pulled down, and the angels and saints look on. Holiness is received at the chalice and grown into over a lifetime, rung by rung.</p>
   </div>
 </section>
 <section class="thesis" id="answer">
   <div class="col">
-    <p class="big">Whose life fills the bread? <span>Christ's own.</span></p>
-<figure class="b2c" aria-label="A loaf of prosphora gives way to the face of Christ Pantocrator">
- <div class="st"><div class="disc"><img class="loaf" src="img/w/bol-loaf-1600.webp" srcset="img/w/bol-loaf-800.webp 800w, img/w/bol-loaf-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="" loading="lazy"><img class="panto" src="img/w/bol-panto-1600.webp" srcset="img/w/bol-panto-800.webp 800w, img/w/bol-panto-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" alt="" loading="lazy" style="opacity:0"><i class="bloom"></i></div>
- <figcaption>A loaf of prosphora, the bread offered at the Liturgy. Christ Pantocrator, Saint Catherine's Monastery, Sinai, sixth century.</figcaption></div>
-</figure>
+    </div><div class="mfin"><div class="mfin-st"><div class="mfin-day"></div><canvas role="img" aria-label="Thirty-six images from the essay break into thousands of tiles and gather into the face of Christ Pantocrator."></canvas><img class="fb" src="img/w/bol-panto-800.webp" alt="Christ Pantocrator, Sinai, sixth century" loading="lazy"><p class="mfin-tx">The garden, the altar, the manna, the table, the saints.</p><p class="mfin-tx z">Whose life fills the bread? <em>Christ's own.</em></p></div></div>
+<div class="col"><p class="mfin-cr">Christ Pantocrator, Saint Catherine's Monastery, Sinai, sixth century, made from pictures in all four parts.</p>
 
     <p>The Word filled his flesh as fire fills iron, and at every Liturgy the Holy Spirit makes the bread that flesh. This is why the first Christians could answer the charge of cannibalism. They did not eat a corpse. They received the living, risen Christ, who gives himself, stays whole, and changes the one who receives him.</p><p>The crowd at Capernaum asked how this man could give them his flesh to eat (<a href="#" role="button" class="vr" data-r="John 6:52">John 6:52</a>). The Church has never claimed to know how. From Ignatius to the Liturgy sung this Sunday, it has confessed whose flesh it is and whose life fills it. Jesus' answer to that crowd still stands at every altar, "he that eateth of this bread shall live for ever" (<a href="#" role="button" class="vr" data-r="John 6:58">John 6:58</a>).</p>
   </div>
@@ -1160,7 +1184,7 @@ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(t
 addEventListener('resize',tick);tick();
 }
 </script>
-<script id="fnjs">(()=>{const GL={"sacrifice": ["Sacrifice", "", "An offering given to God. In Scripture most sacrifices were food, and many ended in a meal eaten before God."], "eucharist": ["Eucharist", "\u0395\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03af\u03b1", "Greek for thanksgiving. The Church's name for the Lord's Supper, also called Holy Communion."], "incarnation": ["Incarnation", "", "God the Son taking on a full human nature, body and soul, as Jesus of Nazareth."], "nature": ["Nature", "", "What something is. Christ has two natures, divine and human, united in one person without being blended or divided."], "nestorius": ["Nestorius", "", "Archbishop of Constantinople, who so separated Christ's divinity and humanity that they seemed to be two subjects. The Council of Ephesus condemned this view in 431."], "eutyches": ["Eutyches", "", "A monk of Constantinople, who taught that Christ's humanity was absorbed into his divinity. The Council of Chalcedon condemned this blending of the natures in 451."], "real": ["Real presence", "", "The belief that Christ's body and blood are truly present in the Eucharist, and not only signified."], "essence": ["Essence", "\u039f\u1f50\u03c3\u03af\u03b1", "What God is in himself. Orthodox teaching holds that no creature can ever know or share it."], "energies": ["Energies", "\u1f18\u03bd\u03ad\u03c1\u03b3\u03b5\u03b9\u03b1\u03b9", "God's uncreated life shared with creation. Truly God, yet not the divine essence."], "grace": ["Sanctifying grace", "", "In Catholic teaching, a created gift by which the soul comes to share in God's life."], "theosis": ["Theosis", "\u0398\u03ad\u03c9\u03c3\u03b9\u03c2", "Humanity filled with divine life without ceasing to be human. Orthodox teaching names this as the purpose of the Incarnation and of Communion."], "epiclesis": ["Epiclesis", "\u1f18\u03c0\u03af\u03ba\u03bb\u03b7\u03c3\u03b9\u03c2", "The prayer asking the Father to send the Holy Spirit upon the people and upon the gifts."], "transel": ["Transelementation", "\u039c\u03b5\u03c4\u03b1\u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03c9\u03c3\u03b9\u03c2", "The Fathers' word for the change in the gifts. Gregory of Nyssa uses it also for the bodies of the risen."], "school": ["School theology", "", "The academic theology of the medieval and later schools, which explained doctrine with the categories of philosophy."]};const V={"1 Corinthians 15:53": "For the perishable must be clothed with the imperishable, and the mortal with immortality.", "2 Peter 1:4": "Through these He has given us His precious and magnificent promises, so that through them you may become partakers of the divine nature, now that you have escaped the corruption in the world caused by evil desires.", "2 Kings 13:21": "Once, as the Israelites were burying a man, suddenly they saw a band of raiders, so they threw the man\u2019s body into Elisha\u2019s tomb. And as soon as his body touched the bones of Elisha, the man was revived and stood up on his feet.", "Acts 19:12": "so that even handkerchiefs and aprons that had touched him were brought to the sick, and the diseases and evil spirits left them.", "John 6:52": "At this, the Jews began to argue among themselves, \u201cHow can this man give us His flesh to eat?\u201d", "John 6:58": "This is the bread that came down from heaven. Unlike your fathers, who ate the manna and died, the one who eats this bread will live forever.\u201d", "John 6:63": "The Spirit gives life; the flesh profits nothing. The words I speak to you are spirit and they are life.", "1 Corinthians 11:29": "For anyone who eats and drinks unworthily, without recognizing the body of the Lord, eats and drinks judgment on himself."};const pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-live','polite');document.body.appendChild(pop);let cur=null;
+<script id="fnjs">(()=>{const GL={"sacrifice": ["Sacrifice", "", "An offering given to God. In Scripture most sacrifices were food, and many ended in a meal eaten before God."], "eucharist": ["Eucharist", "\u0395\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4\u03af\u03b1", "Greek for thanksgiving. The Church's name for the Lord's Supper, also called Holy Communion."], "incarnation": ["Incarnation", "", "God the Son taking on a full human nature, body and soul, as Jesus of Nazareth."], "nature": ["Nature", "", "What something is. Christ has two natures, divine and human, united in one person without being blended or divided."], "nestorius": ["Nestorius", "", "Archbishop of Constantinople, who so separated Christ's divinity and humanity that they seemed to be two subjects. The Council of Ephesus condemned this view in 431."], "eutyches": ["Eutyches", "", "A monk of Constantinople, who taught that Christ's humanity was absorbed into his divinity. The Council of Chalcedon condemned this blending of the natures in 451."], "real": ["Real presence", "", "The belief that Christ's body and blood are truly present in the Eucharist, and not only signified."], "essence": ["Essence", "\u039f\u1f50\u03c3\u03af\u03b1", "What God is in himself. Orthodox teaching holds that no creature can ever know or share it."], "energies": ["Energies", "\u1f18\u03bd\u03ad\u03c1\u03b3\u03b5\u03b9\u03b1\u03b9", "God's uncreated life shared with creation. Truly God, yet not the divine essence."], "grace": ["Sanctifying grace", "", "In Catholic teaching, a created gift by which the soul comes to share in God's life."], "theosis": ["Theosis", "\u0398\u03ad\u03c9\u03c3\u03b9\u03c2", "Humanity filled with divine life without ceasing to be human. Orthodox teaching names this as the purpose of the Incarnation and of Communion."], "epiclesis": ["Epiclesis", "\u1f18\u03c0\u03af\u03ba\u03bb\u03b7\u03c3\u03b9\u03c2", "The prayer asking the Father to send the Holy Spirit upon the people and upon the gifts."], "transel": ["Transelementation", "\u039c\u03b5\u03c4\u03b1\u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03c9\u03c3\u03b9\u03c2", "The Fathers' word for the change in the gifts. Gregory of Nyssa uses it also for the bodies of the risen."], "school": ["School theology", "", "The academic theology of the medieval and later schools, which explained doctrine with the categories of philosophy."]};const V={"1 Corinthians 15:53": "For the perishable must be clothed with the imperishable, and the mortal with immortality.", "1 Corinthians 10:17": "Because there is one loaf, we who are many are one body; for we all partake of the one loaf.", "2 Peter 1:4": "Through these He has given us His precious and magnificent promises, so that through them you may become partakers of the divine nature, now that you have escaped the corruption in the world caused by evil desires.", "2 Kings 13:21": "Once, as the Israelites were burying a man, suddenly they saw a band of raiders, so they threw the man\u2019s body into Elisha\u2019s tomb. And as soon as his body touched the bones of Elisha, the man was revived and stood up on his feet.", "Acts 19:12": "so that even handkerchiefs and aprons that had touched him were brought to the sick, and the diseases and evil spirits left them.", "John 6:52": "At this, the Jews began to argue among themselves, \u201cHow can this man give us His flesh to eat?\u201d", "John 6:58": "This is the bread that came down from heaven. Unlike your fathers, who ate the manna and died, the one who eats this bread will live forever.\u201d", "John 6:63": "The Spirit gives life; the flesh profits nothing. The words I speak to you are spirit and they are life.", "1 Corinthians 11:29": "For anyone who eats and drinks unworthily, without recognizing the body of the Lord, eats and drinks judgment on himself."};const pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-live','polite');document.body.appendChild(pop);let cur=null;
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function verses(r){const m=r.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);if(!m)return '';const a=+m[3],b=+(m[4]||m[3]);let o=[];for(let v=a;v<=b;v++){const t=V[m[1]+' '+m[2]+':'+v];if(t)o.push((b>a?'<sup>'+v+'</sup>':'')+esc(t));}return '<p>'+o.join(' ')+'</p>';}
 function close(){pop.classList.remove('show');if(cur){cur.classList.remove('on');cur.setAttribute('aria-expanded','false');}cur=null;}
@@ -1313,7 +1337,7 @@ Dt.forEach((d,i)=>d.querySelector('button').addEventListener('click',()=>{const 
 let q=0;const run=()=>{q=0;const st=W.querySelector('.wk-stage').getBoundingClientRect();const line=innerWidth>=1000?innerHeight*.5:st.bottom+innerHeight*.18;
  let best=0,bd=1e9;B.forEach((b,i)=>{const r=b.getBoundingClientRect();const d=r.top<=line&&r.bottom>=line?0:Math.min(Math.abs(r.top-line),Math.abs(r.bottom-line));if(d<bd){bd=d;best=i}});show(best)};
 addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(run)},{passive:true});addEventListener('resize',()=>{setTop();run()});setTop();run();})();</script><script id="light4js">(()=>{const H=document.documentElement;
-const MAP={partfour:0,tool:0,fire:1,source:2,blessing:2,whole:3,liturgy:3,soil:4,answer:5,answers:5,words:5,notes:5};
+const MAP={partfour:0,tool:0,fire:1,source:2,blessing:2,whole:3,liturgy:3,onebread:3,soil:4,answer:5,answers:5,words:5,notes:5};
 const S=[...document.querySelectorAll('body section, #source')].map(el=>{let k=el.id;if(!k){if(el.classList.contains('comm'))k='whole';else if(el.classList.contains('close')||el.classList.contains('film'))k='answer'}return[el,k in MAP?MAP[k]:null]}).filter(x=>x[1]!==null);
 let cur=null,req=0;const run=()=>{req=0;
  if(H.classList.contains('hc')){if(cur!==null){H.removeAttribute('data-light');cur=null;dispatchEvent(new Event('lightchange'))}return}
@@ -1321,7 +1345,7 @@ let cur=null,req=0;const run=()=>{req=0;
  if(v!==cur){cur=v;H.dataset.light=v;dispatchEvent(new Event('lightchange'))}};
 const go=()=>{if(!req)req=requestAnimationFrame(run)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);
 new MutationObserver(go).observe(H,{attributes:true,attributeFilter:['class']});run();})();</script><script id="navfjs">(()=>{const nv=document.querySelector('nav.scroll');if(!nv)return;
-const more=document.createElement('button');more.className='nvm';more.type='button';more.setAttribute('aria-label','More sections');more.textContent='\u00bb';nv.appendChild(more);const tint=()=>{let c=getComputedStyle(nv).backgroundColor;if(!c||c==='rgba(0, 0, 0, 0)'||c==='transparent')c=getComputedStyle(document.body).backgroundColor;more.style.background=`linear-gradient(90deg,transparent,${c} 45%)`};const pad=()=>{more.style.right=-parseFloat(getComputedStyle(nv).paddingRight||0)+'px'};pad();addEventListener('resize',pad);tint();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',tint);addEventListener('lightchange',()=>{tint();setTimeout(tint,1300)});
+const more=document.createElement('button');more.className='nvm';more.type='button';more.setAttribute('aria-label','More sections');more.textContent='\u00bb';nv.appendChild(more);const tint=()=>{let c=getComputedStyle(nv).backgroundColor;if(!c||c==='rgba(0, 0, 0, 0)'||c==='transparent')c=getComputedStyle(document.body).backgroundColor;more.style.background=`linear-gradient(90deg,transparent,${c} 45%)`};const pad=()=>{more.style.right=-parseFloat(getComputedStyle(nv).paddingRight||0)+'px'};pad();addEventListener('resize',pad);tint();nv.addEventListener('transitionend',e=>{if(e.target===nv)tint()});addEventListener('lightchange',()=>{setTimeout(tint,60);setTimeout(tint,1350)});setTimeout(tint,1400);matchMedia('(prefers-color-scheme: dark)').addEventListener('change',tint);
 const L=[...nv.querySelectorAll('a[href^="#"]')].map(a=>({a,t:document.getElementById(a.getAttribute('href').slice(1))})).filter(x=>x.t);
 let user=0;const mark=()=>{user=Date.now()};nv.addEventListener('touchstart',mark,{passive:true});nv.addEventListener('wheel',mark,{passive:true});nv.addEventListener('pointerdown',mark);
 more.addEventListener('click',e=>{e.preventDefault();mark();nv.scrollTo({left:nv.scrollLeft+nv.clientWidth*.6,behavior:'smooth'})});
@@ -1351,5 +1375,270 @@ let q=0;const run=()=>{q=0;const vh=innerHeight;
   f._legs.forEach((d,i)=>{const on=parseFloat(d.style.opacity||getComputedStyle(d).opacity)>.93,at=f._lit.indexOf(i);
    if(on&&at<0)f._lit.push(i);else if(!on&&at>=0)f._lit.splice(at,1)});
   const cur=f._lit.length?f._lit[f._lit.length-1]:-1;if(cur!==f._cur){f._cur=cur;f._sp.forEach((s,i)=>s.classList.toggle('on',i===cur))}})};
-addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(run)},{passive:true});addEventListener('resize',run);addEventListener('load',run);run();})();</script></body>
+addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(run)},{passive:true});addEventListener('resize',run);addEventListener('load',run);run();})();</script><script id="motionjs">(()=>{const BL=(()=>{const cl=(x,a=0,b=1)=>x<a?a:x>b?b:x,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const load=u=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=u});
+const prog=(vs,fs,gl)=>{const p=gl.createProgram();[[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]].forEach(([t,s])=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(p,o)});gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+ const u={},n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(p,i).name.replace('[0]','');u[a]=gl.getUniformLocation(p,a)}return{p,u}};
+const tex=(gl,img,unit,mip)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);if(mip)gl.generateMipmap(gl.TEXTURE_2D);return t};
+// one clock: draws only what is on screen, and starts loading a screen and a half ahead
+const near=(el,on,m='150%')=>{const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();on()}},{rootMargin:m+' 0px'});o.observe(el)};
+const J=[];let run=0;const tick=t=>{let any=0;J.forEach(j=>{if(j.v){any=1;j.f(t/1000)}});run=any;if(any)requestAnimationFrame(tick)};
+const loop=(el,f)=>{const j={v:0,f};J.push(j);new IntersectionObserver(e=>{j.v=e[e.length-1].isIntersecting;if(j.v&&!run){run=1;requestAnimationFrame(tick)}},{rootMargin:'10% 0px'}).observe(el)};
+const sc=el=>{const r=el.getBoundingClientRect();return cl(-r.top/Math.max(1,r.height-innerHeight))};
+// plays by the clock once a scene arrives, runs back when the reader scrolls up past it
+const play=(el,dur,at=.45,min)=>{let p=0,l=0;return t=>{const dt=l?Math.min(.05,t-l):0;l=t;const r=el.getBoundingClientRect(),h=innerHeight;if(r.bottom<h*.3)p=1;else if(r.top<h*at)p=Math.min(1,p+dt/dur);else if(r.top>h*(at+.22))p=Math.max(0,p-dt*2.6/dur);if(min)p=Math.max(p,min());return p}};
+return{cl,ss,still,load,prog,tex,near,loop,sc,play}})();
+
+BL.finale=async(sec,base)=>{const{cl,ss,load,prog,tex,loop,sc}=BL,cv=sec.querySelector('canvas'),st=sec.querySelector('.mfin-st');
+const gl=!BL.still&&cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true});if(!gl){sec.classList.add('flat');return}
+let A,P,T;try{[A,P,T]=await Promise.all([load(base+'atlas.webp'),load(base+'bol-panto.webp'),fetch(base+'tiles.json').then(r=>r.json())])}catch(e){sec.classList.add('flat');return}
+const VS=`#version 300 es
+precision highp float;in vec2 c;in vec2 uvA;in vec2 st;in vec2 gd;in vec4 sd;in vec3 avg;
+uniform vec2 R;uniform float S,E,uIn,uFly,uFlip,uRef,T,cy;out vec2 q;out vec2 vA;out vec2 vG;out vec3 vAvg;out vec3 N;out float tn,al,fl,ring;
+mat3 rot(vec3 a,float t){float s=sin(t),k=cos(t),o=1.-k;return mat3(o*a.x*a.x+k,o*a.x*a.y+a.z*s,o*a.z*a.x-a.y*s,o*a.x*a.y-a.z*s,o*a.y*a.y+k,o*a.y*a.z+a.x*s,o*a.z*a.x+a.y*s,o*a.y*a.z-a.x*s,o*a.z*a.z+k);}
+void main(){vec2 pic=floor(uvA/12.);float pi=pic.y*6.+pic.x;float h=fract(sin(pi*12.99)*43758.5);
+ float en=smoothstep(0.,1.,clamp(uIn*1.9-h*.9,0.,1.));
+ float k=clamp(uFly*1.75-(h*.45+sd.x*.3),0.,1.);float e=k*k*k*(k*(k*6.-15.)+10.);float arc=sin(3.14159*e);
+ vec2 g=(gd-35.5);float r=length(g)/40.6;ring=step(36.,length(g));
+ vec2 a=st;a.y+=(1.-en)*(.25+h*.3)*R.y+sin(T*.5+pi)*3.*(1.-e);vec2 b=g*E+vec2(0.,cy);
+ float th=sd.y*6.2832+e*2.6;vec2 p=mix(a,b,e)+vec2(cos(th),sin(th))*arc*(.12+.3*sd.z)*min(R.x,R.y);
+ float z=arc*(sd.w-.25)*900.-(1.-en)*500.;
+ float w=clamp(uFlip*1.7-(r*.7),0.,1.);w=w*w*(3.-2.*w);fl=w;z+=sin(3.14159*w)*70.;
+ vec3 ax=normalize(vec3(cos(sd.y*40.),sin(sd.y*40.),.25));
+ mat3 M=rot(ax,6.28318*floor(1.+2.*sd.z)*e)*rot(vec3(0.,1.,0.),3.14159*w);
+ vec2 cc=c;float sz=mix(S,E,e)*mix(1.,mix(.93,1.012,uRef),smoothstep(.6,1.,e));
+ vec3 v=M*vec3(cc*sz,0.);N=M*vec3(0.,0.,1.);
+ float F=1500.;float s=F/(F-(z+v.z));vec2 o=(p+v.xy)*s;
+ gl_Position=vec4(o.x/(R.x*.5),-o.y/(R.y*.5),-z/4000.,1.);
+ q=c+.5;if(w>.5)q.x=1.-q.x;vA=uvA;vG=gd;vAvg=avg;tn=smoothstep(.45,.98,e);al=en;}`;
+const FS=`#version 300 es
+precision highp float;in vec2 q;in vec2 vA;in vec2 vG;in vec3 vAvg;in vec3 N;in float tn,al,fl,ring;uniform sampler2D A,P;uniform float uRef,uFlip,T,glow;out vec4 O;
+void main(){vec3 f=texture(A,(vA+q*.94+.03)/72.).rgb;vec2 m=(vG+.5)/72.;vec2 d=(vG+q)/72.;
+ vec3 av=textureLod(P,m,3.7).rgb;vec3 rf=texture(P,d).rgb;
+ float hs=fract(sin(dot(vG,vec2(12.9,78.2)))*43758.5);
+ if(ring>.5){av=mix(vec3(.62,.43,.16),vec3(.95,.74,.34),hs);rf=av;}
+ vec3 det=f-vAvg;vec3 mo=clamp(av+det*.42,0.,1.);float rr=ring>.5?0.:mix(.55,1.,uRef);vec3 col=mix(f,mix(mo,rf,rr),tn);
+ vec3 n=normalize(N);float nl=.62+.5*abs(n.z);col*=mix(1.,nl,step(.001,1.-abs(n.z)));
+ float g=pow(abs(dot(n,normalize(vec3(.5,.35,.8)))),28.);col+=vec3(1.,.8,.45)*g*.55*(1.-abs(n.z*n.z*n.z*n.z));
+ float tw=pow(max(0.,sin(T*1.1+hs*60.+vG.x*.21-vG.y*.13)),24.);col+=vec3(1.,.86,.55)*tw*(ring>.5?.75:.10*(1.-uRef))*tn;
+ vec2 ed=min(q,1.-q);float b=smoothstep(0.,.1,min(ed.x,ed.y));col*=mix(1.,mix(.72,1.,b),tn*(ring>.5?1.:1.-uRef));
+ col+=vec3(1.,.8,.45)*glow*(ring>.5?.25:.0);
+ O=vec4(col,1.)*al;}`;
+const{p,u}=prog(VS,FS,gl);gl.useProgram(p);tex(gl,A,0,1);tex(gl,P,2,1);gl.uniform1i(u.A,0);gl.uniform1i(u.P,2);
+const n=5184,buf=(name,data,size,div)=>{const b=gl.createBuffer(),l=gl.getAttribLocation(p,name);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);if(l>=0){gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,size,gl.FLOAT,false,0,0);gl.vertexAttribDivisor(l,div)}return b};
+buf('c',new Float32Array([-.5,-.5,.5,-.5,-.5,.5,.5,.5]),2,0);
+let s=9;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const uvA=new Float32Array(n*2),gd=new Float32Array(n*2),sd=new Float32Array(n*4),av=new Float32Array(n*3),ST=new Float32Array(n*2);
+for(let i=0;i<n;i++){uvA[i*2]=i%72;uvA[i*2+1]=i/72|0;gd[i*2]=T.g[i*2]-8;gd[i*2+1]=T.g[i*2+1]-8;for(let j=0;j<4;j++)sd[i*4+j]=rnd();for(let j=0;j<3;j++)av[i*3+j]=T.avg[i*3+j]/255}
+buf('uvA',uvA,2,1);buf('gd',gd,2,1);buf('sd',sd,4,1);buf('avg',av,3,1);const bs=buf('st',ST,2,1);
+let W=0,H=0,S=1,E=1,cy=0;const size=()=>{const w=st.clientWidth,h=st.clientHeight;if(w===W&&Math.abs(h-H)<2)return;W=w;H=h;const d=Math.min(devicePixelRatio||1,W>1100?1.5:2);cv.width=W*d;cv.height=H*d;gl.viewport(0,0,cv.width,cv.height);
+ let best=0,co=6;[4,6,9].forEach(c=>{const z=Math.min(W/c,(H*.8)/(36/c));if(z>best){best=z;co=c}});const cell=best*.98,pic=cell*.86;S=pic/12;
+ const ro=36/co;for(let i=0;i<n;i++){const x=i%72,y=i/72|0,pi=(y/12|0)*6+(x/12|0);const o=(pi*17)%36;ST[i*2]=((o%co)-(co-1)/2)*cell+((x%12)-5.5)*S;ST[i*2+1]=((o/co|0)-(ro-1)/2)*cell+((y%12)-5.5)*S-H*.035}
+ gl.bindBuffer(gl.ARRAY_BUFFER,bs);gl.bufferData(gl.ARRAY_BUFFER,ST,gl.DYNAMIC_DRAW);
+ E=Math.min(W*.92,H*.66)/81.5;cy=-H*.07;gl.uniform2f(u.R,W,H);gl.uniform1f(u.S,S);gl.uniform1f(u.E,E);gl.uniform1f(u.cy,cy)};
+gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
+const KT=[0,2.2,6.6,8],KX=[0,.2,.72,1],hold=BL.play(sec,8,.35,()=>{const g=sc(sec);let i=0;while(i<2&&KX[i+1]<g)i++;return(KT[i]+(KT[i+1]-KT[i])*cl((g-KX[i])/(KX[i+1]-KX[i])))/8});let x=0;const tx=[...sec.querySelectorAll('.mfin-tx')],day=sec.querySelector('.mfin-day');
+const draw=t=>{size();{const q=hold(t)*8;let i=0;while(i<2&&KT[i+1]<q)i++;const g=KX[i]+(KX[i+1]-KX[i])*cl((q-KT[i])/(KT[i+1]-KT[i]));x+=(g-x)*.2;if(Math.abs(g-x)<.0004)x=g}
+ const v=(a,b)=>cl((x-a)/(b-a)),fl=1,rf=ss(.70,.9,x);
+ gl.uniform1f(u.uIn,v(-.02,.12));gl.uniform1f(u.uFly,v(.2,.72));gl.uniform1f(u.uFlip,fl);gl.uniform1f(u.uRef,rf);gl.uniform1f(u.T,t%600);gl.uniform1f(u.glow,rf);
+ gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,n);
+ day.style.setProperty('--d',(-60+190*ss(.56,.95,x)).toFixed(1));sec.classList.toggle('lit',x>.74);
+ [[.03,.22],[.84,2]].forEach(([a,b],i)=>{tx[i].style.opacity=ss(a,a+.035,x)*(1-ss(b-.035,b,x));tx[i].style.transform=`translateY(${(1-ss(a,a+.05,x))*16}px)`})};
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();sec.classList.add('flat')});
+sec.classList.add('live');loop(sec,draw)};
+
+// One small GPU surface lights every icon in turn, so any number of icons costs one context.
+BL.gold=(()=>{let G=null;const init=()=>{const c=document.createElement('canvas'),gl=c.getContext('webgl2',{premultipliedAlpha:true,preserveDrawingBuffer:true});if(!gl)return null;
+const{p,u}=BL.prog(`#version 300 es
+in vec2 a;out vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}`,`#version 300 es
+precision highp float;in vec2 v;uniform sampler2D I,M;uniform vec2 px,L;uniform float T,K,asp;out vec4 O;
+float h2(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float lu(vec2 p){return dot(texture(I,p).rgb,vec3(.3,.59,.11));}
+void main(){float m=texture(M,v).r;
+ vec2 d=px*1.4;vec2 g=vec2(lu(v+vec2(d.x,0.))-lu(v-vec2(d.x,0.)),lu(v+vec2(0.,d.y))-lu(v-vec2(0.,d.y)));
+ vec2 q=v*vec2(1.,asp);vec2 c1=floor(q*230.),c2=floor(q*22.);                       // leaf grain, and the squares of beaten leaf
+ vec2 n=g*2.4+(vec2(h2(c1),h2(c1+7.))-.5)*.34+(vec2(h2(c2),h2(c2+3.))-.5)*.10;
+ vec2 to=(L-v)*vec2(1.,asp);float d2=dot(to,to);vec3 N=normalize(vec3(n,1.)),H=normalize(vec3(to*1.05,1.));
+ float s=pow(max(dot(N,H),0.),40.),w=exp(-d2*2.2);
+ float sp=pow(max(dot(normalize(vec3(n*2.2,1.)),normalize(vec3(to*1.8,1.))),0.),200.);
+ vec3 im=texture(I,v).rgb;                                   // one even candle on the whole panel, faces and figures included
+ float a=(1.-w)*.46*K;vec3 lit=im*w*.16*K*vec3(1.,.90,.70);
+ vec3 gold=mix(vec3(1.,.72,.28),vec3(1.,.95,.78),clamp(s*.7+sp,0.,1.));
+ O=vec4(lit+gold*(s*.50+w*.12+sp*1.3*w)*m*K+vec3(.17,.085,.035)*a,a);}`,gl);
+gl.useProgram(p);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const l=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);gl.uniform1i(u.I,0);gl.uniform1i(u.M,1);return{c,gl,u}};
+return(host,mask,o)=>{if(BL.still)return;BL.near(host,async()=>{if(G===null)G=init()||0;if(!G)return;let I,M;try{[I,M]=await Promise.all([BL.load(o.src),BL.load(mask)])}catch(e){return}
+ const{c,gl,u}=G,ti=BL.tex(gl,I,0),tm=BL.tex(gl,M,1),cv=document.createElement('canvas');cv.className='mgold '+(o.cls||'');cv.setAttribute('aria-hidden','true');host.appendChild(cv);const x=cv.getContext('2d'),asp=I.height/I.width;
+ let cur=null,B=null,hw=0,hh=0;BL.loop(host,t=>{if(o.on&&!o.on())return;const W=host.clientWidth,H=host.clientHeight;if(!W||!H)return;
+  if(Math.abs(W-hw)>1||Math.abs(H-hh)>1){hw=W;hh=H;B=o.box(W,H,asp);cv.style.cssText=`left:${B[0]}px;top:${B[1]}px;width:${B[2]}px;height:${B[3]}px`;const w=Math.min(1000,Math.round(B[2]*Math.min(devicePixelRatio||1,1.6)));cv.width=w;cv.height=Math.round(w*asp)}
+  const p=o.prog();cur=cur===null?p:cur+(p-cur)*.12;const fk=1+.05*Math.sin(t*7.3)*Math.sin(t*3.1)+.03*Math.sin(t*13);
+  const x0=Math.max(0,-B[0])/B[2],x1=Math.min(B[2],W-B[0])/B[2],y0=Math.max(0,-B[1])/B[3],y1=Math.min(B[3],H-B[1])/B[3];
+  if(c.width!==cv.width||c.height!==cv.height){c.width=cv.width;c.height=cv.height}gl.viewport(0,0,c.width,c.height);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,ti);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tm);
+  gl.uniform2f(u.px,1/cv.width,1/cv.height);gl.uniform1f(u.asp,asp);gl.uniform1f(u.T,t%600);gl.uniform1f(u.K,fk*(o.k||1));
+  gl.uniform2f(u.L,x0+(x1-x0)*(.22+.56*cur)+.012*Math.sin(t*1.7),y0+(y1-y0)*(.03+.94*cur)+.01*Math.sin(t*2.3));
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);x.clearRect(0,0,cv.width,cv.height);x.drawImage(c,0,0)})},'60%')}})();
+
+// state() returns {heat:0..1, step:'iron'|'saint'|'christ'|'bread'|'you'}
+BL.fire=async(host,base,state,onlight)=>{const cv=host.querySelector('canvas'),gl=!BL.still&&cv.getContext('webgl2',{alpha:false,antialias:false});if(!gl){host.classList.add('flat');return}
+let I;try{I=await BL.load(base+'medal.webp')}catch(e){host.classList.add('flat');return}
+const{p,u}=BL.prog(`#version 300 es
+in vec2 a;out vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5)*vec2(800.,600.);gl_Position=vec4(a,0.,1.);}`,`#version 300 es
+precision highp float;in vec2 v;uniform float T,heat;uniform float w[5];uniform sampler2D I;out vec4 O;
+float h1(vec2 p){p=fract(p*vec2(123.34,345.45));p+=dot(p,p+34.345);return fract(p.x*p.y);}
+float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*no(p);p=p*2.03+vec2(17.1,9.2);a*=.5;}return s;}
+vec3 bb(float t){return clamp(vec3(smoothstep(0.,.42,t)*1.35,smoothstep(.26,.86,t)*1.05,smoothstep(.62,1.15,t)*.95),0.,1.4);}   // black, red, orange, yellow, white
+float seg(vec2 p,vec2 b){vec2 d=abs(p)-b;return length(max(d,0.))+min(max(d.x,d.y),0.);}
+float tongue(vec2 p,float hgt,float wid,float k){ // one candle flame, p from the wick, y up
+ float y=p.y/hgt;float x=p.x+sin(y*4.-T*5.+k)*wid*.16*y+(no(vec2(T*2.+k,y*2.))-.5)*wid*.3*y;float r=wid*sqrt(max(0.,y+.06))*(1.-smoothstep(.1,1.,y))*1.35;return smoothstep(1.,.0,abs(x)/max(r,.001))*step(-.06,y)*step(y,1.);}
+void main(){vec2 p=v;float fk=.86+.2*no(vec2(T*3.1,1.))+.08*no(vec2(T*9.,4.));
+ float you=w[4];float fp=mix(1.,.34,you);
+ vec2 c=p-vec2(400.,400.);float dl=length(c*vec2(.9,1.));
+ // room and brick
+ vec3 col=mix(vec3(.050,.034,.050),vec3(.105,.062,.056),smoothstep(620.,60.,dl));
+ float ay=250.-140.*(1.-pow(abs(p.x-400.)/200.,2.));float arch=step(abs(p.x-400.),204.)*step(ay+0.,p.y)*step(p.y,600.);
+ vec2 bq=p/vec2(46.,19.);bq.x+=.5*mod(floor(bq.y),2.);vec2 bf=fract(bq);float br=h1(floor(bq));float mort=smoothstep(.0,.07,bf.x)*smoothstep(1.,.93,bf.x)*smoothstep(.0,.16,bf.y)*smoothstep(1.,.84,bf.y);
+ vec3 brick=mix(vec3(.05,.032,.03),mix(vec3(.24,.115,.08),vec3(.35,.17,.11),br)*(.75+.5*fb(p*.09)),mort);
+ float li=(230000.*fk*fp)/(dl*dl*3.2+42000.);col=mix(col,brick*vec3(1.25,.80,.55)*li*.42,arch);
+ col+=vec3(.42,.17,.05)*li*.085*(1.-arch);
+ // the mouth of the forge
+ float mx=(p.x-400.)/142.;float top=300.-72.*(1.-mx*mx);float md=max(abs(p.x-400.)-142.,max(top-p.y,p.y-492.));float mo=smoothstep(2.,-2.,md);
+ float rim=smoothstep(26.,0.,abs(md-9.))*step(0.,md)*arch;col+=vec3(.9,.38,.12)*rim*.20*fk*fp;
+ vec3 in_=vec3(.055,.016,.012)+vec3(.55,.13,.03)*smoothstep(300.,30.,length(p-vec2(400.,470.)))*fk*fp;
+ // living flame
+ float hy=(486.-p.y)/250.;vec2 q=vec2((p.x-400.)*.0125,p.y*.0098+T*1.25);float wob=fb(q*1.2+vec2(0.,T*.35));float n=fb(q*vec2(1.9,1.25)+vec2(wob*1.5,0.));
+ float bed=1.-pow(abs(mx)*.92,2.4);float f=n*1.55+bed*.62-hy*1.12*mix(1.,1.8,you)-.38;f=clamp(f,0.,1.25);
+ vec3 flame=bb(f*1.02)*smoothstep(.02,.35,f);in_+=flame*fp*(.9+.2*fk);
+ // coals
+ vec2 cp=vec2(p.x/30.,(p.y-474.)/19.);cp.x+=.5*mod(floor(cp.y),2.);vec2 id=floor(cp);vec2 ff=fract(cp)-.5-(vec2(h1(id),h1(id+9.))-.5)*.3;float rr=length(ff*vec2(1.,1.05));float ck=step(442.+16.*no(vec2(p.x*.03,2.)),p.y);
+ float puls=.45+.55*no(id*3.+vec2(T*.7,T*.4));vec3 coal=mix(bb(.27+.36*puls*fk)*(1.-rr*1.0),vec3(.07,.025,.02),smoothstep(.27,.5,rr)*.92);in_=mix(in_,coal*mix(1.,.6,you),ck*.92);
+ col=mix(col,in_,mo);
+ // grate
+ float gr=smoothstep(1.5,-1.5,seg(p-vec2(400.,500.),vec2(162.,9.)));col=mix(col,vec3(.035,.024,.028)+vec3(.35,.12,.03)*smoothstep(500.,490.,p.y)*fk,gr);
+ // the iron
+ float an=.105;vec2 ip=p-vec2(300.,403.);ip=vec2(ip.x*cos(an)-ip.y*sin(an),ip.x*sin(an)+ip.y*cos(an));float idd=seg(ip,vec2(208.,15.))-4.;float im=smoothstep(1.2,-1.2,idd)*w[0];
+ float tp=heat*smoothstep(-70.,110.,ip.x+20.*fb(p*.03));float shd=1.-pow(abs(ip.y)/19.,2.)*.55;
+ vec3 steel=(vec3(.19,.19,.215)+.25*smoothstep(7.,0.,abs(ip.y+8.)))*shd*(.8+.3*fb(p*vec2(.02,.4)))+vec3(.55,.22,.07)*li*.10*smoothstep(-200.,120.,ip.x);
+ float hc=tp*(.80+.26*fb(p*.03+T*.10))+.10*tp*(1.-pow(abs(ip.y)/19.,2.))-.10*smoothstep(150.,212.,ip.x);vec3 hot=bb(hc)*(1.-.22*pow(abs(ip.y)/19.,2.));vec3 iron=mix(steel,hot,smoothstep(.06,.42,tp));
+ float hd=seg(ip+vec2(196.,0.),vec2(52.,20.))-7.;vec3 wood=vec3(.30,.175,.095)*(.65+.6*fb(ip*vec2(.03,.22)))*(1.-.4*pow(abs(ip.y)/27.,2.));iron=mix(iron,wood,smoothstep(1.2,-1.2,hd));im=max(im,smoothstep(1.2,-1.2,hd)*w[0]);
+ col+=bb(.62*tp+.1)*exp(-max(idd,0.)*.045)*tp*.55*w[0]*smoothstep(-120.,90.,ip.x)*(1.-im);col=mix(col,iron,im);
+ // flame in front of the iron
+ float f2=fb(vec2((p.x-400.)*.021,p.y*.014+T*1.7)+4.)*1.5+bed*.4-hy*2.1-.35;col+=bb(clamp(f2,0.,1.))*mo*(1.-ck)*.55*fp*w[0]*smoothstep(0.,.5,f2);
+ // holy pictures and the bread, held in the fire
+ float mw=w[1]+w[2]+w[3];if(mw>.003){vec2 o=(p-vec2(400.,352.))/112.;float R=length(o);float disc=smoothstep(1.,.985,R);
+  vec2 uv=o*.5+.5;vec3 a=texture(I,vec2((uv.x)/3.,uv.y)).rgb*w[1]+texture(I,vec2((uv.x+1.)/3.,uv.y)).rgb*w[2]+texture(I,vec2((uv.x+2.)/3.,uv.y)).rgb*w[3];a/=max(mw,.001);
+  vec3 lit=pow(a,vec3(1.28))*vec3(1.0,.86,.66)*(.80+.14*fk);lit=mix(lit,pow(a,vec3(1.7))*vec3(1.22,.86,.50)*(.84+.14*fk),w[3]/max(mw,.001));lit+=vec3(.95,.42,.12)*pow(R,5.)*.42*fk;
+  float e=min(mw*1.15,1.);col+=vec3(1.,.62,.22)*exp(-max(R-1.,0.)*4.2)*.62*fk*e*step(1.,R);
+  float th=atan(o.y,o.x);float cor=fb(vec2(th*3.2,R*3.2-T*1.5))*exp(-max(R-1.,0.)*3.4);col+=bb(.2+cor*1.25)*cor*.85*e*smoothstep(.99,1.05,R);
+  col=mix(col,lit,disc*e);float ri=smoothstep(.028,.0,abs(R-1.));col=mix(col,vec3(1.,.80,.42)*(.8+.35*sin(th*2.+T*.6)*.5+.2),ri*e);}
+ // the fire passes on: one candle lights the next
+ if(you>.003){for(int i=0;i<9;i++){float fi=float(i);float ord=abs(fi-4.);float lt=smoothstep(ord*.17,ord*.17+.16,you);vec2 b=vec2(400.+(fi-4.)*58.,392.+ord*ord*3.2);
+   vec2 r=p-b;float cd=smoothstep(1.2,-1.2,seg(r-vec2(0.,62.),vec2(6.5,60.))-1.);vec3 wax=vec3(.86,.68,.40)*(.42+.58*exp(-max(r.y,0.)*.028)*lt+.12)*(1.-.35*abs(r.x)/7.);col=mix(col,wax,cd*min(1.,you*3.));
+   float t=tongue(vec2(r.x,-r.y),44.*lt+.01,9.5,fi*2.1)*lt;float hl=exp(-length(r+vec2(0.,16.))*.020);col+=vec3(1.,.58,.2)*hl*.34*lt*(.85+.2*no(vec2(T*4.,fi)));col=mix(col,bb(.55+.62*t),smoothstep(.05,.5,t));}}
+ // sparks
+ for(int i=0;i<16;i++){float fi=float(i);float sp=.16+.2*h1(vec2(fi,3.));float ph=fract(T*sp+h1(vec2(fi,1.)));float cyc=floor(T*sp+h1(vec2(fi,1.)));vec2 s=vec2(400.+(h1(vec2(fi,cyc))-.5)*220.+sin(ph*7.+fi)*24.*ph,470.-ph*(250.+180.*h1(vec2(cyc,fi))));
+  col+=vec3(1.,.62,.22)*smoothstep(3.1,.4,length((p-s)*vec2(1.,.72)))*(1.-ph)*(1.-ph)*1.5*fp;}
+ col*=1.-.42*pow(length((p-vec2(400.,320.))/vec2(520.,420.)),3.);
+ col=col/(1.+col*.18)*1.12;col+=(h1(p+T)-.5)*.012;O=vec4(pow(clamp(col,0.,1.),vec3(.92)),1.);}`,gl);
+gl.useProgram(p);BL.tex(gl,I,0);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const l=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+const N=['iron','saint','christ','bread','you'],w=[1,0,0,0,0];let heat=0,q=1,slow=0,last=0;
+const size=()=>{const W=Math.min(800,Math.round(cv.clientWidth*Math.min(devicePixelRatio||1,1.5)*q));if(W&&Math.abs(cv.width-W)>4){cv.width=W;cv.height=Math.round(W*.75);gl.viewport(0,0,cv.width,cv.height)}};
+BL.loop(host,t=>{const dt=last?t-last:.016;last=t;if(dt<.5){slow=slow*.95+dt*.05;if(slow>.032&&q>.5){q*=.8;slow=.016}}size();   // older phones: fewer pixels, same fire
+ const s=state();{const d=Math.min(.05,dt)/3.4;heat+=BL.cl(s.heat-heat,-d*2.2,d)}N.forEach((k,i)=>{const g=k===s.step?1:0;w[i]+=(g-w[i])*(k==='you'&&g?.022:.07)});
+ gl.uniform1f(u.T,t%900);gl.uniform1f(u.heat,heat);gl.uniform1fv(u.w,w);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+ onlight&&onlight(.82+.13*Math.sin(t*6.1)*Math.sin(t*2.7)+.05*Math.sin(t*17))});host.classList.add('live')};
+
+BL.grain=(()=>{
+// one wheat grain: long in x, creased on top, tapered at both ends
+const mesh=(()=>{const U=innerWidth<1100?8:11,V=innerWidth<1100?7:9,P=[],I=[];const at=(u,v)=>{const a=v*6.28318,q=Math.sin(Math.PI*Math.min(.995,Math.max(.005,u))),r=.5*Math.pow(q,.62)*(1-.16*u)*(1-.30*Math.exp(-Math.pow(Math.atan2(Math.sin(a-1.5708),Math.cos(a-1.5708)),2)*7));return[u-.5,Math.sin(a)*r*.86,Math.cos(a)*r]};
+ for(let i=0;i<=U;i++)for(let j=0;j<=V;j++){const u=i/U,v=j/V,p=at(u,v),e=.012,a=at(Math.min(1,u+e),v),b=at(Math.max(0,u-e),v),c=at(u,v+e),d=at(u,v-e);const du=a.map((x,k)=>x-b[k]),dv=c.map((x,k)=>x-d[k]);let n=[dv[1]*du[2]-dv[2]*du[1],dv[2]*du[0]-dv[0]*du[2],dv[0]*du[1]-dv[1]*du[0]];if(n[1]*p[1]+n[2]*p[2]<0)n=n.map(x=>-x);const l=Math.hypot(...n)||1;P.push(...p,...n.map(x=>x/l))}
+ for(let i=0;i<U;i++)for(let j=0;j<V;j++){const a=i*(V+1)+j,b=a+V+1;I.push(a,b,a+1,a+1,b,b+1)}return{P:new Float32Array(P),I:new Uint16Array(I)}})();
+const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+// each piece: position, long axis, roll, length, width, colour, shade, when it arrives
+const make={
+ ear(small){const r=rng(5),o=[],E=small?30:44,G=2.39996;for(let e=0;e<E;e++){const f=Math.sqrt((e+.5)/E),a=e*G,ln=.10+f*.50,hx=Math.cos(a),hz=Math.sin(a),L=232+r()*46-f*34;
+   const bx=hx*f*15,bz=hz*f*15,by=-52;const d=[hx*ln,1,hz*ln],dl=Math.hypot(...d);d.forEach((v,i)=>d[i]=v/dl);const bend=.16+.3*f;const pt=t=>[bx+d[0]*L*t*(1+bend*t*.35),by+d[1]*L*t*(1-bend*t*.12),bz+d[2]*L*t*(1+bend*t*.35)],dir=t=>{const p=pt(t+.02),q=pt(t-.02),v=p.map((x,i)=>x-q[i]),l=Math.hypot(...v);return v.map(x=>x/l)};
+   const g=.55+.25*r(),st=[.52+.10*r(),.37+.07*r(),.13],N=7,when=.02+.10*r();
+   for(let i=0;i<N;i++){const t=(i+.5)/N*.80;o.push([...pt(t),...dir(t),0,L*.80/N*1.35,2.3,...st,.55+.45*t,when+.34*t])}
+   const s0=[bx,by,bz],down=[hx*f*.42,-1,hz*f*.42],q=Math.hypot(...down);for(let i=0;i<3;i++){const t=(i+.5)*34;o.push([s0[0]+down[0]/q*t,s0[1]+down[1]/q*t,s0[2]+down[2]/q*t,...down.map(v=>v/q),0,46,2.4,...st,.5,.01+.03*i])}
+   const K=small?20:26;for(let i=0;i<K;i++){const t=.78+.235*i/K,c=pt(t),D=dir(t),A=i*2.39996,ux=Math.cos(A),uz=Math.sin(A);let n=[ux,-(ux*D[0]+uz*D[2])/(D[1]||1),uz],nl=Math.hypot(...n);n=n.map(v=>v/nl);const R=5.6*(1-.45*Math.pow(i/K,3)),w=.34;let v=D.map((x,j)=>x+n[j]*w),vl=Math.hypot(...v);v=v.map(x=>x/vl);const c0=[.80+.14*r(),.55+.12*r(),.21+.10*r()];
+     o.push([c[0]+n[0]*R,c[1]+n[1]*R,c[2]+n[2]*R,...v,r()*6,13.4*(1-.25*Math.pow(i/K,4)),6.6,...c0,.72+.28*g,when+.36+.16*i/K]);
+     if(i%2){let b=D.map((x,j)=>x+n[j]*.26),bl=Math.hypot(...b);b=b.map(x=>x/bl);const H=30+10*r();o.push([c[0]+n[0]*R*1.2+b[0]*(H*.5+5),c[1]+n[1]*R*1.2+b[1]*(H*.5+5),c[2]+n[2]*R*1.2+b[2]*(H*.5+5),...b,0,H,.85,.86,.66,.33,.95,when+.42+.16*i/K])}}}
+  for(let k=0;k<5;k++)for(let i=0;i<26;i++){const a=i/26*6.283,R=20.5+Math.sin(k*2)*.8;o.push([Math.cos(a)*R,-60+k*4.3+Math.sin(a+k)*1.2,Math.sin(a)*R,-Math.sin(a),.12*Math.sin(a*2+k),Math.cos(a),r()*6,8.4,3.9,.66+.1*r(),.45+.08*r(),.17,.95,.40+.05*r()])}
+  return{o,floor:-152,cam:[2,34,850],pitch:.13,grow:1}},
+ seal(small){const r=rng(12),o=[],N=small?1500:2300,R0=176;const near=(x,z)=>{let m=99;for(const l of LET)for(let i=1;i<l.length;i++){const[a,b]=l[i-1],[c,d]=l[i],ux=c-a,uy=d-b,t=Math.max(0,Math.min(1,((x-a)*ux+(z-b)*uy)/(ux*ux+uy*uy||1)));m=Math.min(m,Math.hypot(x-a-ux*t,z-b-uy*t))}return m};
+   const line=(x,z)=>{const q=Math.max(Math.abs(x),Math.abs(z));return Math.min(Math.abs(q-122),q<122?Math.min(Math.abs(x),Math.abs(z)):99)};const H=q=>46*Math.pow(Math.max(0,1-Math.pow(q,3.2)),.55);
+   for(let i=0;i<N;i++){const q=Math.sqrt((i+.5)/N),a=i*2.39996,x=Math.cos(a)*q*R0,z=Math.sin(a)*q*R0,ln=near(x,z),g=line(x,z);const cut=ln<9||g<4;const e=1.2*(r()-.5)-(cut?6:0),an=(Math.max(Math.abs(x),Math.abs(z))<122?(Math.abs(x)>Math.abs(z)?1.57:0):a+1.57)+(r()-.5)*.8,sl=-(H(Math.min(.999,q+.01))-H(q))/(.01*R0);const t=[Math.cos(an),-(Math.cos(an)*Math.cos(a)+Math.sin(an)*Math.sin(a))*Math.min(2.4,sl),Math.sin(an)],tl=Math.hypot(...t);const cr=.80+.20*(1-Math.pow(q,6));o.push([x,H(q)+e,z,...t.map(v=>v/tl),r()*6,12.6,5.9,...(cut?[.40+.06*r(),.21+.04*r(),.08]:[(.80+.12*r())*cr,(.53+.12*r())*cr,(.21+.08*r())*cr]),cut?.35:.6+.4*Math.min(1,Math.min(ln-9,g*2)/9),.06+.42*q+.18*r()])}
+   for(let i=0;i<150;i++){const a=i/150*6.283+r()*.03,y=4+r()*22;o.push([Math.cos(a)*(R0+3-y*.12),y,Math.sin(a)*(R0+3-y*.12),-Math.sin(a),(r()-.5)*.7,Math.cos(a),r()*6,14,6.4,.66+.1*r(),.40+.08*r(),.14,.6,.05+.3*r()])}
+   let k=0;for(const l of LET)for(let i=1;i<l.length;i++){const[a,b]=l[i-1],[c,d]=l[i],L=Math.hypot(c-a,d-b),n=Math.max(1,Math.round(L/8.2));for(let j=0;j<n;j++){const t=(j+.5)/n;o.push([a+(c-a)*t,53,b+(d-b)*t,(c-a)/L,0,(d-b)/L,1.57+(r()-.5)*.5,12.6,7.6,.98,.83+.06*r(),.50,1.05,.66+.18*k/70]);k++}}
+   return{o,floor:-6,cam:[0,-24,930],pitch:.98}}};
+const arc=(cx,cy,q,a,b)=>Array.from({length:11},(_,i)=>{const t=a+(b-a)*i/10;return[cx+q*Math.cos(t)*.86,cy+q*Math.sin(t)]});
+const LET=[[[-92,-90],[-92,-30]],arc(-43,-60,31,-.85,-5.43),[[24,-90],[56,-30]],[[56,-90],[24,-30]],arc(95,-60,31,-.85,-5.43),[[-104,92],[-104,32]],[[-104,32],[-62,92]],[[-62,92],[-62,32]],[[-28,32],[-28,92]],[[22,32],[22,92]],[[54,32],[26,62]],[[26,62],[56,92]],[[70,92],[91,32]],[[91,32],[112,92]],[[78,72],[104,72]]];
+const VC=`uniform mat4 VP,LP;uniform float p,grow,fl;uniform vec3 hero;
+void place(out vec3 w,out vec3 n){float k;vec3 c=ip;vec3 X=normalize(ia);float len=il.x,wd=il.y,roll=il.z;
+ if(grow>.5){k=smoothstep(0.,1.,clamp((p-io*.92)/.09,0.,1.));vec3 s=c-X*len*.5;c=s+X*len*.5*k;len*=k;wd*=k;}
+ else{uint H=uint(gl_InstanceID)*747796405u+2891336453u;H=((H>>((H>>28u)+4u))^H)*277803737u;H^=H>>22u;float a=float(H&1023u)/1023.,b=float((H>>10u)&2047u)/2047.,e=float((H>>21u)&2047u)/2047.;float u=clamp((p-.05-io*.44-a*.08)/.36,0.,1.),g=u*u*(3.-2.*u);
+  float R=sqrt(b)*450.,th=e*6.28318;vec3 h=vec3(cos(th)*R*1.05,fl+3.5,sin(th)*R*.95);th=a*6.28318;vec3 X0=vec3(cos(th),0.,sin(th));   // each grain begins alone, lying on the ground
+  float sw=(1.-g)*g*1.5;vec3 d=c-h;c=h+d*g+vec3(-d.z,0.,d.x)*sw*.35;c.y+=sin(3.14159*u)*(38.+44.*a);X=normalize(mix(X0,X,smoothstep(.35,1.,u))+vec3(0.,.001,0.));roll+=(1.-g)*(6.+a*8.);}
+ vec3 Y=normalize(cross(abs(X.y)>.95?vec3(1.,0.,0.):vec3(0.,1.,0.),X));vec3 Z=cross(X,Y);float a=cos(roll),b=sin(roll);vec3 y2=Y*a+Z*b,z2=Z*a-Y*b;
+ w=c+X*v.x*len+(y2*v.y+z2*v.z)*wd;n=normalize(X*vn.x*(wd/max(len,.01))+y2*vn.y+z2*vn.z);}`;
+const IN=`#version 300 es
+precision highp float;layout(location=0) in vec3 v;layout(location=1) in vec3 vn;layout(location=2) in vec3 ip;layout(location=3) in vec3 ia;layout(location=4) in vec3 il;layout(location=5) in vec4 ic;layout(location=6) in float io;`;
+const V1=IN+`out vec3 W,N,C;out float ao,ux;out vec4 S;`+VC+`void main(){vec3 w,n;place(w,n);W=w;N=n;C=ic.rgb;ao=ic.a;ux=v.x+.5;S=LP*vec4(w+n*1.6,1.);gl_Position=VP*vec4(w,1.);}`;
+const SH=`uniform highp sampler2DShadow D;float shade(vec4 s){vec3 q=s.xyz/s.w*.5+.5;if(q.x<0.||q.x>1.||q.y<0.||q.y>1.)return 1.;float a=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)a+=texture(D,vec3(q.xy+vec2(x,y)*1.5/1024.,q.z-.0022));return a/9.;}
+vec3 tone(vec3 c){c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14);return pow(clamp(c,0.,1.),vec3(1./2.2));}`;
+const F1=`#version 300 es
+precision highp float;in vec3 W,N,C;in float ao,ux;in vec4 S;uniform vec3 eye,Ld;out vec4 O;`+SH+`
+void main(){vec3 n=normalize(N),v=normalize(eye-W),h=normalize(Ld+v);float s=shade(S);float nl=dot(n,Ld);vec3 b=pow(C,vec3(2.2))*vec3(1.,.86,.80);
+ float st=sin(W.x*1.9+W.y*2.3+W.z*1.7)*.5+.5;b*=.90+.14*st;b*=mix(vec3(.62,.46,.34),vec3(1.),smoothstep(0.,.16,ux)*smoothstep(1.,.86,ux));
+ float df=max(nl,0.)*s+max(0.,(nl+.45)/1.45)*.16*(.35+.65*s);vec3 key=vec3(1.,.86,.66)*4.2;
+ vec3 c=b*key*df+b*mix(vec3(.10,.075,.075),vec3(.34,.33,.40),n.y*.5+.5)*.85*ao;
+ float sp=pow(max(dot(n,h),0.),42.)*.55*s;c+=key*sp*.16;float fr=pow(1.-max(dot(n,v),0.),3.5);c+=vec3(1.,.70,.38)*fr*max(0.,dot(n,normalize(vec3(.75,.25,-.7))))*1.5;c+=b*vec3(1.,.55,.22)*pow(max(dot(-v,Ld),0.),2.)*.4;
+ c*=mix(.42,1.,clamp(ao,0.,1.));O=vec4(tone(c*.92),1.);}`;
+const V2=`#version 300 es
+precision highp float;layout(location=0) in vec2 a;uniform mat4 VP,LP;uniform float fl;out vec3 W;out vec4 S;void main(){W=vec3(a.x*900.,fl,a.y*900.);S=LP*vec4(W,1.);gl_Position=VP*vec4(W,1.);}`;
+const F2=`#version 300 es
+precision highp float;in vec3 W;in vec4 S;uniform float warm;out vec4 O;`+SH+`void main(){float s=shade(S);float d=length(W.xz-vec2(-30.,20.));float l=exp(-d*d/90000.);vec3 c=vec3(.115,.066,.040)*l*(.16+.84*s)*.95;O=vec4(tone(c),smoothstep(.0,.10,l));}`;
+const V3=IN+VC+`void main(){vec3 w,n;place(w,n);gl_Position=LP*vec4(w,1.);}`,F3=`#version 300 es
+precision highp float;void main(){}`;
+const mul=(a,b)=>{const o=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];o[i*4+j]=s}return o};
+const look=(e,c,u)=>{const n=v=>{const l=Math.hypot(...v);return v.map(x=>x/l)},cr=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],d=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];const z=n(e.map((v,i)=>v-c[i])),x=n(cr(u,z)),y=cr(z,x);return new Float32Array([x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-d(x,e),-d(y,e),-d(z,e),1])};
+const per=(f,a,n,r)=>{const t=1/Math.tan(f/2);return new Float32Array([t/a,0,0,0,0,t,0,0,0,0,(r+n)/(n-r),-1,0,0,2*r*n/(n-r),0])};
+const orth=(s,n,f)=>new Float32Array([1/s,0,0,0,0,1/s,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1]);
+const go=sec=>{const cv=sec.querySelector('canvas'),st=sec.querySelector('.mgr-st'),cap=sec.querySelector('.mgr-cap'),gl=cv.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:false});if(!gl){sec.classList.add('flat');return}
+ const{cl,ss,prog}=BL,small=innerWidth<700,M=make[sec.dataset.shape](small),n=M.o.length;let A,B,C;try{A=prog(V1,F1,gl);B=prog(V2,F2,gl);C=prog(V3,F3,gl)}catch(e){sec.classList.add('flat');return}
+ const f=[],vao=gl.createVertexArray();M.o.forEach(q=>f.push(...q.slice(0,6),q[7],q[8],q[6],...q.slice(9,14)));gl.bindVertexArray(vao);
+ const vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,mesh.P,gl.STATIC_DRAW);[0,1].forEach(i=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,24,i*12)});
+ const ib=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,ib);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(f),gl.STATIC_DRAW);[[2,3,0],[3,3,12],[4,3,24],[5,4,36],[6,1,52]].forEach(([l,s,o])=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,s,gl.FLOAT,false,56,o);gl.vertexAttribDivisor(l,1)});
+ gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,mesh.I,gl.STATIC_DRAW);
+ const fo=gl.createVertexArray();gl.bindVertexArray(fo);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+ const dt=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,dt);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,1024,1024,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(([k,v])=>gl.texParameteri(gl.TEXTURE_2D,k,v));
+ const fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dt,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+ const L=(()=>{const v=[-.55,.74,.46],l=Math.hypot(...v);return v.map(x=>x/l)})(),LP=mul(orth(M.grow?290:400,100,1700),look(L.map(x=>x*860),[0,0,0],[0,1,0]));
+ gl.enable(gl.DEPTH_TEST);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+ let lp=-1,W=0,H=0,q=1,slow=0,last=0;const clock=BL.play(sec,M.grow?7:6.5,.45);
+ const draw=(t,fix)=>{const w=st.clientWidth,h=st.clientHeight,d=last?t-last:.016;last=t;if(fix===undefined&&d<.5){slow=slow*.95+d*.05;if(slow>.034&&q>.55){q*=.82;slow=.016;W=0}}
+  if(w!==W||Math.abs(h-H)>2){W=w;H=h;const dp=Math.min(devicePixelRatio||1,small?2:1.6)*q;cv.width=w*dp;cv.height=h*dp}
+  const p=fix===undefined?clock(t):fix,pp=p*p*(3-2*p)*.25+p*.75;
+  if(pp!==lp){lp=pp;gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,1024,1024);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(C.p);gl.uniformMatrix4fv(C.u.LP,false,LP);gl.uniform1f(C.u.p,pp);gl.uniform1f(C.u.fl,M.floor);gl.uniform1f(C.u.grow,M.grow?1:0);gl.bindVertexArray(vao);gl.drawElementsInstanced(gl.TRIANGLES,mesh.I.length,gl.UNSIGNED_SHORT,0,n)}
+  const asp=w/h,fit=asp>.95?1.32:Math.max(1,.80/asp),in_=M.grow?1-.34*(1-ss(0,.75,p)):1.12-.12*ss(0,.9,p),dist=M.cam[2]*fit*in_,yaw=(M.grow?.42:.26)*Math.sin(t*.16)+(1-ss(0,1,p))*.55,pit=M.pitch+(1-ss(0,.9,p))*(M.grow?-.05:-.10);
+  const c=[M.cam[0],M.cam[1]-(M.grow?70*(1-ss(0,.7,p)):0)-26*fit,0],eye=[c[0]+Math.sin(yaw)*Math.cos(pit)*dist,c[1]+Math.sin(pit)*dist,Math.cos(yaw)*Math.cos(pit)*dist];const VP=mul(per(.62,asp,40,3000),look(eye,c,[0,1,0]));
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,dt);
+  gl.enable(gl.BLEND);gl.depthMask(false);gl.useProgram(B.p);gl.uniformMatrix4fv(B.u.VP,false,VP);gl.uniformMatrix4fv(B.u.LP,false,LP);gl.uniform1f(B.u.fl,M.floor);gl.uniform1i(B.u.D,0);gl.bindVertexArray(fo);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);gl.depthMask(true);gl.disable(gl.BLEND);
+  gl.useProgram(A.p);gl.uniformMatrix4fv(A.u.VP,false,VP);gl.uniformMatrix4fv(A.u.LP,false,LP);gl.uniform1f(A.u.p,pp);gl.uniform1f(A.u.fl,M.floor);gl.uniform1f(A.u.grow,M.grow?1:0);gl.uniform3fv(A.u.eye,eye);gl.uniform3fv(A.u.Ld,L);gl.uniform1i(A.u.D,0);gl.bindVertexArray(vao);gl.drawElementsInstanced(gl.TRIANGLES,mesh.I.length,gl.UNSIGNED_SHORT,0,n);
+  if(cap){cap.style.opacity=ss(.55,.75,p);cap.style.transform=`translateY(${(1-ss(.55,.8,p))*14}px)`}};
+ sec.dataset.n=n;if(BL.still){draw(0,1);addEventListener('resize',()=>draw(0,1))}else BL.loop(sec,draw)};
+return s=>BL.near(s,()=>go(s),'70%')})();
+
+const B='img/m/',scroll=el=>()=>{const r=el.getBoundingClientRect(),p=(innerHeight-r.top)/(innerHeight+r.height);return BL.cl((p-.14)/.62)};
+document.querySelectorAll('.mgr').forEach(BL.grain);
+const art=document.querySelector('header.hero .art'),pl=document.querySelector('#tool figure .plate'),ld=document.querySelector('.mlad .frame');
+if(art)BL.gold(art,B+'mask-orthodoxy.webp',{src:'img/w/orthodoxy-800.webp',box:(W,H,a)=>{const w=Math.max(W,H/a);return[(W-w)*.5,(H-w*a)*.22,w,w*a]},prog:()=>{const r=art.parentElement.getBoundingClientRect();return BL.cl(.12-r.top/(r.height*.8))}});
+if(pl)BL.gold(pl,B+'mask-palamas.webp',{src:'img/w/palamas-800.webp',cls:'mpal',box:W=>{const k=W/1600;return[0,-120*k,900*k,1204*k]},prog:scroll(pl)});
+if(ld)BL.gold(ld,B+'mask-ladder.webp',{src:'img/w/ladder-800.webp',box:(W,H)=>[0,0,W,H],prog:scroll(ld)});
+const F=document.querySelector('#fire'),sc=F&&F.querySelector('.scene');if(sc){const h=sc.querySelector('.stage .plate'),bs=[...sc.querySelectorAll('.beat')],N=['iron','saint','christ','bread','you'];
+ BL.near(sc,()=>{F.classList.add('mlit');BL.fire(h,B,()=>({step:N[Math.max(0,bs.findIndex(b=>b.classList.contains('on')))],heat:h.getBoundingClientRect().top<innerHeight*.45?1:0}),v=>F.style.setProperty('--fl',v.toFixed(3)))})}
+const fn=document.querySelector('.mfin');if(fn)BL.near(fn,()=>BL.finale(fn,B),'250%');})();</script></body>
 </html>

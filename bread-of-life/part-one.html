@@ -606,7 +606,11 @@ nav.scroll .nvm.off{opacity:0;pointer-events:none}
 .mgr-cap small{display:block;margin-top:8px;font-size:18px;font-weight:500;color:#cdb48f}
 .mgr.flat .mgr-st{height:auto;min-height:0;padding:72px 0}.mgr.flat canvas{display:none}.mgr.flat .mgr-cap{position:static;opacity:1!important}
 @media print{.mgr canvas{display:none}.mgr-st{height:auto;min-height:0;padding:30px 0}.mgr .mgr-cap{position:static;opacity:1!important}}
-</style></head>
+</style><style id="phonespace">@media(max-width:699px){body{line-height:1.5}
+.scene[data-pin] .beat,#sword .beat{padding:5vh 0}.scene[data-pin] .beat:first-child,#sword .beat:first-child{padding-top:3vh}.scene[data-pin] .beat:last-child,#sword .beat:last-child{padding-bottom:13vh}
+#councils .beat{min-height:0;padding:3vh 0}#councils .beat:last-child{padding-bottom:12vh}
+.wk-b{padding:20px 0 28px}.marb{height:225vh}.comm{height:190vh}.mfin{height:160vh}
+.part.col{padding-top:54px;padding-bottom:22px}.scene[data-pin] .beats,#sword .beats{padding-left:10px;padding-right:10px}.scene .beat>.txt{padding:14px}#councils .scene,#councils.scene{padding-left:10px;padding-right:10px}#councils .stage{margin-left:-10px;margin-right:-10px}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -1006,7 +1010,7 @@ const cl=v=>Math.max(0,Math.min(1,v)),ez=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2,se
 const F=[...document.querySelectorAll('.viz[data-viz]')];
 F.forEach(f=>{const w=document.createElement('div');w.className='vizpin';f.before(w);w.appendChild(f)});
 const lay=()=>{const vh=innerHeight;F.forEach(f=>{const w=f.parentElement;if(R){w.style.height='';f.style.position='';return}
- f.style.position='sticky';const h=f.offsetHeight;const top=Math.max(10,(vh-h)/2);f.style.top=top+'px';f._top=top;f._d=vh*(+f.dataset.d||.9);w.style.height=(h+f._d)+'px'})};
+ f.style.position='sticky';const h=f.offsetHeight;const top=Math.max(10,(vh-h)/2);f.style.top=top+'px';f._top=top;f._d=vh*(+f.dataset.d||.9)*(innerWidth<700?.7:1);w.style.height=(h+f._d)+'px'})};
 const arc=(el,x,y,q,lift)=>{el.style.transform=`translate(${x*q}px,${y*q-Math.sin(Math.PI*q)*lift}px)`};
 const op=(f,s,v)=>f.querySelectorAll(s).forEach(e=>e.style.opacity=v);
 const U={

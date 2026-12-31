@@ -72,19 +72,19 @@ const L=[
  {w:[.15,.30,.46],g:[1.,.74,.46],a:[.022,.054,.095],l:[.62,.58],s:[.3,.3],b:[[.585,.69,.13],[.52,.735,.24],[.42,.80,.43],[.44,.92,.75]]},
  {w:[.50,.38,.15],g:[1.,.84,.42],a:[.110,.078,.030],l:[.4,.45],s:[.5,.4],b:[[.555,.597,.10],[.48,.64,.18],[.45,.70,.30],[.42,.80,.5],[.42,.92,.75]]},
  {w:[.34,.26,.44],g:[1.,.76,.50],a:[.056,.032,.078],l:[.505,.53],s:[.25,.2],b:[[.115,.802,.44],[.22,.806,.45],[.34,.812,.47],[.46,.822,.50],[.53,.84,.54]]}];
-const TX={},load=(n,rep,soft)=>TX[n]||(TX[n]={ok:0,o:0},(async()=>{const i=new Image;i.src='art/'+n+'.webp?v=4';await i.decode();let m=i;try{m=await createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'})}catch(e){}while(quick&&!soft)await new Promise(r=>setTimeout(r,60));if(lost)return;const x=gl.createTexture();gl.activeTexture(gl.TEXTURE7);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);m.close&&m.close();const w=rep?gl.REPEAT:gl.CLAMP_TO_EDGE;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,w);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,w);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,rep?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);if(rep)gl.generateMipmap(gl.TEXTURE_2D);TX[n].x=x;TX[n].ok=1})().catch(()=>{delete TX[n]}),TX[n]);
+const TX={},load=(n,rep,soft)=>TX[n]||(TX[n]={ok:0,o:0},(async()=>{const i=new Image;i.src='art/'+n+'.webp?v=5';await i.decode();let m=i;try{m=await createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'})}catch(e){}while(quick&&!soft)await new Promise(r=>setTimeout(r,60));if(lost)return;const x=gl.createTexture();gl.activeTexture(gl.TEXTURE7);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);m.close&&m.close();const w=rep?gl.REPEAT:gl.CLAMP_TO_EDGE;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,w);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,w);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,rep?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);if(rep)gl.generateMipmap(gl.TEXTURE_2D);TX[n].x=x;TX[n].ok=1})().catch(()=>{delete TX[n]}),TX[n]);
 const bind=(u,x)=>{gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,x||null)};
 const FT=gl.createTexture();let Wd=0,Ht=0,K=1,path=[],lands=[],hides=[],lost=false,quick=false,stale=true;
 const ship=window.makeShip&&makeShip();if(!ship)return;const boat=document.createElement('div');boat.append(ship.c);boat.id='boat';boat.setAttribute('aria-hidden','true');
 way.prepend(cv);cv.after(boat);
 // lay the river through the page: past the first book on its bank, then out through the fork and together again
-const picked=[];
+const picked=[];let lamps=[],braidP=[];
 const lay=()=>{const o=way.getBoundingClientRect();Wd=way.clientWidth;Ht=way.offsetHeight;if(!Wd)return;const ph=Wd<700;K=ph?.62:1;const R=ph?27:46,RF=ph?14:24,ZF=ph?.62:.7,box=e=>{let l=0,t=0,x=e;while(x&&x!==way){l+=x.offsetLeft;t+=x.offsetTop;x=x.offsetParent}return{l,x:l+e.offsetWidth/2,t,b:t+e.offsetHeight,w:e.offsetWidth}};
  const pts=[],braids=[];let x=Wd/2,y=-10,r=R,z=1;const P=(x,y,r,s,a)=>pts.push([x,y,r,s,a]);P(x,y,r,1,1);
  const bend=(x0,y0,x1,y1,f)=>{const m=(y0+y1)/2;for(let i=1;i<=40;i++){const u=i/40,v=1-u;f(v*v*(v+3*u)*x0+u*u*(u+3*v)*x1,v*v*v*y0+3*v*u*m+u*u*u*y1,u)}};
  const go=(nx,t,b,nr=R,nz=1)=>{if(t<=y+2)t=y+2;const r0=r,z0=z;bend(x,y,nx,t,(a,c,u)=>P(a,c,r0+(nr-r0)*u,z0+(nz-z0)*u,1));x=nx;y=t;r=nr;z=nz;if(b>t+1){const n=Math.ceil((b-t)/8);for(let i=1;i<=n;i++)P(x,t+(b-t)*i/n,r,z,1);y=b}};
  lands=[];hides=[];let fk=0;
- for(const e of $$('.plate.name,.base,.joy,.fork,.far,#deepwrap')){const c=box(e);
+ for(const e of $$('.plate.name,.verse,.base,.joy,.fork,.far,#deepwrap')){const c=box(e);
   if(e.classList.contains('name')){const q=box($$('.scn',e.parentNode)[0]),i=lands.length,S=q.w,D=L[i];hides.push([Math.max(y+4,c.t-120),q.t+D.b[0][1]*S]);go(Wd/2,Math.max(y+60,c.t-40),0);
    for(const p of pts){const z=(y-p[1])/130;if(z<1)p[4]=Math.min(p[4],Math.max(0,z))}
    P(q.l+D.b[0][0]*S,Math.max(y+2,q.t+D.b[0][1]*S-40),0,.26+.74*D.b[0][2],0);for(const[bx,by,s]of D.b)P(q.l+bx*S,q.t+by*S,0,.26+.74*s,1);
@@ -97,7 +97,7 @@ const lay=()=>{const o=way.getBoundingClientRect();Wd=way.clientWidth;Ht=way.off
   const right=!!e.closest('.right');go(right?(ph?Wd-34:c.b&&c.l+c.w+66):(ph?34:c.l-66),c.t-20,c.b+10)}
  go(Wd/2,Ht+60,0);
  hides=hides.reduce((a,h)=>{const l=a[a.length-1];if(l&&h[0]<l[1]+50)l[1]=Math.max(l[1],h[1]);else a.push(h);return a},[]);
- {let S=0;pts.forEach((p,i)=>{if(i)S+=Math.hypot(p[0]-pts[i-1][0],p[1]-pts[i-1][1]);p[5]=S})}path=pts;stale=true;
+ {let S=0;pts.forEach((p,i)=>{if(i)S+=Math.hypot(p[0]-pts[i-1][0],p[1]-pts[i-1][1]);p[5]=S})}path=pts;braidP=braids;stale=true;
  // a small map of the distance to the bank and the way the water runs
  const c=Math.max(ph?5:8,Ht/4000),gw=Math.ceil(Wd/c),gh=Math.ceil(Ht/c),D=new Float32Array(gw*gh).fill(999),T=new Uint8Array(gw*gh*4);for(let i=0;i<gw*gh;i++){T[i*4]=255;T[i*4+1]=128;T[i*4+2]=255}
  const dot=(px,py,r,tx,ty,a)=>{if(r<=0)return;const q=r+66,x0=Math.max(0,Math.floor((px-q)/c)),x1=Math.min(gw-1,Math.ceil((px+q)/c)),y0=Math.max(0,Math.floor((py-q)/c)),y1=Math.min(gh-1,Math.ceil((py+q)/c));for(let j=y0;j<=y1;j++)for(let i=x0;i<=x1;i++){const s=Math.hypot((i+.5)*c-px,(j+.5)*c-py)-r,n=j*gw+i;if(s<D[n]){D[n]=s;const m=n*4;T[m]=Math.max(0,Math.min(255,(s/128+.5)*255));T[m+1]=tx*127+128;T[m+2]=ty*127+128;T[m+3]=a*255}}};
@@ -142,6 +142,7 @@ let pil=0,spin=0,ph0=0,pv0=0,nS=0;const frame=n=>{if(!seen||document.hidden||los
  // a flame in the wind: quick shivers, slow breaths and now and then a dip
  const fl=still.matches?1:Math.max(.42,Math.min(1.25,.95+.11*Math.sin(t*11.3+Math.sin(t*3.7)*2)+.09*Math.sin(t*17.9+1.3)+.10*Math.sin(t*2.3)-.42*Math.pow(Math.max(0,Math.sin(t*1.17)*Math.sin(t*.71+1)),6)));
  if(ba>.004)ship.draw(hd,calm0*(Math.sin(t*.8)*.020+Math.sin(t*1.3)*.010),calm0*(Math.sin(t*.9)*.030+Math.sin(t*.6)*.018)-hv*.055,t,fl);
+ for(const l of lamps)if(!l.lit&&go>l.u-8){l.lit=true;l.e.classList.add('lit')}
  let lit=0;while(lit<bk.length&&bk[lit][1]<view+vh*.62)lit++;if(lit!==was){was=lit;bk.forEach((e,i)=>e[0].classList.toggle('lit',i<lit))}
  // the canvas rides with the page and is only set down again when the view nears its edge
  const slack=(chh-vh)/2,want=Math.round(Math.max(0,Math.min(Ht-chh,view-slack))),move=org<0||Math.abs(want-org)>slack*.45;
@@ -159,10 +160,13 @@ let pil=0,spin=0,ph0=0,pv0=0,nS=0;const frame=n=>{if(!seen||document.hidden||los
  if(stale){stale=false;bind(7,null);bind(1,A.x);bind(2,B.x);put(UL);gl.uniform3fv(UL.air,D.a);gl.uniform1f(UL.gs,ph?560:820);gl.bindFramebuffer(gl.FRAMEBUFFER,GB);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
  put(UW);const U=UW;bind(3,a.x);bind(4,b.x);bind(6,Wt.x);bind(7,GT);let dawn=0;if(i===5){const k=load('s6_l',0,hot),u=(view+vh*.92-(l.y+l.s*.52))/(vh*.42),v=Math.max(0,Math.min(1,u));if(k.ok){dawn=v*v*(3-2*v);bind(1,k.x)}}gl.uniform1f(U.lg,dawn);let vis=0;if(i===0){const k=load('s1_v',0,hot);if(k.ok){vis=1;bind(1,k.x)}}if(i===2){vis=2;const g0=Math.max(0,Math.min(1,(view+vh*.93-(l.y+l.s*.40))/(vh*.50))),tg=g0*g0*(3-2*g0);pil+=(tg-pil)*(1-Math.exp(-dtS/420))}gl.uniform1f(U.pl,pil);gl.uniform1f(U.vi,vis);gl.uniform1f(U.ph,i===0?0:ph0);gl.uniform1f(U.sv,sy);gl.uniform1f(U.sx2,sx*.020);gl.uniform2f(U.ptr,i===5?0:sx*.022,i===5?0:sy*.055);gl.uniform3fv(U.ta,E.w);gl.uniform3fv(U.tb,D.w);gl.uniform1f(U.wk,fwd);gl.uniform1f(U.flm,fl);gl.uniform3f(U.boat,bx,by-6*sc,ba);gl.uniform1f(U.up,D.s[1]);gl.uniform2fv(U.lt,D.l);gl.uniform1f(U.t,t);gl.uniform1f(U.has,pic);gl.uniform1f(U.sc,Math.max(.12,sc));
  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);if(!way.classList.contains('live'))way.classList.add('live')};
-window.takeFork=(i,j)=>{const ox=bx,oy=by;picked[i]=j;lay();chart();go=uOf(oy);gv=0;const p=at(sOf(go),5);gx=still.matches?0:ox-p[0];gy=still.matches?0:oy-p[1]};
+window.takeFork=(i,j)=>{const ox=bx,oy=by;picked[i]=j;lay();chart();setLamps();go=uOf(oy);gv=0;const p=at(sOf(go),5);gx=still.matches?0:ox-p[0];gy=still.matches?0:oy-p[1]};
+// Lamps on the bank. Each one is lit as the boat goes by and then stays lit.
+const setLamps=()=>{const was=lamps.map(l=>l.lit);lamps.forEach(l=>l.e.remove());lamps=[];const ph=Wd<700,box=way.getBoundingClientRect().top,blocks=$$('.verse,.base,.joy,.fork,.far,.name').map(e=>{const r=e.getBoundingClientRect();return[r.top-box,r.bottom-box]}),half=ph?31:45,clear=(x,y)=>{let m=1e9;for(const P of[path,...braidP])for(let k=0;k<P.length;k++){const q=P[k];if(Math.abs(q[1]-y)>170)continue;const dy=(q[1]-y)*1.25;m=Math.min(m,Math.hypot(q[0]-x,dy)-q[2]*1.12)}return m},add=(y0,d)=>{let best=null;for(const dy of[0,30,-30,60,-60,90,-90]){const y=y0+dy;if(y<10||hides.some(h=>y>h[0]-30&&y<h[1]+40)||blocks.some(b=>y>b[0]-6&&y-(ph?46:66)<b[1]+6))continue;const p=at(y,1);for(const e of[d,-d])for(let o=p[2]*1.12+half;o<p[2]+half+(ph?90:150);o+=6){const x=p[0]+e*o;if(x<half+4||x>Wd-half-4)break;if(clear(x,y)>=half+(ph?1:6)){const c=Math.abs(dy)*.5+(e===d?0:14)+o;if(!best||c<best[0])best=[c,x,y,e];break}}}if(!best)return;const[,x,y,e]=best,i=document.createElement('i');i.className='lamp';i.style.cssText=`left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;--k:${(-lamps.length*1.37%3).toFixed(2)}s;--f:${x>at(y,1)[0]?-1:1}`;i.innerHTML='<img src="art/lamp0.webp" alt=""><b><img src="art/lamp1.webp" alt=""><u></u></b>';way.append(i);const lit=!!was[lamps.length];if(lit)i.classList.add('lit');lamps.push({e:i,u:uOf(y),lit})};
+ lands.forEach((l,i)=>{const D=L[i],m=l.y+D.b[D.b.length-1][1]*l.s,sec=$$('.land')[i],q=s=>{const e=sec.querySelector(s);return e?e.getBoundingClientRect():0},v=q('.verse'),b=q('.base'),f=q('.fork'),z=sec.getBoundingClientRect().bottom-box,dir=sec.classList.contains('right')?-1:1;add(m+(ph?118:150),dir);if(v&&b)add((v.bottom+b.top)/2-box,dir);if(f)add(f.top-box-(ph?118:150),dir);add(z-(ph?70:60),-dir)})};
 const wake=()=>{if(seen&&!run&&!document.hidden&&!lost){run=true;last=0;requestAnimationFrame(frame)}};
 // lay it again only when the page itself has changed shape
-let tm=0,kw=0,kh=0;const re=()=>{if(way.clientWidth===kw&&way.offsetHeight===kh)return;clearTimeout(tm);tm=setTimeout(()=>{if(way.clientWidth!==kw){vh=0;go=-1}kw=way.clientWidth;kh=way.offsetHeight;const y=by;lay();chart();if(go>=0)go=uOf(y);ship.size(BH()*1.32);const o=way.getBoundingClientRect().top;bk=$$('.base,.joy').map(e=>[e,e.getBoundingClientRect().top-o]);was=-1},kw?90:0)};
+let tm=0,kw=0,kh=0;const re=()=>{if(way.clientWidth===kw&&way.offsetHeight===kh)return;clearTimeout(tm);tm=setTimeout(()=>{if(way.clientWidth!==kw){vh=0;go=-1}kw=way.clientWidth;kh=way.offsetHeight;const y=by;lay();chart();setLamps();if(go>=0)go=uOf(y);ship.size(BH()*1.6);const o=way.getBoundingClientRect().top;bk=$$('.base,.joy').map(e=>[e,e.getBoundingClientRect().top-o]);was=-1},kw?90:0)};
 new ResizeObserver(re).observe(way);re();
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;wake()},{rootMargin:'200px 0px'}).observe(way);document.addEventListener('visibilitychange',wake);
 cv.addEventListener('webglcontextlost',()=>{lost=true;way.classList.remove('live');cv.remove();boat.remove()});

@@ -44,7 +44,7 @@ const C={eden:{tall:{a:.75,lt:[.5,.345],dp:.22,cy:1},wide:{a:1.7879,lt:[.511,.17
  deep:{tall:{a:.7678,lt:[.5,0],dp:.4,cy:.5,q:.75},wide:{a:1.8179,lt:[.5,0],dp:.4,cy:.5,q:16/9}}};
 let mx=0,my=0,g0=null;addEventListener('pointermove',e=>{if(e.pointerType!=='touch'){mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1}},{passive:true});
 addEventListener('deviceorientation',e=>{if(e.gamma==null)return;if(!g0)g0=[e.gamma,e.beta];g0[0]+=(e.gamma-g0[0])*.01;g0[1]+=(e.beta-g0[1])*.01;const c=x=>Math.max(-1,Math.min(1,x/16));mx=c(e.gamma-g0[0]);my=c(e.beta-g0[1])},{passive:true});
-const load=n=>{const i=new Image;i.src='art/'+n+'.webp?v=4';return i.decode().then(()=>createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'}).catch(()=>i))};
+const load=n=>{const i=new Image;i.src='art/'+n+'.webp?v=5';return i.decode().then(()=>createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'}).catch(()=>i))};
 const cover=(a,A,cy)=>{let w=1,h=1;if(a<A)w=a/A;else h=A/a;return[.5-w/2,(1-h)*cy,w,h]};
 const begin=(host,kind)=>{const cv=document.createElement('canvas');cv.setAttribute('aria-hidden','true');const gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});if(!gl)return;
  const pr=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,V],[gl.FRAGMENT_SHADER,F[kind==='deep'?'deep':'land']]]){const h=gl.createShader(k);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)}gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
@@ -54,17 +54,17 @@ const begin=(host,kind)=>{const cv=document.createElement('canvas');cv.setAttrib
  const T={};let cur='',K,busy=false,w=0,h=0,dpr=Math.min(devicePixelRatio||1,matchMedia('(pointer:coarse)').matches?2.2:2),q=window.easy||1,on=false,run=false,lost=false,seen=false;
  const size=()=>{const r=host.getBoundingClientRect();if(!r.width)return;w=r.width;h=r.height;const a=Math.round(w*dpr*q),b=Math.round(h*dpr*q);if(cv.width!==a||cv.height!==b){cv.width=a;cv.height=b}};
  const pick=()=>{const k=innerWidth>=innerHeight?'wide':'tall';if(k===cur||busy)return;busy=true;const fs=kind==='deep'?['deep_'+k,'deep_'+k+'_depth',null,null,'calm_'+k]:[kind+'_'+k,kind+'_'+k+'_depth',kind+'_'+k+'_flow'];
-  Promise.all(fs.map(f=>f&&load(f))).then(a=>{a.forEach((i,n)=>{if(!i)return;if(T[n])gl.deleteTexture(T[n]);T[n]=tex(i,n)});cur=k;K=C[kind][k];busy=false;size();cv.classList.add('on')}).catch(()=>{busy=false})};
+  Promise.all(fs.map(f=>f&&load(f))).then(a=>{a.forEach((i,n)=>{if(!i)return;if(T[n])gl.deleteTexture(T[n]);T[n]=tex(i,n)});cur=k;K=C[kind][k];busy=false;size()}).catch(()=>{busy=false})};
  host.append(cv);new ResizeObserver(()=>{size();pick()}).observe(host);
  let sx=0,sy=0,last=0,t0=0,slow=16,c=0,win=0,en=0,ps=0;const LP=new Float32Array(33);
- let lt=1e9,odd=0;const frame=n=>{if(!on){run=false;return}requestAnimationFrame(frame);if(!cur||!w)return;if(!t0)t0=n;const tp=(kind==='deep'?host.parentNode:host).getBoundingClientRect().top;if(tp===lt&&last&&n-last<30)return;const rest=tp===lt;lt=tp;const dt=last?Math.min(n-last,100):16;last=n;const t=(n-t0)/1000;
+ let lt=1e9,shown=0;const frame=n=>{if(!on){run=false;return}requestAnimationFrame(frame);if(!cur||!w)return;if(!t0)t0=n;const tp=(kind==='deep'?host.parentNode:host).getBoundingClientRect().top;if(tp===lt&&last&&n-last<30)return;const rest=tp===lt;lt=tp;const dt=last?Math.min(n-last,100):16;last=n;const t=(n-t0)/1000;
   if(t>1&&q>.55&&dt<100){slow=slow*.93+(rest?dt*.5:dt)*.07;if(++c>24&&slow>22){q=window.easy=Math.max(.55,q*.82);slow=16;c=0;size()}}
   const e=Math.min(1,dt/420);sx+=(mx*.9+Math.sin(t*.16)*.5-sx)*e;sy+=(my*.6+Math.sin(t*.21)*.3-sy)*e;
   const r=host.getBoundingClientRect(),y=kind==='eden'?Math.max(0,-r.top)/h:(innerHeight/2-(r.top+h/2))/h,p=Math.max(-1,Math.min(1,y)),z=kind==='eden'?(cur==='tall'?1.16:1.035)+.09*p+.05*Math.exp(-t/2.6):1.07+.04*p,f=cover(w/h,K.a,K.cy),px=K.lt[0],py=kind==='eden'?(cur==='wide'?0:K.lt[1]+.12):.5;
   if(kind==='deep'){const w0=host.parentNode.getBoundingClientRect(),H=innerHeight,c=(x,a,b)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},P=-w0.top/Math.max(1,w0.height-r.height),k=1-Math.exp(-dt/260);en+=(c(1-w0.top/H,.12,.95)-en)*(1-Math.exp(-dt/520));ps+=(c(P,.24,.66)-ps)*k;win+=(c(P,.66,.97)-win)*k;gl.uniform1f(u.ent,en);gl.uniform1f(u.psh,ps);host.style.setProperty('--win',Math.max(0,win*2-1).toFixed(3))}
   gl.viewport(0,0,cv.width,cv.height);gl.uniform4f(u.fit,px+(f[0]-px)/z,py+(f[1]-py)/z-(kind==='eden'?p*f[3]*.12:p*.02),f[2]/z,f[3]/z);if(K.q)gl.uniform4f(u.fit2,...cover(w/h,K.q,.6));
   gl.uniform2f(u.off,-sx*.016/K.a*.9,-sy*.009-p*(kind==='eden'?.11:.075));gl.uniform2f(u.lt,...K.lt);gl.uniform1f(u.t,t+40);gl.uniform1f(u.asp,K.a);gl.uniform1f(u.dp,K.dp);gl.uniform1f(u.wide,cur==='wide'?1:0);gl.uniform1f(u.win,win);gl.uniform1f(u.city,kind==='city'?1:0);
-  if(K.l){const m=window.lampsLit||0;K.l.forEach((l,i)=>{LP[i*3]=l[0];LP[i*3+1]=l[1];LP[i*3+2]+=((i<m?1:0)-LP[i*3+2])*Math.min(1,dt/700)})}gl.uniform3fv(u.lamp,LP);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
+  if(K.l){const m=window.lampsLit||0;K.l.forEach((l,i)=>{LP[i*3]=l[0];LP[i*3+1]=l[1];LP[i*3+2]+=((i<m?1:0)-LP[i*3+2])*Math.min(1,dt/700)})}gl.uniform3fv(u.lamp,LP);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);if(!shown){shown=1;cv.classList.add('on')}};
  const go=()=>{on=seen&&!document.hidden&&!lost;if(on&&!run){run=true;last=0;requestAnimationFrame(frame)}};
  load('noise').then(i=>{tex(i,3,true);pick();new IntersectionObserver(e=>{seen=e[0].isIntersecting;go()}).observe(host);document.addEventListener('visibilitychange',go)});
  cv.addEventListener('webglcontextlost',()=>{lost=true;on=false;cv.remove()})};

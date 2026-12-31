@@ -472,40 +472,57 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 <style>
-.tw3{background:var(--page);padding:clamp(70px,10vw,120px) 0;text-align:center}
-.tw3 .wrap{max-width:980px}
-.tw3-h{margin:0 0 14px}
-.tw3-lead{max-width:620px;margin:0 auto;font:19px/1.5 "EB Garamond",serif;color:var(--soft)}
-.tw3-v{margin:clamp(30px,4vw,44px) auto 0;max-width:900px;font:500 clamp(28px,3.4vw,44px)/1.25 "EB Garamond",serif;color:var(--ink);text-wrap:balance}
-.tw3-v cite{display:block;margin-top:14px;font:500 14px Cinzel,serif;letter-spacing:.16em;color:var(--soft);font-style:normal}
-.hl{background-repeat:no-repeat;background-size:0% 100%;background-position:0 0;transition:background-size 1.2s cubic-bezier(.3,.7,.2,1);padding:0 .08em;border-radius:2px}
+.tw4{background:var(--page);padding:clamp(70px,10vw,120px) 0}
+.tw4 .wrap{max-width:1040px}
+.tw4-h{text-align:center;margin:0 0 14px}
+.tw4-lead{text-align:center;max-width:640px;margin:0 auto;font:19px/1.5 "EB Garamond",serif;color:var(--soft)}
+.tw4-v{text-align:center;margin:clamp(30px,4vw,44px) auto clamp(40px,5vw,60px);max-width:900px;font:500 clamp(27px,3.3vw,42px)/1.28 "EB Garamond",serif;color:var(--ink);text-wrap:balance}
+.tw4-v cite{display:block;margin-top:12px;font:500 14px Cinzel,serif;letter-spacing:.16em;color:var(--soft);font-style:normal}
+.hl{background-repeat:no-repeat;background-size:0% 100%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hl.a{background-image:linear-gradient(#f1dc9e,#f1dc9e)}.hl.b{background-image:linear-gradient(#f3c9b9,#f3c9b9)}
-.tw3.on .hl.a{background-size:100% 100%}.tw3.on .hl.b{background-size:100% 100%;transition-delay:.5s}
-.tw3-mid{margin:clamp(28px,4vw,40px) 0 18px;font:italic 19px "EB Garamond",serif;color:var(--soft)}
-.tw3-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2.4vw,28px);text-align:left}
-.tw3-c{padding:20px 22px;border-top:4px solid;background:#fffaf0;box-shadow:0 14px 30px -22px rgba(40,25,10,.5);opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
-.tw3-c.a{border-color:#d4b25c}.tw3-c.b{border-color:#c9785f}
-.tw3.on .tw3-c{opacity:1;transform:none}.tw3.on .tw3-c.a{transition-delay:1.1s}.tw3.on .tw3-c.b{transition-delay:1.4s}
-.tw3-c small{font:500 13px Cinzel,serif;letter-spacing:.12em;color:var(--soft)}
-.tw3-c p{margin:8px 0 10px;font:19px/1.45 "EB Garamond",serif;color:var(--ink)}
-.tw3-c.a b{background:#f1dc9e;font-weight:500}.tw3-c.b b{background:#f3c9b9;font-weight:500}
-.tw3-c span{font:italic 16px "EB Garamond",serif;color:var(--soft)}
-.tw3-end{max-width:680px;margin:clamp(30px,4vw,44px) auto 0;font:20px/1.55 "EB Garamond",serif;color:var(--ink);opacity:0;transition:opacity 1s ease 1.9s}
-.tw3.on .tw3-end{opacity:1}
-@media(max-width:720px){.tw3-g{grid-template-columns:minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){.tw3 .hl{background-size:100% 100%}.tw3-c,.tw3-end{opacity:1;transform:none;transition:none}}
+.on .hl{background-size:100% 100%}.on .hl.b{transition-delay:.35s}
+.tw4-st{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:clamp(22px,3vw,32px) 0;border-top:1px solid var(--boxline)}
+.tw4-st h3{margin:0;font:500 14px/1.35 Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--rub)}
+.tw4-st h3 span{display:block;margin-top:8px;font:italic 17px/1.4 "EB Garamond",serif;letter-spacing:0;text-transform:none;color:var(--soft)}
+.tw4-cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.tw4-c{padding:16px 18px;background:#fffaf0;border:1px solid var(--boxline);opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.tw4-st.on .tw4-c{opacity:1;transform:none}.tw4-st.on .tw4-c+.tw4-c{transition-delay:.25s}
+.tw4-c small{display:block;font:500 12.5px/1.4 Cinzel,serif;letter-spacing:.1em;color:var(--soft)}
+.tw4-c p{margin:7px 0 0;font:19px/1.45 "EB Garamond",serif;color:var(--ink)}
+.tw4-end{border-top:1px solid var(--boxline);padding-top:clamp(26px,3vw,36px);text-align:center;max-width:720px;margin:0 auto;font:20px/1.55 "EB Garamond",serif;color:var(--ink)}
+@media(max-width:760px){.tw4-st{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.tw4 .hl{background-size:100% 100%;transition:none}.tw4-c{opacity:1;transform:none;transition:none}}
 </style>
-<section class="tw3" id="two" aria-label="One verse, heard as its first hearers heard it">
+<section class="tw4" id="two" aria-label="One verse, heard as its first hearers heard it">
   <div class="wrap">
-    <h2 class="tw3-h">Hear one verse the way they heard it</h2>
-    <p class="tw3-lead">On trial before the high priest, Jesus answered with one sentence. The high priest tore his clothes and called it blasphemy.</p>
-    <blockquote class="tw3-v">“I am,” said Jesus, “and you will see the Son of Man <span class="hl a">sitting at the right hand of Power</span> and <span class="hl b">coming with the clouds of heaven</span>.”<cite>Mark 14:62</cite></blockquote>
-    <p class="tw3-mid">Every phrase came from Scripture His judges knew by heart.</p>
-    <div class="tw3-g">
-      <div class="tw3-c a"><small>Psalm 110:1</small><p>“The LORD said to my Lord: ‘<b>Sit at My right hand</b> until I make Your enemies a footstool for Your feet.’”</p><span>The King enthroned beside God</span></div>
-      <div class="tw3-c b"><small>Daniel 7:13</small><p>“I saw One like <b>the Son of Man coming with the clouds of heaven</b>. He approached the Ancient of Days.”</p><span>The heavenly figure given God’s everlasting kingdom</span></div>
+    <h2 class="tw4-h">Hear one verse the way they heard it</h2>
+    <p class="tw4-lead">On trial before the high priest, Jesus answered with one sentence, and the high priest tore his clothes. Most commentaries stop at the Old Testament quotations. <i>Ancient Gospel</i> also sets the Jewish writings of Jesus’ day and the early Church beside the text.</p>
+    <blockquote class="tw4-v" id="tw4v">“I am,” said Jesus, “and you will see the <span class="hl b">Son of Man</span> <span class="hl a">sitting at the right hand of Power</span> and <span class="hl b">coming with the clouds of heaven</span>.”<cite>Mark 14:62</cite></blockquote>
+
+    <div class="tw4-st">
+      <h3>The Scripture they knew<span>Two passages His judges knew by heart</span></h3>
+      <div class="tw4-cs">
+        <div class="tw4-c"><small>Psalm 110:1</small><p>“The LORD said to my Lord: ‘<span class="hl a">Sit at My right hand</span> until I make Your enemies a footstool for Your feet.’”</p></div>
+        <div class="tw4-c"><small>Daniel 7:13</small><p>“I saw One like the <span class="hl b">Son of Man coming with the clouds of heaven</span>. He approached the Ancient of Days and was led into His presence.”</p></div>
+      </div>
     </div>
-    <p class="tw3-end">Joined together, the two claim a seat on God’s own throne. That is why the court condemned Him, and why the early Church preached this verse as its confession of who He is. <i>Ancient Gospel</i> sets this background beside every page.</p>
+
+    <div class="tw4-st">
+      <h3>The Jewish world of His day<span>Daniel’s figure already pictured on God’s throne</span></h3>
+      <div class="tw4-cs">
+        <div class="tw4-c"><small>1 Enoch 62:5 · the Parables of Enoch, a Jewish writing from around the time of Jesus</small><p>“Pain shall seize them, when they see that <span class="hl b">Son of Man</span> <span class="hl a">sitting on the throne of his glory</span>.”</p></div>
+      </div>
+    </div>
+
+    <div class="tw4-st">
+      <h3>The early Church<span>The same two phrases, preached and confessed</span></h3>
+      <div class="tw4-cs">
+        <div class="tw4-c"><small>Saint Justin Martyr · Dialogue with Trypho 31 · c. A.D. 155</small><p>“For He shall <span class="hl b">come on the clouds as the Son of man</span>, so Daniel foretold, and His angels shall come with Him.”</p></div>
+        <div class="tw4-c"><small>The Nicene Creed · as completed at Constantinople, A.D. 381</small><p>“And ascended into heaven, and <span class="hl a">sits at the right hand of the Father</span>; and He shall <span class="hl b">come again with glory</span> to judge the living and the dead.”</p></div>
+      </div>
+    </div>
+
+    <p class="tw4-end">To His judges, Jesus claimed the seat on God’s throne that their own writings reserved for Daniel’s Son of Man. The Church took the same words into its Creed. <i>Ancient Gospel</i> sets both worlds beside every page.</p>
   </div>
 </section>
 <section class="band feats" id="inside">
@@ -891,7 +908,7 @@ addEventListener('resize',frame);frame();
 
 </script>
 <script>
-/* one verse: highlights then sources */
-(function(){const t=document.getElementById('two');if(!t)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){t.classList.add('on');io.disconnect()}},{threshold:.35});io.observe(t)})();</script>
+/* one verse: each part lights up as it arrives */
+(function(){const t=document.getElementById('two');if(!t)return;const els=[document.getElementById('tw4v'),...t.querySelectorAll('.tw4-st')];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.4});els.forEach(el=>io.observe(el))})();</script>
 </body>
 </html>

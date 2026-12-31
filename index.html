@@ -472,52 +472,100 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 <style>
-.som{background:#0f1813;color:var(--cream);padding:clamp(70px,10vw,120px) 0;text-align:center;overflow:hidden}
-.som .k{font:500 14px/1 Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
-.som .smb{font:500 clamp(54px,9vw,120px)/1 "EB Garamond",serif;margin:18px 0 0;color:#f3e8ca}
-.som svg.fork{display:block;width:min(560px,80%);height:70px;margin:6px auto 0;overflow:visible}
-.som .fork path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.2s ease}
+.som{position:relative;background:radial-gradient(ellipse 70% 60% at 50% 30%,#16231c 0%,#0d1511 70%);color:var(--cream);padding:clamp(80px,11vw,140px) 0 clamp(70px,10vw,120px);text-align:center;overflow:hidden;isolation:isolate}
+.som canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.som .smg{position:absolute;z-index:-1;width:70vmin;height:70vmin;left:62%;top:42%;transform:translate(-50%,-50%) scale(.6);border-radius:50%;background:radial-gradient(circle,rgba(214,175,96,.28) 0%,rgba(214,175,96,.08) 40%,transparent 70%);opacity:0;transition:opacity 2s ease,transform 3s cubic-bezier(.2,.7,.2,1)}
+.som.won .smg{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.som .k{font:500 13px/1 Cinzel,serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0;opacity:0;transition:opacity 1.2s ease}
+.som.on .k{opacity:1}
+.som .smb{font:500 clamp(58px,10vw,132px)/1 "EB Garamond",serif;margin:20px 0 0;color:#f3e8ca;letter-spacing:.01em}
+.som .smb span{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(.12em);transition:opacity 1s ease,filter 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*70ms + .2s)}
+.som.on .smb span{opacity:1;filter:none;transform:none}
+.som svg.fork{display:block;width:min(560px,78%);height:78px;margin:8px auto 0;overflow:visible}
+.som .fork path{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s ease 1s,opacity 1.4s ease}
 .som.on .fork path{stroke-dashoffset:0}
-.som .sm2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,60px);max-width:860px;margin:0 auto}
-.som .side{padding:10px 8px 0;opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s ease}
-.som.on .side.a{opacity:1;transform:none;transition-delay:1s}
-.som.on .side.b{opacity:1;transform:none;transition-delay:1.5s}
-.som.on.won .side.a{opacity:.45}
-.som .side svg{width:clamp(70px,9vw,100px);height:auto;display:block;margin:0 auto 14px}
-.som .side svg *{fill:none;stroke:#e9dcb8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.som .side.b svg *{stroke:var(--gold)}
-.som .side.b svg .ray{stroke-width:1.4;opacity:.75}
+.som.won .fork .l{opacity:.25}
+.som .fork .pulse{stroke:#ffe6a8;stroke-width:2.4;stroke-dasharray:.08 1;stroke-dashoffset:.08;opacity:0;filter:drop-shadow(0 0 4px #e9c77a);transition:none}
+.som.won .fork .pulse{opacity:1;animation:sompulse 2.6s ease-in-out .2s infinite}
+@keyframes sompulse{0%{stroke-dashoffset:.08}100%{stroke-dashoffset:-1}}
+.som .sm2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,4vw,60px);max-width:880px;margin:0 auto}
+.som .side{padding:6px 6px 0;transition:opacity 1.6s ease,filter 1.6s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.som.won .side.a{opacity:.38;filter:grayscale(1);transform:translateY(6px) scale(.96)}
+.som.won .side.b{transform:scale(1.05)}
+.som .ic{width:clamp(96px,13vw,150px);height:auto;display:block;margin:0 auto 14px;overflow:visible}
+.som .ic .d{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s ease}
+.som .a .ic .d{stroke:#e2d5b1;stroke-width:1.6;transition-delay:1.7s}
+.som .b .ic .d{stroke:var(--gold);stroke-width:1.6;transition-delay:2.1s}
+.som.on .ic .d{stroke-dashoffset:0}
+.som .ic .smh{opacity:0;transition:opacity 1.2s ease 2.8s}
+.som.on .ic .smh{opacity:1}
+.som.won .ic .smh line{animation:somray 2.4s ease-in-out infinite alternate}
+.som.won .ic .smh line:nth-child(2n){animation-delay:-1.2s}
+@keyframes somray{from{opacity:.35}to{opacity:1}}
+.som .ic .smh line{stroke:var(--gold);stroke-width:1.2;stroke-linecap:round}
+.som.won .ic .smh line{stroke:#ffe1a0}
+@keyframes somspin{to{transform:rotate(360deg)}}
+.som .ic .cloud{fill:none;stroke:#cfc2a0;stroke-width:1.3;stroke-linecap:round;opacity:0;transition:opacity 1.4s ease 2.6s}
+.som.on .ic .cloud{opacity:.75}
+.som.on .ic .c1{animation:somdrift 7s ease-in-out infinite alternate}
+.som.on .ic .c2{animation:somdrift 9s ease-in-out infinite alternate-reverse}
+@keyframes somdrift{from{transform:translateX(-6px)}to{transform:translateX(6px)}}
+.som.won .b .ic{filter:drop-shadow(0 0 14px rgba(233,199,122,.55))}
+.som .ic .ground{stroke:#8f8466;stroke-width:1.2;fill:none;stroke-linecap:round;opacity:0;transition:opacity 1s ease 2.4s}
+.som.on .ic .ground{opacity:1}
+.som .side h3,.som .side p{opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
+.som.on .a h3,.som.on .a p{opacity:1;transform:none;transition-delay:2.4s}
+.som.on .b h3,.som.on .b p{opacity:1;transform:none;transition-delay:2.8s}
 .som .side h3{font:500 clamp(22px,2.4vw,30px)/1.15 "EB Garamond",serif;margin:0 0 8px;color:#f3e8ca}
 .som .side.b h3{color:var(--gold)}
-.som .side p{margin:0;font:500 12.5px/1.5 Cinzel,serif;letter-spacing:.12em;color:#b9ab88}
-.som .said{max-width:760px;margin:clamp(40px,5vw,60px) auto 0;padding-top:clamp(26px,3vw,36px);border-top:1px solid rgba(201,163,90,.35);opacity:0;transition:opacity 1.1s ease 2.3s}
-.som.on .said{opacity:1}
-.som .said q{display:block;font:italic clamp(22px,2.6vw,32px)/1.3 "EB Garamond",serif;color:#f3e8ca;quotes:none}
-.som .said q b{font-weight:500;color:var(--gold);font-style:normal}
-.som .said small{display:block;margin-top:12px;font:500 13px Cinzel,serif;letter-spacing:.14em;color:#b9ab88}
-.som .said p{margin:16px 0 0;font:19px/1.5 "EB Garamond",serif;color:#e4d6b0}
-@media(max-width:640px){.som svg.fork{height:46px}}
-@media (prefers-reduced-motion:reduce){.som .fork path{stroke-dashoffset:0;transition:none}.som .side,.som .said{opacity:1;transform:none;transition:none}}
+.som .side p{margin:0;font:500 12px/1.55 Cinzel,serif;letter-spacing:.12em;color:#b9ab88}
+.som .said{max-width:780px;margin:clamp(44px,5vw,64px) auto 0;padding-top:clamp(28px,3vw,38px);position:relative}
+.som .said:before{content:"";position:absolute;top:0;left:50%;width:min(100%,640px);height:1px;transform:translateX(-50%) scaleX(0);background:linear-gradient(90deg,transparent,rgba(201,163,90,.6),transparent);transition:transform 1.4s ease 3.3s}
+.som.on .said:before{transform:translateX(-50%) scaleX(1)}
+.som .said q{display:block;font:italic clamp(23px,2.7vw,34px)/1.32 "EB Garamond",serif;color:#f3e8ca;quotes:none}
+.som .said q .w{display:inline-block;opacity:0;transform:translateY(8px);filter:blur(4px);transition:opacity .7s ease,transform .7s ease,filter .7s ease;transition-delay:calc(3.6s + var(--i)*65ms)}
+.som.on .said q .w{opacity:1;transform:none;filter:none}
+.som .said q .g{font-style:normal;font-weight:500;background:linear-gradient(90deg,#c9a35a,#ffe3a3 45%,#c9a35a 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:#c9a35a;-webkit-text-fill-color:transparent;transition:text-shadow 1.5s ease}
+.som.won .said q .g{animation:somsheen 3.2s ease .3s 1 both}
+@keyframes somsheen{from{background-position:100% 0}to{background-position:0 0}}
+.som .said small{display:block;margin-top:14px;font:500 12.5px Cinzel,serif;letter-spacing:.16em;color:#b9ab88;opacity:0;transition:opacity 1s ease 5s}
+.som .said p{margin:18px 0 0;font:19px/1.5 "EB Garamond",serif;color:#e4d6b0;opacity:0;transform:translateY(8px);transition:opacity 1.2s ease 5.6s,transform 1.2s ease 5.6s}
+.som.on .said small,.som.on .said p{opacity:1;transform:none}
+@media(max-width:640px){.som svg.fork{height:50px}.som .smg{left:75%;top:40%;width:110vmin;height:110vmin}}
+@media (prefers-reduced-motion:reduce){.som *,.som *:before{transition:none!important;animation:none!important}.som .smb span,.som .said q .w,.som .k,.som .side h3,.som .side p,.som .said small,.som .said p{opacity:1;filter:none;transform:none}.som .fork path,.som .ic .d{stroke-dashoffset:0}.som .ic .smh,.som .ic .cloud,.som .ic .ground{opacity:1}}
 </style>
 <section class="som" id="two" aria-label="Son of Man, two meanings">
+  <canvas aria-hidden="true"></canvas>
+  <div class="smg" aria-hidden="true"></div>
   <div class="wrap">
     <p class="k">Three words, two worlds</p>
-    <p class="smb">Son of Man</p>
-    <svg class="fork" viewBox="0 0 560 70" aria-hidden="true"><path d="M280 0 V22 Q280 34 262 34 H150 Q130 34 130 54 V70"/><path d="M280 0 V22 Q280 34 298 34 H410 Q430 34 430 54 V70"/></svg>
+    <p class="smb" aria-label="Son of Man">Son of Man</p>
+    <svg class="fork" viewBox="0 0 560 78" aria-hidden="true"><path class="l" pathLength="1" d="M280 0 V24 Q280 38 262 38 H150 Q130 38 130 58 V78"/><path class="r" pathLength="1" d="M280 0 V24 Q280 38 298 38 H410 Q430 38 430 58 V78"/><path class="pulse" pathLength="1" d="M280 0 V24 Q280 38 298 38 H410 Q430 38 430 58 V78"/></svg>
     <div class="sm2">
       <div class="side a">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="26" r="11"/><path d="M28 86 V64 Q28 44 50 44 Q72 44 72 64 V86"/><path d="M20 90 H80"/></svg>
+        <svg class="ic" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="d" pathLength="1" cx="60" cy="38" r="12"/>
+          <path class="d" pathLength="1" d="M36 100 V78 Q36 56 60 56 Q84 56 84 78 V100"/>
+          <path class="ground" d="M14 104 H106 M26 110 H94"/>
+        </svg>
         <h3>A mortal man</h3>
         <p>Everyday Hebrew · Psalm 8 · Ezekiel, more than 90 times</p>
       </div>
       <div class="side b">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><path class="ray" d="M50 4 V12 M24 12 L29 19 M76 12 L71 19 M10 30 L18 33 M90 30 L82 33"/><circle cx="50" cy="30" r="9"/><path d="M30 86 V40 Q30 30 40 30 M70 86 V40 Q70 30 60 30"/><path d="M30 62 H70 M34 62 V86 M66 62 V86"/><path d="M22 92 H78 M26 86 H74"/></svg>
+        <svg class="ic" viewBox="0 0 120 120" aria-hidden="true">
+          <g class="smh"><line x1="60" y1="6" x2="60" y2="14"/><line x1="84" y1="16" x2="79" y2="22"/><line x1="94" y1="40" x2="86" y2="40"/><line x1="36" y1="16" x2="41" y2="22"/><line x1="26" y1="40" x2="34" y2="40"/></g>
+          <circle class="d" pathLength="1" cx="60" cy="40" r="10"/>
+          <path class="d" pathLength="1" d="M38 96 V50 Q38 36 50 36 M82 96 V50 Q82 36 70 36"/>
+          <path class="d" pathLength="1" d="M38 72 H82 M42 72 V96 M78 72 V96 M30 96 H90"/>
+          <path class="cloud c1" d="M14 108 q6 -8 14 -3 q6 -9 15 -2 q7 -4 11 4 H14"/>
+          <path class="cloud c2" d="M66 110 q6 -8 14 -3 q6 -9 15 -2 q7 -4 11 4 H66"/>
+        </svg>
         <h3>The judge on God’s throne</h3>
         <p>Daniel 7 · the Parables of Enoch</p>
       </div>
     </div>
     <div class="said">
-      <q>“You will see <b>the Son of Man sitting at the right hand of Power</b> and coming with the clouds of heaven.”</q>
+      <q>“You will see <span class="g">the Son of Man sitting at the right hand of Power</span> and coming with the clouds of heaven.”</q>
       <small>Jesus before the high priest · Mark 14:62</small>
       <p>His judges heard the throne, and tore their clothes. The early Church heard it too, and put it in the Creed.</p>
     </div>
@@ -906,7 +954,20 @@ addEventListener('resize',frame);frame();
 
 </script>
 <script>
-/* Son of Man: the phrase forks into its two meanings, then Jesus' sentence lands on the throne side */
-(function(){const t=document.getElementById('two');if(!t)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){t.classList.add('on');setTimeout(()=>t.classList.add('won'),2600);io.disconnect()}},{threshold:.3});io.observe(t)})();</script>
+/* Son of Man: letters, fork, icons, verse; then the throne meaning wins */
+(function(){const t=document.getElementById('two');if(!t)return;
+const h=t.querySelector('.smb');h.innerHTML=[...h.textContent].map((c,i)=>c===' '?' ':'<span style="--i:'+i+'">'+c+'</span>').join('');
+let n=0;const wrap=el=>{[...el.childNodes].forEach(nd=>{if(nd.nodeType===3){const f=document.createDocumentFragment();nd.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}const sp=document.createElement('span');sp.className='w';sp.style.setProperty('--i',n++);sp.textContent=p;f.appendChild(sp)});el.replaceChild(f,nd)}else wrap(nd)})};
+wrap(t.querySelector('.said q'));
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){t.classList.add('on');setTimeout(()=>t.classList.add('won'),rm?0:5000);io.disconnect()}},{threshold:.3});io.observe(t);
+if(rm)return;
+const cv=t.querySelector('canvas'),cx=cv.getContext('2d');let W,H,dpr,P=[],run=false;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=t.clientWidth;H=t.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);const N=Math.round(Math.min(90,W/14));P=[];for(let k=0;k<N;k++)P.push(mk(true))}
+function mk(any){const right=Math.random()<.7;return{x:right?W*(.5+Math.random()*.5):Math.random()*W*.5,y:any?Math.random()*H:H+10,r:.6+Math.random()*1.8,v:.12+Math.random()*.35,ph:Math.random()*6.28,a:.15+Math.random()*.45}}
+function frame(){if(!run)return;cx.clearRect(0,0,W,H);const won=t.classList.contains('won')?1.9:1;for(const p of P){p.y-=p.v*(won>1?1.4:1);p.ph+=.012;p.x+=Math.sin(p.ph)*.2;if(p.y<-10)Object.assign(p,mk(false));const al=Math.min(1,p.a*won)*(.55+.45*Math.sin(p.ph*1.7));cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fillStyle='rgba(233,199,122,'+al.toFixed(3)+')';cx.shadowColor='rgba(233,199,122,.8)';cx.shadowBlur=6;cx.fill()}requestAnimationFrame(frame)}
+size();addEventListener('resize',size);
+new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(frame)}else if(!v)run=false}).observe(t);
+})();</script>
 </body>
 </html>

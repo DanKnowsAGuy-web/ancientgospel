@@ -12,7 +12,8 @@
 #aggate input{width:100%;box-sizing:border-box;padding:14px 16px;font:18px Georgia,serif;background:rgba(255,255,255,.06);border:1px solid rgba(201,163,90,.55);color:#f3e8ca;text-align:center;letter-spacing:.12em;outline:none}
 #aggate input:focus{border-color:#c9a35a}
 #aggate button{margin-top:12px;width:100%;padding:13px;font:500 14px Cinzel,Georgia,serif;letter-spacing:.2em;background:#c9a35a;color:#16110a;border:0;cursor:pointer}
-#aggate .e{min-height:22px;margin:12px 0 0;color:#e08a6a;font-style:italic}</style>
+#aggate .e{min-height:22px;margin:12px 0 0;color:#e08a6a;font-style:italic}.rdl{text-align:center;padding:clamp(34px,5vw,54px) 20px;border-top:1px solid rgba(201,163,90,.25)}.rdl p{margin:0 0 8px;font:italic 19px/1.4 "EB Garamond",serif;color:var(--soft,#8a7f68)}.rdl a{font:500 13px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,163,90,.4);padding-bottom:3px}.rdl a:hover{border-color:var(--gold)}
+</style>
 <script>(function(){var K='ag_gate_ok',H='e4250aaa1345bf8b87776d747c78fe4e7f54951b23a43eb21e102d0c07e13b61';try{if(localStorage.getItem(K)===H)return}catch(e){}
 document.documentElement.classList.add('aglock');
 function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
@@ -739,10 +740,11 @@ footer p{max-width:52ch;margin:0 auto;font-style:italic}
 .sticky .btn{min-height:44px;padding:0 18px;font-size:15px}
 @media(min-width:900px){.sticky{left:auto;right:24px;bottom:24px;border:1px solid rgba(201,163,90,.5)}}
 </style>
+<div class="rdl"><p>Waiting for your copy? Start with the books behind it.</p><a href="/reading/">Recommended reading →</a></div>
 <footer>
   <div class="imprint"><span>DELIVERED<br>RECEIVED</span><i>&amp;</i></div>
   <p><b style="font-style:normal;color:var(--cream)">Daniel Elijah Seraphim</b> is the general editor of Ancient Gospel. A former minister who taught church history, he lives in the upstate of South Carolina.</p>
-  <p style="margin-top:18px;font-style:normal"><a href="/give/" style="color:var(--gold)">Give a copy</a> · <a href="/partners/" style="color:var(--gold)">Become a partner</a> · <a href="/churches/" style="color:var(--gold)">For churches</a></p>
+  <p style="margin-top:18px;font-style:normal"><a href="/give/" style="color:var(--gold)">Give a copy</a> · <a href="/partners/" style="color:var(--gold)">Become a partner</a> · <a href="/churches/" style="color:var(--gold)">For churches</a> · <a href="/reading/" style="color:var(--gold)">Recommended reading</a></p>
 </footer>
 <div class="sticky" id="sticky"><span>Ancient Gospel · Vol. I</span><a class="btn" href="#order">Pre-order · $30</a></div>
 

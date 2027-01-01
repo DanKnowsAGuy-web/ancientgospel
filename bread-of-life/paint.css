@@ -54,3 +54,9 @@
 .plate svg.pt{background:#0a1611}
 .pt text{fill:#f3e9cf}.pt .inv{fill:#33240a}
 .duel svg{background:#0c1712;width:100%;height:auto}
+
+/* the forge and the swords: larger, and their edges melt into the page */
+#fire .plate,#sword .plate{background:none!important;overflow:visible!important;max-height:none!important}
+#sword .plate,#sword canvas.sw,#fire canvas.mfire{background:none!important}
+@media(min-width:1000px){#fire .scene,#sword .scene{max-width:1560px;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);padding-inline:max(2.5vw,20px)}}
+#fire .plate:not(.live) svg{visibility:hidden}#fire .plate:not(.live){background:#0c0a07 url(img/p/still_forge.webp) center/cover!important}

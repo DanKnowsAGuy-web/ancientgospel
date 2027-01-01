@@ -43,6 +43,8 @@ if(document.body)build();else document.addEventListener('DOMContentLoaded',build
 
 
 
+
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Bread of Life</title><meta property="og:image" content="https://ancientgospel.org/bread-of-life/img/preview-index.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Two loaves and a clay cup of wine on a stone, under a ring of golden light"><meta name="twitter:image" content="https://ancientgospel.org/bread-of-life/img/preview-index.jpg"><!--og--><meta name="description" content="What Christians believe about Communion, and why they came to disagree. A visual essay in four parts."><meta property="og:type" content="article"><meta property="og:site_name" content="The Bread of Life"><meta property="og:title" content="The Bread of Life"><meta property="og:description" content="What Christians believe about Communion, and why they came to disagree. A visual essay in four parts."><meta property="og:url" content="https://ancientgospel.org/bread-of-life/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Bread of Life"><meta name="twitter:description" content="What Christians believe about Communion, and why they came to disagree. A visual essay in four parts."><!--/og-->
 <meta name="claude:search" content="A scrolling, illustrated essay with seven guiding questions and a closing comparison grid, on why every argument about the Eucharist has been an argument about Christ. Medieval icons, council frescoes, Reformation portraits, drawn diagrams and icons with drawn light carry the reader from the early Church through the councils and the Reformation to the Eastern teaching on God's energies, a forge where iron glows, and wheat in three soils. Ivory, navy, plum and gold, set like a printed book. A scrollytelling explainer on Christology and Eucharistic theology.">
@@ -292,6 +294,30 @@ a.refc{display:block;margin-top:44px;padding:clamp(24px,3.4vw,40px);border:2px s
 .cont{display:block;margin:34px 0 8px;padding:20px 24px;background:var(--navy);color:#f6f3ea!important;text-decoration:none}.cont[hidden]{display:none}.cont b{display:block;font:700 clamp(23px,2.6vw,29px)/1.2 Caudex,serif;color:#f6f3ea}.cont span{display:block;font-size:20px;line-height:1.35;margin-top:5px;color:#e9d9a8}.cont:focus-visible{outline:3px solid #b98a24;outline-offset:3px}
 @media(min-width:600px) and (max-width:999px){.strm{zoom:calc(1/(var(--ts,1)*1.12))}}
 .lp-water .lpq cite{font-size:22px}
+/* a question and its answer run on together */
+.tq b{display:inline!important;margin:0!important;line-height:inherit!important}
+.tq+p:not(.tq){margin-top:16px!important}
+/* the finale: pictures, one loaf, then the face in the light */
+.mfin:not(.flat){height:400vh!important;height:400svh!important;background:none!important}.mfin:not(.flat) .mfin-st{background:#102c22;-webkit-mask-image:none}.mfin.live .mfin-st{background:none}.mfin:not(.flat) .mfin-st{top:var(--navh,0px)!important;height:calc(100vh - var(--navh,0px))!important;height:calc(100svh - var(--navh,0px))!important}.mfin-day{display:none}
+.mfin .mfin-tx{text-shadow:0 1px 8px #0008;bottom:12%}.mfin:not(.flat) .mfin-tx.q,.mfin:not(.flat) .mfin-tx.c{bottom:auto!important;top:14%}.mfin .mfin-tx.z{text-shadow:none;bottom:15%;color:#74202a!important}.mfin.flat .mfin-tx.q{display:block!important;order:-1;color:#143a2d;text-shadow:none}.mfin.flat .fb{order:0}
+@media(max-width:600px){.mfin:not(.flat) .mfin-tx.z{bottom:17.5%}}
+@media(min-aspect-ratio:1/1){.mfin .mfin-tx{bottom:10.5%}.mfin:not(.flat) .mfin-tx.q,.mfin:not(.flat) .mfin-tx.c{top:11%}.mfin .mfin-tx.z{bottom:11%}}
+.mfin.flat .mfin-st{padding-top:16px}.mfin.flat .fb{width:min(80vw,460px)!important;padding:0!important;height:auto!important;aspect-ratio:1;object-fit:cover}
+
+/* councils: labels lettered like the rest of the page, with no glow and no pink */
+.nt-t{font-family:Caudex,serif!important;font-weight:700;color:#f4ead0;text-shadow:0 1px 3px #06110c!important}.nt-t.bad{color:#f09a5c}.nt-t.dim{color:#f4ead0cc}.nt-t.on{color:#fff;text-shadow:0 0 4px #2a1a06,0 1px 3px #2a1a06!important}
+#councils .cst{background:#07120d!important}
+
+/* painted sun, and one sun on wax and clay */
+svg .lt{fill:#fbedc8!important;paint-order:stroke;stroke:#1a1407;stroke-opacity:.55;stroke-width:3px;stroke-linejoin:round}svg .dk{fill:#2a1a05!important}
+.sill{margin:8px 0 26px}.sill .sl{position:relative;overflow:hidden;background:#15120a}.sill img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.sill .sl::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(9,10,6,0) 0 33%,rgba(9,10,6,.80) 52%);background-size:300% 100%;background-position:100% 0;transition:background-position 3.4s cubic-bezier(.4,0,.2,1)}.sill.seen .sl::after{background-position:0 0}
+@media(max-width:600px){.sill{margin-inline:-10px}.sill img{aspect-ratio:4/3;object-position:42% 50%}}@media(prefers-reduced-motion:reduce){.sill .sl::after{display:none}}
+.mfin:not(.flat) .mfin-tx:not(.z){font-size:clamp(25px,4.4vw,42px)!important}@media(min-aspect-ratio:1/1){.mfin:not(.flat) .mfin-tx:not(.z){font-size:clamp(25px,3.2vw,40px)!important}}
+
+/* icons of light and fire */
+.fa{margin:30px auto 34px}.fa img{display:block;width:100%;height:auto}.fa figcaption{font-size:18px;line-height:1.4;color:var(--soft);margin-top:12px}.fa-judg{max-width:600px}.fa-moses{max-width:380px}
+@media(min-width:700px){.fa-moses{float:right;width:43%;margin:8px 0 20px 34px}.fa-youths,.fa-judg{clear:both}}
 </style><style id="chgcss">.beat .tst b{display:block}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">

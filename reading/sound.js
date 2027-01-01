@@ -2,7 +2,7 @@
 (()=>{const b=document.getElementById('snd');if(!b||!(window.AudioContext||window.webkitAudioContext))return b&&b.remove();
 let prev=null,ac=null,main,water,rest,lay,re=0,turn=0,tm=0,idle=0,buf=null,on=false,busy=false,last=-1,t0=0;
 const dec=s=>{const r=atob(s),a=new Uint8Array(r.length);for(let i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return new Promise((y,n)=>ac.decodeAudioData(a.buffer,y,n))};
-const files=()=>window.SND?Promise.resolve():new Promise((y,n)=>{const s=document.createElement('script');s.src='sounds.js?v=7';s.onload=y;s.onerror=n;document.head.append(s)});
+const files=()=>window.SND?Promise.resolve():new Promise((y,n)=>{const s=document.createElement('script');s.src='sounds.js?v=8';s.onload=y;s.onerror=n;document.head.append(s)});
 const places=[...document.querySelectorAll('.scn'),document.getElementById('cityart')],here=()=>{const m=innerHeight*.55;return places.findIndex((e,i)=>{const r=e.getBoundingClientRect();return r.top+r.height*(i===2?0:.05)<innerHeight*(i===2?.56:.66)&&r.top+r.height*.9>m})};
 const cue=i=>{const m=SND.m[i];if(!m||!buf)return;const s=ac.createBufferSource(),g=ac.createGain(),t=ac.currentTime;if(prev){prev.gain.cancelScheduledValues(t);prev.gain.setTargetAtTime(0,t,.45)}prev=g;s.buffer=buf;g.gain.value=1;s.connect(g).connect(main);s.start(t+(i===9?0:.12),m[0],m[1])};
 // The background breathes. A little water, a pause, a little wind, a pause, never the same length or strength twice.

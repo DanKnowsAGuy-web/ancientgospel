@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-part="three" lang="en">
 <head>
 <meta charset="utf-8">
 <!--ag-gate-->
@@ -21,6 +21,7 @@ d.innerHTML='<form autocomplete="off"><p class="t">Ancient Gospel</p><p class="s
 document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),er=d.querySelector('.e');i.focus();
 f.addEventListener('submit',function(ev){ev.preventDefault();sha(i.value.toLowerCase().replace(/\s+/g,'')).then(function(h){if(h===H){try{localStorage.setItem(K,H)}catch(e){}location.reload()}else{er.textContent='That password is not right.';i.select()}})})}
 if(document.body)build();else document.addEventListener('DOMContentLoaded',build)})();</script>
+
 
 
 
@@ -571,7 +572,7 @@ nav.scroll .nvm.off{opacity:0;pointer-events:none}
 .scene[data-pin] .beat,#sword .beat{padding:5vh 0}.scene[data-pin] .beat:first-child,#sword .beat:first-child{padding-top:3vh}.scene[data-pin] .beat:last-child,#sword .beat:last-child{padding-bottom:13vh}
 #councils .beat{min-height:0;padding:3vh 0}#councils .beat:last-child{padding-bottom:12vh}
 .wk-b{padding:20px 0 28px}.marb{height:225vh}.comm{height:190vh}.mfin{height:160vh}
-.part.col{padding-top:54px;padding-bottom:22px}.scene[data-pin] .beats,#sword .beats{padding-left:10px;padding-right:10px}.scene .beat>.txt{padding:14px}#councils .scene,#councils.scene{padding-left:10px;padding-right:10px}#councils .stage{margin-left:-10px;margin-right:-10px}}</style><link rel="stylesheet" href="paint.css?v=0101b"><style id="readcss">/* reading sizes: nothing the reader needs is smaller than the main text by more than a hair */
+.part.col{padding-top:54px;padding-bottom:22px}.scene[data-pin] .beats,#sword .beats{padding-left:10px;padding-right:10px}.scene .beat>.txt{padding:14px}#councils .scene,#councils.scene{padding-left:10px;padding-right:10px}#councils .stage{margin-left:-10px;margin-right:-10px}}</style><link rel="stylesheet" href="paint.css?v=0101c"><style id="readcss">/* reading sizes: nothing the reader needs is smaller than the main text by more than a hair */
 body{font-size:22.5px!important}
 .tq,.tq+.tq{font-size:1em!important;line-height:1.5!important;color:var(--ink)!important;margin-top:16px!important}
 .tq b{font-size:1em!important;line-height:1.3!important;display:block!important;margin:0 0 2px!important}
@@ -705,6 +706,24 @@ a.refc{display:block;margin-top:44px;padding:clamp(24px,3.4vw,40px);border:2px s
 /* the line beside the timeline stops where the timeline stops; a heading after an answer gets its room back; the recaps match the text on a tablet */
 #tl{overflow-y:clip;overflow-clip-margin:0}#real{padding-top:clamp(56px,7vw,92px)!important}
 @media(min-width:600px) and (max-width:999px){.recap{zoom:1.12;max-width:none}}
+.lp-goats .vtitle{max-width:min(13em,88vw)!important}.lp-goats .vleg>div:nth-child(n){transform:translate(-50%,-50%)!important;max-width:86vw!important;text-align:center!important}
+.lpd .vtitle .chg{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important}
+@media(min-aspect-ratio:1/1){.lp-goats .vtitle{max-width:11em!important}}
+.lp-water{--vy:17%;--vyt:22%}.lp-water .lpq{font-size:clamp(28px,3.5vw,46px);max-width:20em}
+/* the gold stream: who kept the sacrifice */
+.strm{width:100vw;margin:clamp(44px,6vw,76px) calc(50% - 50vw);background:var(--navy);color:#f3eedd;padding:clamp(48px,7vw,84px) max(5vw,22px);zoom:calc(1/var(--ts,1))}.strm>*{max-width:760px;margin-inline:auto!important}
+.strm h3{color:#f6efdc!important;font:700 clamp(33px,4.4vw,50px)/1.12 Caudex,serif!important;margin:0 auto 14px!important}.strm .sl{font-size:clamp(21px,2.2vw,25px);line-height:1.45;margin-bottom:34px!important}
+.sb{--on:0%;position:relative}.sg{position:relative;padding:0 0 46px 64px;--w:26px;--p:26px}.sg.s0{padding-bottom:30px}.sg:last-child{padding-bottom:0}
+.sg::before{content:"";position:absolute;left:0;top:0;bottom:-1.5px;width:26px;background:linear-gradient(90deg,#b98a24,#f2cf7c 45%,#c99a3e);clip-path:polygon(calc(13px - var(--p)/2) 0,calc(13px + var(--p)/2) 0,calc(13px + var(--w)/2) 46px,calc(13px + var(--w)/2) 100%,calc(13px - var(--w)/2) 100%,calc(13px - var(--w)/2) 46px)}
+.s2{--w:13px}.s3{--w:8px;--p:13px}.s4{--w:3px;--p:8px}.s5{--w:0px;--p:3px}
+.sb::after{content:"";position:absolute;left:-2px;width:32px;top:var(--on);bottom:0;background:var(--navy);z-index:1}
+.sg h4{color:#f0cd7d!important;font:700 clamp(25px,3vw,33px)/1.2 Caudex,serif!important;margin:0 0 10px!important}.s0 h4{color:#f6efdc!important}.sg ul{list-style:none;margin:0;padding:0}.sg li{font-size:clamp(20px,2.1vw,24px);line-height:1.36;margin:0 0 9px}.sg li b{display:block;font-weight:700;color:#f6f1e2}
+.sg h4,.sg li{transition:opacity .7s}.sb .sg h4:not(.on),.sb .sg li:not(.on){opacity:.28}@media(prefers-reduced-motion:reduce){.sg h4,.sg li{opacity:1!important}}@media print{.sg h4,.sg li{opacity:1!important}.sb::after{display:none}}
+.strm .chg{color:inherit}
+/* the reader's place */
+.cont{display:block;margin:34px 0 8px;padding:20px 24px;background:var(--navy);color:#f6f3ea!important;text-decoration:none}.cont[hidden]{display:none}.cont b{display:block;font:700 clamp(23px,2.6vw,29px)/1.2 Caudex,serif;color:#f6f3ea}.cont span{display:block;font-size:20px;line-height:1.35;margin-top:5px;color:#e9d9a8}.cont:focus-visible{outline:3px solid #b98a24;outline-offset:3px}
+@media(min-width:600px) and (max-width:999px){.strm{zoom:calc(1/(var(--ts,1)*1.12))}}
+.lp-water .lpq cite{font-size:22px}
 </style><style id="chgcss">.beat .tst b{display:block}</style></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="lgG"><stop offset="0" stop-color="#fff6d8"/><stop offset=".22" stop-color="#ffd98a"/><stop offset=".46" stop-color="#e59a35" stop-opacity=".82"/><stop offset=".62" stop-color="#b9651a" stop-opacity=".34"/><stop offset="1" stop-color="#8a3d10" stop-opacity="0"/></radialGradient><radialGradient id="lgB"><stop offset="0" stop-color="#e6f1ff"/><stop offset=".22" stop-color="#9cc2f2"/><stop offset=".46" stop-color="#3f74c4" stop-opacity=".82"/><stop offset=".62" stop-color="#274f9a" stop-opacity=".34"/><stop offset="1" stop-color="#14305f" stop-opacity="0"/></radialGradient><radialGradient id="lgU"><stop offset="0" stop-color="#5f97e6" stop-opacity=".42"/><stop offset=".5" stop-color="#3c6db8" stop-opacity=".20"/><stop offset="1" stop-color="#1c3a70" stop-opacity="0"/></radialGradient><radialGradient id="lgW"><stop offset="0" stop-color="#f4efe2"/><stop offset=".4" stop-color="#b9b3a3" stop-opacity=".8"/><stop offset="1" stop-color="#77736a" stop-opacity="0"/></radialGradient></defs><defs><linearGradient id="ftx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0f0b" stop-opacity="0"/><stop offset="1" stop-color="#0c0f0b" stop-opacity=".85"/></linearGradient><linearGradient id="fbm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a0" stop-opacity=".42"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".05"/></linearGradient><filter id="fbl" x="-20%" y="-10%" width="140%" height="120%"><feGaussianBlur stdDeviation="9"/></filter></defs></svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -791,7 +810,7 @@ a.refc{display:block;margin-top:44px;padding:clamp(24px,3.4vw,40px);border:2px s
   </div>
 </section>
 
-<div class="recap"><div><b>So far</b>The Reformed and Lutheran answers turn on how Christ's two natures relate. The Roman and medieval answers turn on what the bread becomes.</div></div>
+<div class="col"></div>
 
 <section id="symbol">
   <div class="part col"><h2>Symbol and reality</h2></div>
@@ -848,7 +867,7 @@ const go=()=>{if(!q)q=requestAnimationFrame(run)};addEventListener('scroll',go,{
 </section>
 
 <section class="hard" id="synod" style="padding-block:clamp(40px,6vw,80px)"><div class="col"><h2>How the Orthodox East answered</h2><p>These quarrels were Western ones. The Orthodox East had never divided over how the bread changes, and for centuries it had no reason to. The Western debate reached it through a Patriarch's name. In the 1620s and 1630s a Calvinist confession circulated under the name of Cyril Lucaris, Patriarch of Constantinople.</p><p>In 1672 the Synod of Jerusalem answered it. The synod used <em><a href="#" role="button" class="tm" data-t="metousiosis">metousiosis</a></em>, the Greek word for transubstantiation, to insist that the change is real. Its seventeenth decree says that after the consecration there no longer remains "the substance of the bread and of the wine," but the body and blood of the Lord, under the species and form of bread and wine.<sup class="fn"><a href="#n2" id="r2" data-n="2">2</a></sup> The decree borrowed the words substance and accidents from the Latin schools. It also said that the word <em>metousiosis</em> does not explain how the change happens, because only God knows that.</p><p>This essay follows the older language of the first millennium. John of Damascus, writing in the 700s, said that the bread and wine "are changed into God's body and blood." To anyone who asks how, he answered that it is enough to learn "that it was through the Holy Spirit."<sup class="fn"><a href="#n3" id="r3" data-n="3">3</a></sup> The decree and the older Fathers confess the same change. The essay keeps to the words they share and leaves the rest to God.</p><p>Schmemann called the centuries that followed Orthodoxy's western captivity,<sup class="fn"><a href="#n4" id="r4" data-n="4">4</a></sup> and Georges Florovsky made a similar charge. Orthodox <a href="#" role="button" class="tm" data-t="school">school theology</a> borrowed Latin categories to answer Latin questions, and Schmemann notes it made western problems its own for lack of a doctrine of the sacraments.<sup class="fn"><a href="#n5" id="r5" data-n="5">5</a></sup></p></div></section>
-<div class="recap"><div><b>So far</b>Each side accused the other of an ancient heresy. Nathan Jacobs argues that both charges were accurate and that something deeper was missing from both. When the debate reached the East in the 1600s, Orthodox teachers borrowed its terms for a time. One question stayed open in every answer, how the Word's life fills Christ's flesh and reaches the one who eats.</div></div>
+<div class="col"></div>
 
 <section class="hard" id="open"><div class="col"><h2>The question every answer leaves open</h2>
     <p>Jacobs presses one question on every Western view. Flesh and blood, as such, give no divine life. As Part Two showed, Cyril's point at Ephesus was that Christ's flesh gives life because the Word fills it, and in his reading none of these pictures explains how that filling happens. Catholic and Lutheran theologians answer that the whole Christ, divinity included, is present in the sacrament.</p>
@@ -858,12 +877,12 @@ const go=()=>{if(!q)q=requestAnimationFrame(run)};addEventListener('scroll',go,{
     <p>Luther answered that the verse is about our own sinful nature. Christ's body, he said, was not the subject.</p>
     <p>The Fathers had explained this verse a thousand years earlier. John Chrysostom said Jesus "speaks not of His own flesh," but of people who heard Him in a fleshly way.<sup class="fn"><a href="#n7" id="r7" data-n="7">7</a></sup> They saw only Joseph's son (<a href="#" role="button" class="vr" data-r="John 6:42">6:42</a>) and asked how He could give them His flesh. Cyril of Alexandria took it as a saying about flesh itself. Flesh has no power of its own to give life, he said, and Christ's body gives life because it is united to the Word.<sup class="fn"><a href="#n8" id="r8" data-n="8">8</a></sup></p>
     <p>The two explanations differ, but neither one takes back what Jesus had just said. He had promised His flesh "for the life of the world" (<a href="#" role="button" class="vr" data-r="John 6:51">6:51</a>), and He had called it "meat indeed" (<a href="#" role="button" class="vr" data-r="John 6:55">6:55</a>). Those are among the words He says are spirit and life. </p>
-    <p class="bridge" style="margin-top:40px">That leaves the question Marburg never settled. What gives this flesh its life?</p>
+    <figure class="lpf" aria-label="A breath passes over still water, and the light comes with it."><div class="lpt lp-water" data-scene="water"><div class="lpv"><picture><source media="(min-aspect-ratio:1/1)" srcset="img/p/water_w.webp"><img src="img/p/water_t.webp" alt="Still dark water at first light, with one path of gold running across it" loading="lazy"></picture><blockquote class="lpq">"The words that I speak unto you, they are spirit, and they are life."<cite>John 6:63</cite></blockquote></div></div></figure><p class="bridge" style="margin-top:40px">That leaves the question Marburg never settled. What gives this flesh its life?</p>
     
   </div>
 </section>
 <section class="hard" id="bridge3" style="padding-top:0"><div class="col"><p class="bridge">The early Church had an answer, and a picture that shows it. Part Four begins there.</p></div></section>
-<section class="next"><a class="card" href="part-four.html"><img src="img/c/card-part-four-2.webp" alt="A bush burning in the desert at night" width="1000" height="525" loading="lazy"><div class="k">Continue to Part Four</div><h3>Fire in the Bread</h3><p>Iron in the fire, the flaming sword, God's energies, the bread and the Liturgy, and why there aren't more saints.</p><div class="go">Read Part Four</div></a></section>
+<section class="next"><a class="card" href="part-four.html"><img src="img/c/card-part-four-2.webp" alt="A bush burning in the desert at night" width="1000" height="525" loading="lazy"><div class="k">Continue to Part Four</div><h3>Filled with Fire</h3><p>Iron in the fire, the flaming sword, God's energies, the bread and the Liturgy, and why there aren't more saints.</p><div class="go">Read Part Four</div></a></section>
 <section class="notes col" id="notes"><h2>Notes</h2><ol><li id="n1"><span class="nt">Schmemann, <em>For the Life of the World: Sacraments and Orthodoxy</em>, appendix "Sacrament and Symbol," 138-39.</span><a class="bk" href="#r1" aria-label="Back to text">&#8617;</a></li><li id="n2"><span class="nt">Confession of Dositheus, Synod of Jerusalem (1672), Decree 17.</span><a class="bk" href="#r2" aria-label="Back to text">&#8617;</a></li><li id="n3"><span class="nt">John of Damascus, <em>An Exact Exposition of the Orthodox Faith</em> 4.13.</span><a class="bk" href="#r3" aria-label="Back to text">&#8617;</a></li><li id="n4"><span class="nt">Alexander Schmemann, <em>The Eucharist</em>, pp. 27, 46.</span><a class="bk" href="#r4" aria-label="Back to text">&#8617;</a></li><li id="n5"><span class="nt">Alexander Schmemann, <em>The Eucharist</em>, p. 223.</span><a class="bk" href="#r5" aria-label="Back to text">&#8617;</a></li><li id="n6"><span class="nt">Both arguments are in the report of Andreas Osiander, a Lutheran who was there. "The Marburg Colloquy, Report by a Lutheran Eyewitness" (1529), German History in Documents and Images.</span><a class="bk" href="#r6" aria-label="Back to text">&#8617;</a></li><li id="n7"><span class="nt">John Chrysostom, <em>Homilies on the Gospel of John</em> 47.</span><a class="bk" href="#r7" aria-label="Back to text">&#8617;</a></li><li id="n8"><span class="nt">Cyril of Alexandria, <em>Commentary on John</em>, Book 4, on John 6:63, translated by P. E. Pusey (Oxford, 1874), 435-37.</span><a class="bk" href="#r8" aria-label="Back to text">&#8617;</a></li></ol></section>
 <footer>
   <p>Sources. Nathan Jacobs, "The Eucharist," parts 1 and 2, The Nathan Jacobs Podcast. Alexander Schmemann, <em>The Eucharist, Sacrament of the Kingdom</em>, translated by Paul Kachur (St Vladimir's Seminary Press, 1988). Alexander Schmemann, <em>For the Life of the World: Sacraments and Orthodoxy</em>, revised edition (St Vladimir's Seminary Press, 1973).</p>
@@ -1364,7 +1383,7 @@ nav.scroll .nvm{background:linear-gradient(90deg,transparent,var(--bg) 45%)!impo
 @media(max-width:620px){.symfig .sy1{font-size:34px}}
 #partone .tg .ref,.tg .ref{font:700 clamp(24px,3vw,30px)/1.2 Caudex,serif!important;height:1.2em!important;letter-spacing:0!important;color:#143a2d!important;margin-bottom:6px!important}
 .tg .word{margin-top:0!important}
-</style><button id="lpsnd" type="button" aria-pressed="false" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><g class="off"><path d="M15.5 9.5l5 5m0-5l-5 5"/></g><g class="onn"><path d="M15.2 9.2a4 4 0 010 5.6M17.8 6.8a7.4 7.4 0 010 10.4"/></g></svg></button><script src="paint.js?v=0101b"></script><script>(()=>{const P=[...document.querySelectorAll('.por')];if(!P.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;let q=0;const run=()=>{q=0;const H=innerHeight;P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-50||r.top>H+50)return;let x=(H*.92-r.top)/(H*.58);x=x<0?0:x>1?1:x;e.style.setProperty('--l',(x*x*(3-2*x)).toFixed(3))})};const go=()=>{if(!q)q=requestAnimationFrame(run)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);run()})();</script>
+</style><button id="lpsnd" type="button" aria-pressed="false" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><g class="off"><path d="M15.5 9.5l5 5m0-5l-5 5"/></g><g class="onn"><path d="M15.2 9.2a4 4 0 010 5.6M17.8 6.8a7.4 7.4 0 010 10.4"/></g></svg></button><script src="paint.js?v=0101c"></script><script>(()=>{const P=[...document.querySelectorAll('.por')];if(!P.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;let q=0;const run=()=>{q=0;const H=innerHeight;P.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-50||r.top>H+50)return;let x=(H*.92-r.top)/(H*.58);x=x<0?0:x>1?1:x;e.style.setProperty('--l',(x*x*(3-2*x)).toFixed(3))})};const go=()=>{if(!q)q=requestAnimationFrame(run)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);run()})();</script>
 <style id="stickycss">
 .cpic{display:none}
 @media(max-width:999px){
@@ -1404,5 +1423,12 @@ const run=()=>{q=0;if(!mq.matches){H.classList.remove('tuck');return}const y=scr
  const pin=S.some(e=>{const r=e.getBoundingClientRect();return r.height>60&&r.top<30&&r.top>-r.height*.45});
  if(!pin)call=false;H.classList.toggle('tuck',pin&&!call)};
 const go=()=>{if(!q)q=requestAnimationFrame(run)};find();addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{find();go()});addEventListener('load',()=>{find();go()});setTimeout(()=>{find();go()},1500);go()})();</script>
-</body>
+<script id="keepjs">(()=>{const P=document.documentElement.dataset.part;if(!P)return;const K='bol-place',H=[...document.querySelectorAll('h2,h3')].filter(h=>!h.closest('.next,header,.notes,a')),N={one:'two',two:'three',three:'four'};
+const rd=()=>{try{return JSON.parse(localStorage.getItem(K)||'null')}catch(e){return null}},wr=v=>{try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}};
+const top=h=>h.getBoundingClientRect().top+scrollY;let go=location.hash==='#resume',tm=0;
+if(go){const v=rd();if(v&&v.p===P&&H[v.h]){const at=()=>{const a=top(H[v.h]),b=H[v.h+1]?top(H[v.h+1]):document.documentElement.scrollHeight;scrollTo({top:Math.max(0,a+(b-a)*v.f-70),behavior:'instant'})};let moved=0;const st=()=>{moved=1};['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,st,{once:true,passive:true}));at();[150,600,1300].forEach(t=>setTimeout(()=>{if(!moved)at()},t));setTimeout(()=>{go=false},1500)}else go=false;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+const save=()=>{if(go||scrollY<innerHeight*.7)return;const y=scrollY+70,nx=document.querySelector('.next');if(nx&&nx.getBoundingClientRect().top<innerHeight*.6){if(N[P])wr({p:N[P],h:-1,f:0,t:''});else{try{localStorage.removeItem(K)}catch(e){}}return}
+ const en=document.querySelector('.notes');if(!nx&&en&&en.getBoundingClientRect().top<innerHeight*.6){try{localStorage.removeItem(K)}catch(e){}return}
+ let i=0;H.forEach((h,k)=>{if(top(h)<=y)i=k});const a=top(H[i]),b=H[i+1]?top(H[i+1]):document.documentElement.scrollHeight;wr({p:P,h:i,f:+Math.max(0,Math.min(1,(y-a)/Math.max(1,b-a))).toFixed(4),t:H[i].textContent.trim().replace(/\s+/g,' ').slice(0,70)})};
+addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(save,350)},{passive:true});addEventListener('pagehide',save)})();</script></body>
 </html>

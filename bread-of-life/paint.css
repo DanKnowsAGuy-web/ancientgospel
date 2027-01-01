@@ -60,3 +60,11 @@
 #sword .plate,#sword canvas.sw,#fire canvas.mfire{background:none!important}
 @media(min-width:1000px){#fire .scene,#sword .scene{max-width:1560px;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);padding-inline:max(2.5vw,20px)}}
 #fire .plate:not(.live) svg{visibility:hidden}#fire .plate:not(.live){background:#0c0a07 url(img/p/still_forge.webp) center/cover!important}
+/* section openers: number, title and line share one centre */
+.food>li.mvo .lph .mvn{font:400 clamp(36px,4.6vw,52px)/1 Caudex,serif!important;margin:0 0 .34em!important;text-align:center}
+.food>li.mvo .lph h3{display:block!important;width:auto!important;font-size:clamp(42px,6.6vw,74px)!important;line-height:1.06!important;max-width:14em!important;margin:0 auto .34em!important;text-align:center!important;text-wrap:balance}
+.food>li.mvo .lph p{margin:0 auto!important;text-align:center!important}
+.food>li.mvo.lp:has(+.vizli){margin-bottom:0!important}
+.food>li.mvo.lp:has(+.vizli) .lph{padding-bottom:clamp(8px,2vh,20px)}
+.food>li.mvo+.vizli .lpd{--c:#0e120b}.food>li.mvo+.vizli .lpd,.food>li.mvo+.vizli .lpd .lpv{background:linear-gradient(var(--c) 0 50%,var(--bg) 50%)!important}
+nav.scroll+#food:has(.mvo:first-child){padding-top:0!important}nav.scroll+#food>.part:has(.mvo:first-child){padding-top:0!important}nav.scroll+#food>.part>.food:has(>.mvo:first-child){margin-top:0!important}

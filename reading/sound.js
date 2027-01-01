@@ -2,7 +2,7 @@
 (()=>{const b=document.getElementById('snd');if(!b||!(window.AudioContext||window.webkitAudioContext))return b&&b.remove();
 let prev=null,ac=null,main,water,rest,lay,re=0,turn=0,tm=0,idle=0,buf=null,on=false,busy=false,last=-1,t0=0;
 const dec=s=>{const r=atob(s),a=new Uint8Array(r.length);for(let i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return new Promise((y,n)=>ac.decodeAudioData(a.buffer,y,n))};
-const files=()=>window.SND?Promise.resolve():new Promise((y,n)=>{const s=document.createElement('script');s.src='sounds.js?v=6';s.onload=y;s.onerror=n;document.head.append(s)});
+const files=()=>window.SND?Promise.resolve():new Promise((y,n)=>{const s=document.createElement('script');s.src='sounds.js?v=7';s.onload=y;s.onerror=n;document.head.append(s)});
 const places=[...document.querySelectorAll('.scn'),document.getElementById('cityart')],here=()=>{const m=innerHeight*.55;return places.findIndex((e,i)=>{const r=e.getBoundingClientRect();return r.top+r.height*(i===2?0:.05)<innerHeight*(i===2?.56:.66)&&r.top+r.height*.9>m})};
 const cue=i=>{const m=SND.m[i];if(!m||!buf)return;const s=ac.createBufferSource(),g=ac.createGain(),t=ac.currentTime;if(prev){prev.gain.cancelScheduledValues(t);prev.gain.setTargetAtTime(0,t,.45)}prev=g;s.buffer=buf;g.gain.value=1;s.connect(g).connect(main);s.start(t+(i===9?0:.12),m[0],m[1])};
 // The background breathes. A little water, a pause, a little wind, a pause, never the same length or strength twice.
@@ -21,5 +21,10 @@ b.onclick=async()=>{if(busy)return;if(on){set(false);clearTimeout(tm);setTimeout
  if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();main=ac.createGain();main.gain.value=0;const lm=ac.createDynamicsCompressor();lm.threshold.value=-12;lm.knee.value=8;lm.ratio.value=12;lm.attack.value=.004;lm.release.value=.25;main.connect(lm).connect(ac.destination)}
  ac.resume();set(true);if(!buf){busy=true;try{await files();lay={water:await dec(SND.water),wind:await dec(SND.wind)};buf=await dec(SND.cues);water=ac.createGain();rest=ac.createGain();water.connect(rest).connect(main);window.sndOK=[lay.water.duration,lay.wind.duration,buf.duration];}catch(e){set(false);b.remove();return}finally{busy=false}if(!on)return}
  last=here();t0=performance.now();settle();breathe();cue(9)};
-let k=0;addEventListener('scroll',()=>{k=k||requestAnimationFrame(()=>{k=0;b.classList.toggle('small',scrollY>innerHeight*.5);settle();look()})},{passive:true});
-document.addEventListener('visibilitychange',()=>{if(ac&&on)document.hidden?ac.suspend():ac.resume()});b.hidden=false})();
+let k=0;addEventListener('scroll',()=>{k=k||requestAnimationFrame(()=>{k=0;seat();settle();look()})},{passive:true});
+document.addEventListener('visibilitychange',()=>{if(ac&&on)document.hidden?ac.suspend():ac.resume()});b.hidden=false;
+// Where the button sits. A page may not start its own sound, so it asks plainly on the first screen and then stays within reach.
+const lab=b.querySelector('span'),h1=document.querySelector('h1');let ever=false,sat='',lt=0;
+function seat(){const top=scrollY<36&&!ever,w=top?'ask':on?(performance.now()-lt<2600?'said':'small'):!ever&&scrollY<innerHeight*2.6?'nudge':'small';if(w===sat)return;if(sat)b.classList.add('go');b.classList.remove('ask','nudge','small');if(w!=='said')b.classList.add(w);sat=w;lab.textContent=w==='said'?'Sound on':'Turn on sound';if(top)mid();else b.style.top=b.style.right=''}
+let aw=0;function mid(){if(!b.classList.contains('go')||!aw)aw=b.offsetWidth;const y=h1.getBoundingClientRect().top+scrollY;b.style.top=Math.max(70,y-58-(innerWidth<700?32:34))+'px';b.style.right=(document.documentElement.clientWidth-aw)/2+'px'}
+b.addEventListener('click',()=>{ever=true;lt=performance.now();seat();setTimeout(seat,2700)});addEventListener('resize',()=>{if(sat==='ask'){b.classList.remove('go');mid()}});seat();document.fonts&&document.fonts.ready.then(()=>sat==='ask'&&mid())})();

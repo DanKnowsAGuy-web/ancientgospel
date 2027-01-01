@@ -44,7 +44,7 @@ const C={eden:{tall:{a:.75,lt:[.5,.345],dp:.22,cy:1},wide:{a:1.7879,lt:[.511,.17
  deep:{tall:{a:.7678,lt:[.5,0],dp:.4,cy:.5,q:.75},wide:{a:1.8179,lt:[.5,0],dp:.4,cy:.5,q:16/9}}};
 let mx=0,my=0,g0=null;addEventListener('pointermove',e=>{if(e.pointerType!=='touch'){mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1}},{passive:true});
 addEventListener('deviceorientation',e=>{if(e.gamma==null)return;if(!g0)g0=[e.gamma,e.beta];g0[0]+=(e.gamma-g0[0])*.01;g0[1]+=(e.beta-g0[1])*.01;const c=x=>Math.max(-1,Math.min(1,x/16));mx=c(e.gamma-g0[0]);my=c(e.beta-g0[1])},{passive:true});
-const load=n=>{const i=new Image;i.src='art/'+n+'.webp?v=6';return i.decode().then(()=>createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'}).catch(()=>i))};
+const load=n=>{const i=new Image;i.src='art/'+n+'.webp?v=7';return i.decode().then(()=>createImageBitmap(i,{premultiplyAlpha:'none',colorSpaceConversion:'none'}).catch(()=>i))};
 const cover=(a,A,cy)=>{let w=1,h=1;if(a<A)w=a/A;else h=A/a;return[.5-w/2,(1-h)*cy,w,h]};
 const begin=(host,kind)=>{const cv=document.createElement('canvas');cv.setAttribute('aria-hidden','true');const gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});if(!gl)return;
  const pr=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,V],[gl.FRAGMENT_SHADER,F[kind==='deep'?'deep':'land']]]){const h=gl.createShader(k);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)}gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
